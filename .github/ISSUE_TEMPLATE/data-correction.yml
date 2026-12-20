@@ -1,0 +1,45 @@
+name: Data Correction
+description: Report a spelling, hierarchy (wilaya/daïra/commune), code, or GPS coordinate issue
+title: "[Data] "
+labels: ["data-fix"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **Algeria-Cities**! Please share exact IDs from `data/json/algeria_wilayas_dairas_communes.json`.
+  - type: dropdown
+    id: entity
+    attributes:
+      label: Affected table
+      options:
+        - wilayas
+        - dairas
+        - communes
+    validations:
+      required: true
+  - type: input
+    id: record_id
+    attributes:
+      label: Record ID(s)
+      placeholder: "e.g., 862 or 1513"
+    validations:
+      required: true
+  - type: textarea
+    id: current_value
+    attributes:
+      label: Current value
+      placeholder: "e.g., nom_ar: الحسيان (بني ياحي"
+    validations:
+      required: true
+  - type: textarea
+    id: expected_value
+    attributes:
+      label: Expected / corrected value
+      placeholder: "e.g., nom_ar: الحسيان (بني ياحي)"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Reference / Source (optional)
+      placeholder: "Official Journal decree, ONS, Wikipedia, Google Maps link..."

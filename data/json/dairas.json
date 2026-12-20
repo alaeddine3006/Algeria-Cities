@@ -1,0 +1,3290 @@
+[
+  {
+    "id": 1,
+    "nom_fr": "Adrar",
+    "nom_ar": "أدرار",
+    "id_wilaya": 1
+  },
+  {
+    "id": 2,
+    "nom_fr": "Aoulef",
+    "nom_ar": "أولف",
+    "id_wilaya": 1
+  },
+  {
+    "id": 3,
+    "nom_fr": "Fenoughil",
+    "nom_ar": "فنوغيل",
+    "id_wilaya": 1
+  },
+  {
+    "id": 4,
+    "nom_fr": "Reggane",
+    "nom_ar": "رقان",
+    "id_wilaya": 1
+  },
+  {
+    "id": 5,
+    "nom_fr": "Tsabit",
+    "nom_ar": "تسابيت",
+    "id_wilaya": 1
+  },
+  {
+    "id": 6,
+    "nom_fr": "Zaouiat Kounta",
+    "nom_ar": "زاوية كنتة",
+    "id_wilaya": 1
+  },
+  {
+    "id": 7,
+    "nom_fr": "Abou El Hassane",
+    "nom_ar": "أبو الحسن",
+    "id_wilaya": 2
+  },
+  {
+    "id": 8,
+    "nom_fr": "Ain Merane",
+    "nom_ar": "عين مران",
+    "id_wilaya": 2
+  },
+  {
+    "id": 9,
+    "nom_fr": "Beni Haoua",
+    "nom_ar": "بني حواء",
+    "id_wilaya": 2
+  },
+  {
+    "id": 10,
+    "nom_fr": "Boukadir",
+    "nom_ar": "بوقادير",
+    "id_wilaya": 2
+  },
+  {
+    "id": 11,
+    "nom_fr": "Chlef",
+    "nom_ar": "الشلف",
+    "id_wilaya": 2
+  },
+  {
+    "id": 12,
+    "nom_fr": "El Karimia",
+    "nom_ar": "الكريمية",
+    "id_wilaya": 2
+  },
+  {
+    "id": 13,
+    "nom_fr": "El Marsa",
+    "nom_ar": "المرسى",
+    "id_wilaya": 2
+  },
+  {
+    "id": 14,
+    "nom_fr": "Oued Fodda",
+    "nom_ar": "وادي الفضة",
+    "id_wilaya": 2
+  },
+  {
+    "id": 15,
+    "nom_fr": "Ouled Ben Abdelkader",
+    "nom_ar": "أولاد بن عبد القادر",
+    "id_wilaya": 2
+  },
+  {
+    "id": 16,
+    "nom_fr": "Ouled Fares",
+    "nom_ar": "أولاد فارس",
+    "id_wilaya": 2
+  },
+  {
+    "id": 17,
+    "nom_fr": "Taougrit",
+    "nom_ar": "تاوقريت",
+    "id_wilaya": 2
+  },
+  {
+    "id": 18,
+    "nom_fr": "Tenes",
+    "nom_ar": "تنس",
+    "id_wilaya": 2
+  },
+  {
+    "id": 19,
+    "nom_fr": "Zeboudja",
+    "nom_ar": "الزبوجة",
+    "id_wilaya": 2
+  },
+  {
+    "id": 20,
+    "nom_fr": "Ain Madhi",
+    "nom_ar": "عين ماضي",
+    "id_wilaya": 3
+  },
+  {
+    "id": 21,
+    "nom_fr": "Gueltat Sidi Saad",
+    "nom_ar": "قتلة سيدي سعيد",
+    "id_wilaya": 3
+  },
+  {
+    "id": 22,
+    "nom_fr": "Hassi R'mel",
+    "nom_ar": "حاسي الرمل",
+    "id_wilaya": 3
+  },
+  {
+    "id": 23,
+    "nom_fr": "Ksar El Hirane",
+    "nom_ar": "قصر الحيران",
+    "id_wilaya": 3
+  },
+  {
+    "id": 24,
+    "nom_fr": "Laghouat",
+    "nom_ar": "الأغواط",
+    "id_wilaya": 3
+  },
+  {
+    "id": 25,
+    "nom_fr": "Sidi Makhlouf",
+    "nom_ar": "سيدي مخلوف",
+    "id_wilaya": 3
+  },
+  {
+    "id": 26,
+    "nom_fr": "Ain Babouche",
+    "nom_ar": "عين ببوش",
+    "id_wilaya": 4
+  },
+  {
+    "id": 27,
+    "nom_fr": "Ain Beida",
+    "nom_ar": "عين البيضاء",
+    "id_wilaya": 4
+  },
+  {
+    "id": 28,
+    "nom_fr": "Ain Fekroun",
+    "nom_ar": "عين فكرون",
+    "id_wilaya": 4
+  },
+  {
+    "id": 29,
+    "nom_fr": "Ain Kercha",
+    "nom_ar": "عين كرشة",
+    "id_wilaya": 4
+  },
+  {
+    "id": 30,
+    "nom_fr": "Ain M'lila",
+    "nom_ar": "عين مليلة",
+    "id_wilaya": 4
+  },
+  {
+    "id": 31,
+    "nom_fr": "Dhalaa",
+    "nom_ar": "الضلعة",
+    "id_wilaya": 4
+  },
+  {
+    "id": 32,
+    "nom_fr": "F'kirina",
+    "nom_ar": "فكيرينة",
+    "id_wilaya": 4
+  },
+  {
+    "id": 33,
+    "nom_fr": "Ksar Sbahi",
+    "nom_ar": "قصر الصباحي",
+    "id_wilaya": 4
+  },
+  {
+    "id": 34,
+    "nom_fr": "Meskiana",
+    "nom_ar": "مسكيانة",
+    "id_wilaya": 4
+  },
+  {
+    "id": 35,
+    "nom_fr": "Oum El Bouaghi",
+    "nom_ar": "أم البواقي",
+    "id_wilaya": 4
+  },
+  {
+    "id": 36,
+    "nom_fr": "Sigus",
+    "nom_ar": "سيقوس",
+    "id_wilaya": 4
+  },
+  {
+    "id": 37,
+    "nom_fr": "Souk Naamane",
+    "nom_ar": "سوق نعمان",
+    "id_wilaya": 4
+  },
+  {
+    "id": 38,
+    "nom_fr": "Ain Djasser",
+    "nom_ar": "عين جاسر",
+    "id_wilaya": 5
+  },
+  {
+    "id": 39,
+    "nom_fr": "Ain Touta",
+    "nom_ar": "عين التوتة",
+    "id_wilaya": 5
+  },
+  {
+    "id": 40,
+    "nom_fr": "Arris",
+    "nom_ar": "أريس",
+    "id_wilaya": 5
+  },
+  {
+    "id": 41,
+    "nom_fr": "Batna",
+    "nom_ar": "باتنة",
+    "id_wilaya": 5
+  },
+  {
+    "id": 42,
+    "nom_fr": "Bouzina",
+    "nom_ar": "بوزينة",
+    "id_wilaya": 5
+  },
+  {
+    "id": 43,
+    "nom_fr": "Chemora",
+    "nom_ar": "الشمرة",
+    "id_wilaya": 5
+  },
+  {
+    "id": 44,
+    "nom_fr": "El Madher",
+    "nom_ar": "المعذر",
+    "id_wilaya": 5
+  },
+  {
+    "id": 45,
+    "nom_fr": "Ichemoul",
+    "nom_ar": "إشمول",
+    "id_wilaya": 5
+  },
+  {
+    "id": 46,
+    "nom_fr": "Menaa",
+    "nom_ar": "منعة",
+    "id_wilaya": 5
+  },
+  {
+    "id": 47,
+    "nom_fr": "Merouana",
+    "nom_ar": "مروانة",
+    "id_wilaya": 5
+  },
+  {
+    "id": 48,
+    "nom_fr": "N'gaous",
+    "nom_ar": "نقاوس",
+    "id_wilaya": 5
+  },
+  {
+    "id": 49,
+    "nom_fr": "Ouled Si Slimane",
+    "nom_ar": "أولاد سي سليمان",
+    "id_wilaya": 5
+  },
+  {
+    "id": 50,
+    "nom_fr": "Ras El Aioun",
+    "nom_ar": "رأس العيون",
+    "id_wilaya": 5
+  },
+  {
+    "id": 51,
+    "nom_fr": "Seriana",
+    "nom_ar": "سريانة",
+    "id_wilaya": 5
+  },
+  {
+    "id": 52,
+    "nom_fr": "Tazoult",
+    "nom_ar": "تازولت",
+    "id_wilaya": 5
+  },
+  {
+    "id": 53,
+    "nom_fr": "Theniet El Abed",
+    "nom_ar": "ثنية العابد",
+    "id_wilaya": 5
+  },
+  {
+    "id": 54,
+    "nom_fr": "Timgad",
+    "nom_ar": "تيمقاد",
+    "id_wilaya": 5
+  },
+  {
+    "id": 55,
+    "nom_fr": "Tkout",
+    "nom_ar": "تكوت",
+    "id_wilaya": 5
+  },
+  {
+    "id": 56,
+    "nom_fr": "Adekar",
+    "nom_ar": "أدكار",
+    "id_wilaya": 6
+  },
+  {
+    "id": 57,
+    "nom_fr": "Akbou",
+    "nom_ar": "أقبو",
+    "id_wilaya": 6
+  },
+  {
+    "id": 58,
+    "nom_fr": "Amizour",
+    "nom_ar": "أميزور",
+    "id_wilaya": 6
+  },
+  {
+    "id": 59,
+    "nom_fr": "Aokas",
+    "nom_ar": "أوقاس",
+    "id_wilaya": 6
+  },
+  {
+    "id": 60,
+    "nom_fr": "Barbacha",
+    "nom_ar": "برباشة",
+    "id_wilaya": 6
+  },
+  {
+    "id": 61,
+    "nom_fr": "Bejaia",
+    "nom_ar": "بجاية",
+    "id_wilaya": 6
+  },
+  {
+    "id": 62,
+    "nom_fr": "Beni Maouche",
+    "nom_ar": "بني معوش",
+    "id_wilaya": 6
+  },
+  {
+    "id": 63,
+    "nom_fr": "Chemini",
+    "nom_ar": "شميني",
+    "id_wilaya": 6
+  },
+  {
+    "id": 64,
+    "nom_fr": "Darguina",
+    "nom_ar": "درقينة",
+    "id_wilaya": 6
+  },
+  {
+    "id": 65,
+    "nom_fr": "El Kseur",
+    "nom_ar": "القصر",
+    "id_wilaya": 6
+  },
+  {
+    "id": 66,
+    "nom_fr": "Ifri Ouzellaguene",
+    "nom_ar": "إفري أوزلاقن",
+    "id_wilaya": 6
+  },
+  {
+    "id": 67,
+    "nom_fr": "Ighil Ali",
+    "nom_ar": "إغيل علي",
+    "id_wilaya": 6
+  },
+  {
+    "id": 68,
+    "nom_fr": "Kherrata",
+    "nom_ar": "خراطة",
+    "id_wilaya": 6
+  },
+  {
+    "id": 69,
+    "nom_fr": "Seddouk",
+    "nom_ar": "صدوق",
+    "id_wilaya": 6
+  },
+  {
+    "id": 70,
+    "nom_fr": "Sidi Aich",
+    "nom_ar": "سيدي عيش",
+    "id_wilaya": 6
+  },
+  {
+    "id": 71,
+    "nom_fr": "Souk El Tenine",
+    "nom_ar": "سوق الإثنين",
+    "id_wilaya": 6
+  },
+  {
+    "id": 72,
+    "nom_fr": "Tazmalt",
+    "nom_ar": "تازملت",
+    "id_wilaya": 6
+  },
+  {
+    "id": 73,
+    "nom_fr": "Tichy",
+    "nom_ar": "تيشي",
+    "id_wilaya": 6
+  },
+  {
+    "id": 74,
+    "nom_fr": "Timezrit",
+    "nom_ar": "تيمزريت",
+    "id_wilaya": 6
+  },
+  {
+    "id": 75,
+    "nom_fr": "Biskra",
+    "nom_ar": "بسكرة",
+    "id_wilaya": 7
+  },
+  {
+    "id": 76,
+    "nom_fr": "Foughala",
+    "nom_ar": "فوغالة",
+    "id_wilaya": 7
+  },
+  {
+    "id": 77,
+    "nom_fr": "Mechouneche",
+    "nom_ar": "مشونش",
+    "id_wilaya": 7
+  },
+  {
+    "id": 78,
+    "nom_fr": "Ourlal",
+    "nom_ar": "أورلال",
+    "id_wilaya": 7
+  },
+  {
+    "id": 79,
+    "nom_fr": "Sidi Okba",
+    "nom_ar": "سيدي عقبة",
+    "id_wilaya": 7
+  },
+  {
+    "id": 80,
+    "nom_fr": "Tolga",
+    "nom_ar": "طولقة",
+    "id_wilaya": 7
+  },
+  {
+    "id": 81,
+    "nom_fr": "Zeribet El Oued",
+    "nom_ar": "زريبة الوادي",
+    "id_wilaya": 7
+  },
+  {
+    "id": 82,
+    "nom_fr": "Abadla",
+    "nom_ar": "العبادلة",
+    "id_wilaya": 8
+  },
+  {
+    "id": 83,
+    "nom_fr": "Bechar",
+    "nom_ar": "بشار",
+    "id_wilaya": 8
+  },
+  {
+    "id": 84,
+    "nom_fr": "Beni Ounif",
+    "nom_ar": "بني ونيف",
+    "id_wilaya": 8
+  },
+  {
+    "id": 85,
+    "nom_fr": "Kenadsa",
+    "nom_ar": "القنادسة",
+    "id_wilaya": 8
+  },
+  {
+    "id": 86,
+    "nom_fr": "Lahmar",
+    "nom_ar": "لحمر",
+    "id_wilaya": 8
+  },
+  {
+    "id": 87,
+    "nom_fr": "Tabelbala",
+    "nom_ar": "تبلبالة",
+    "id_wilaya": 8
+  },
+  {
+    "id": 88,
+    "nom_fr": "Taghit",
+    "nom_ar": "تاغيت",
+    "id_wilaya": 8
+  },
+  {
+    "id": 89,
+    "nom_fr": "Blida",
+    "nom_ar": "البليدة",
+    "id_wilaya": 9
+  },
+  {
+    "id": 90,
+    "nom_fr": "Boufarik",
+    "nom_ar": "بوفاريك",
+    "id_wilaya": 9
+  },
+  {
+    "id": 91,
+    "nom_fr": "Bougara",
+    "nom_ar": "بوقرة",
+    "id_wilaya": 9
+  },
+  {
+    "id": 92,
+    "nom_fr": "Bouinan",
+    "nom_ar": "بوعينان",
+    "id_wilaya": 9
+  },
+  {
+    "id": 93,
+    "nom_fr": "El Affroun",
+    "nom_ar": "العفرون",
+    "id_wilaya": 9
+  },
+  {
+    "id": 94,
+    "nom_fr": "Larbaa",
+    "nom_ar": "الأربعاء",
+    "id_wilaya": 9
+  },
+  {
+    "id": 95,
+    "nom_fr": "Meftah",
+    "nom_ar": "مفتاح",
+    "id_wilaya": 9
+  },
+  {
+    "id": 96,
+    "nom_fr": "Mouzaia",
+    "nom_ar": "موزاية",
+    "id_wilaya": 9
+  },
+  {
+    "id": 97,
+    "nom_fr": "Oued El Alleug",
+    "nom_ar": "وادي العلايق",
+    "id_wilaya": 9
+  },
+  {
+    "id": 98,
+    "nom_fr": "Ouled Yaich",
+    "nom_ar": "أولاد يعيش",
+    "id_wilaya": 9
+  },
+  {
+    "id": 99,
+    "nom_fr": "Ain Bessem",
+    "nom_ar": "عين بسام",
+    "id_wilaya": 10
+  },
+  {
+    "id": 100,
+    "nom_fr": "Bechloul",
+    "nom_ar": "بشلول",
+    "id_wilaya": 10
+  },
+  {
+    "id": 101,
+    "nom_fr": "Bir Ghbalou",
+    "nom_ar": "بئر غبالو",
+    "id_wilaya": 10
+  },
+  {
+    "id": 102,
+    "nom_fr": "Bordj Okhriss",
+    "nom_ar": "برج أوخريص",
+    "id_wilaya": 10
+  },
+  {
+    "id": 103,
+    "nom_fr": "Bouira",
+    "nom_ar": "البويرة",
+    "id_wilaya": 10
+  },
+  {
+    "id": 104,
+    "nom_fr": "El Hachimia",
+    "nom_ar": "الهاشمية",
+    "id_wilaya": 10
+  },
+  {
+    "id": 105,
+    "nom_fr": "Haizer",
+    "nom_ar": "الحيزر",
+    "id_wilaya": 10
+  },
+  {
+    "id": 106,
+    "nom_fr": "Kadiria",
+    "nom_ar": "القادرية",
+    "id_wilaya": 10
+  },
+  {
+    "id": 107,
+    "nom_fr": "Lakhdaria",
+    "nom_ar": "الأخضرية",
+    "id_wilaya": 10
+  },
+  {
+    "id": 108,
+    "nom_fr": "M'chedallah",
+    "nom_ar": "مشد الله",
+    "id_wilaya": 10
+  },
+  {
+    "id": 109,
+    "nom_fr": "Souk El Khemis",
+    "nom_ar": "سوق الخميس",
+    "id_wilaya": 10
+  },
+  {
+    "id": 110,
+    "nom_fr": "Sour El Ghozlane",
+    "nom_ar": "سور الغزلان",
+    "id_wilaya": 10
+  },
+  {
+    "id": 111,
+    "nom_fr": "Silet",
+    "nom_ar": "سيلت",
+    "id_wilaya": 11
+  },
+  {
+    "id": 112,
+    "nom_fr": "Tamanrasset",
+    "nom_ar": "تمنراست",
+    "id_wilaya": 11
+  },
+  {
+    "id": 113,
+    "nom_fr": "Tazrouk",
+    "nom_ar": "تاظروك",
+    "id_wilaya": 11
+  },
+  {
+    "id": 114,
+    "nom_fr": "Bir Mokadem",
+    "nom_ar": "بئر مقدم",
+    "id_wilaya": 12
+  },
+  {
+    "id": 115,
+    "nom_fr": "Cheria",
+    "nom_ar": "الشريعة",
+    "id_wilaya": 12
+  },
+  {
+    "id": 116,
+    "nom_fr": "El Aouinet",
+    "nom_ar": "العوينات",
+    "id_wilaya": 12
+  },
+  {
+    "id": 117,
+    "nom_fr": "El Kouif",
+    "nom_ar": "الكويف",
+    "id_wilaya": 12
+  },
+  {
+    "id": 118,
+    "nom_fr": "El Malabiod",
+    "nom_ar": "الماء الابيض",
+    "id_wilaya": 12
+  },
+  {
+    "id": 119,
+    "nom_fr": "El Ogla",
+    "nom_ar": "العقلة",
+    "id_wilaya": 12
+  },
+  {
+    "id": 120,
+    "nom_fr": "Morsott",
+    "nom_ar": "مرسط",
+    "id_wilaya": 12
+  },
+  {
+    "id": 121,
+    "nom_fr": "Ouenza",
+    "nom_ar": "الونزة",
+    "id_wilaya": 12
+  },
+  {
+    "id": 122,
+    "nom_fr": "Oum Ali",
+    "nom_ar": "أم علي",
+    "id_wilaya": 12
+  },
+  {
+    "id": 123,
+    "nom_fr": "Tebessa",
+    "nom_ar": "تبسة",
+    "id_wilaya": 12
+  },
+  {
+    "id": 124,
+    "nom_fr": "Ain Tellout",
+    "nom_ar": "عين تالوت",
+    "id_wilaya": 13
+  },
+  {
+    "id": 125,
+    "nom_fr": "Bab El Assa",
+    "nom_ar": "باب العسة",
+    "id_wilaya": 13
+  },
+  {
+    "id": 126,
+    "nom_fr": "Beni Boussaid",
+    "nom_ar": "بني بوسعيد",
+    "id_wilaya": 13
+  },
+  {
+    "id": 127,
+    "nom_fr": "Bensekrane",
+    "nom_ar": "بن سكران",
+    "id_wilaya": 13
+  },
+  {
+    "id": 128,
+    "nom_fr": "Chetouane",
+    "nom_ar": "شتوان",
+    "id_wilaya": 13
+  },
+  {
+    "id": 129,
+    "nom_fr": "Fellaoucene",
+    "nom_ar": "فلاوسن",
+    "id_wilaya": 13
+  },
+  {
+    "id": 130,
+    "nom_fr": "Ghazaouet",
+    "nom_ar": "الغزوات",
+    "id_wilaya": 13
+  },
+  {
+    "id": 131,
+    "nom_fr": "Hennaya",
+    "nom_ar": "الحناية",
+    "id_wilaya": 13
+  },
+  {
+    "id": 132,
+    "nom_fr": "Honnaine",
+    "nom_ar": "هنين",
+    "id_wilaya": 13
+  },
+  {
+    "id": 133,
+    "nom_fr": "Maghnia",
+    "nom_ar": "مغنية",
+    "id_wilaya": 13
+  },
+  {
+    "id": 134,
+    "nom_fr": "Mansourah",
+    "nom_ar": "منصورة",
+    "id_wilaya": 13
+  },
+  {
+    "id": 135,
+    "nom_fr": "Marsa Ben Mehdi",
+    "nom_ar": "مرسى بن مهيدي",
+    "id_wilaya": 13
+  },
+  {
+    "id": 136,
+    "nom_fr": "Nedroma",
+    "nom_ar": "ندرومة",
+    "id_wilaya": 13
+  },
+  {
+    "id": 137,
+    "nom_fr": "Ouled Mimoun",
+    "nom_ar": "أولاد ميمون",
+    "id_wilaya": 13
+  },
+  {
+    "id": 138,
+    "nom_fr": "Remchi",
+    "nom_ar": "الرمشي",
+    "id_wilaya": 13
+  },
+  {
+    "id": 139,
+    "nom_fr": "Sabra",
+    "nom_ar": "صبرة",
+    "id_wilaya": 13
+  },
+  {
+    "id": 140,
+    "nom_fr": "Tlemcen",
+    "nom_ar": "تلمسان",
+    "id_wilaya": 13
+  },
+  {
+    "id": 141,
+    "nom_fr": "Ain Deheb",
+    "nom_ar": "عين الذهب",
+    "id_wilaya": 14
+  },
+  {
+    "id": 142,
+    "nom_fr": "Ain Kermes",
+    "nom_ar": "عين كرمس",
+    "id_wilaya": 14
+  },
+  {
+    "id": 143,
+    "nom_fr": "Dahmouni",
+    "nom_ar": "دحموني",
+    "id_wilaya": 14
+  },
+  {
+    "id": 144,
+    "nom_fr": "Frenda",
+    "nom_ar": "فرندة",
+    "id_wilaya": 14
+  },
+  {
+    "id": 145,
+    "nom_fr": "Mahdia",
+    "nom_ar": "مهدية",
+    "id_wilaya": 14
+  },
+  {
+    "id": 146,
+    "nom_fr": "Mechraa Sfa",
+    "nom_ar": "مشرع الصفا",
+    "id_wilaya": 14
+  },
+  {
+    "id": 147,
+    "nom_fr": "Medroussa",
+    "nom_ar": "مدروسة",
+    "id_wilaya": 14
+  },
+  {
+    "id": 148,
+    "nom_fr": "Meghila",
+    "nom_ar": "مغيلة",
+    "id_wilaya": 14
+  },
+  {
+    "id": 149,
+    "nom_fr": "Oued Lili",
+    "nom_ar": "وادي ليلي",
+    "id_wilaya": 14
+  },
+  {
+    "id": 150,
+    "nom_fr": "Rahouia",
+    "nom_ar": "رحوية",
+    "id_wilaya": 14
+  },
+  {
+    "id": 151,
+    "nom_fr": "Sougueur",
+    "nom_ar": "السوقر",
+    "id_wilaya": 14
+  },
+  {
+    "id": 152,
+    "nom_fr": "Tiaret",
+    "nom_ar": "تيارت",
+    "id_wilaya": 14
+  },
+  {
+    "id": 153,
+    "nom_fr": "Ain El Hammam",
+    "nom_ar": "عين الحمام",
+    "id_wilaya": 15
+  },
+  {
+    "id": 154,
+    "nom_fr": "Azazga",
+    "nom_ar": "عزازقة",
+    "id_wilaya": 15
+  },
+  {
+    "id": 155,
+    "nom_fr": "Azeffoun",
+    "nom_ar": "أزفون",
+    "id_wilaya": 15
+  },
+  {
+    "id": 156,
+    "nom_fr": "Beni Douala",
+    "nom_ar": "بني دوالة",
+    "id_wilaya": 15
+  },
+  {
+    "id": 157,
+    "nom_fr": "Benni Yenni",
+    "nom_ar": "بني يني",
+    "id_wilaya": 15
+  },
+  {
+    "id": 158,
+    "nom_fr": "Boghni",
+    "nom_ar": "بوغني",
+    "id_wilaya": 15
+  },
+  {
+    "id": 159,
+    "nom_fr": "Bouzeguene",
+    "nom_ar": "بوزقن",
+    "id_wilaya": 15
+  },
+  {
+    "id": 160,
+    "nom_fr": "Draa Ben Khedda",
+    "nom_ar": "ذراع بن خدة",
+    "id_wilaya": 15
+  },
+  {
+    "id": 161,
+    "nom_fr": "Draa El Mizan",
+    "nom_ar": "ذراع الميزان",
+    "id_wilaya": 15
+  },
+  {
+    "id": 162,
+    "nom_fr": "Iferhounene",
+    "nom_ar": "إفرحونان",
+    "id_wilaya": 15
+  },
+  {
+    "id": 163,
+    "nom_fr": "Larbaa Nath Iraten",
+    "nom_ar": "الأربعاء ناث إيراثن",
+    "id_wilaya": 15
+  },
+  {
+    "id": 164,
+    "nom_fr": "Maatkas",
+    "nom_ar": "معاتقة",
+    "id_wilaya": 15
+  },
+  {
+    "id": 165,
+    "nom_fr": "Makouda",
+    "nom_ar": "ماكودة",
+    "id_wilaya": 15
+  },
+  {
+    "id": 166,
+    "nom_fr": "Mekla",
+    "nom_ar": "مقلع",
+    "id_wilaya": 15
+  },
+  {
+    "id": 167,
+    "nom_fr": "Ouacif",
+    "nom_ar": "واسيف",
+    "id_wilaya": 15
+  },
+  {
+    "id": 168,
+    "nom_fr": "Ouadhias",
+    "nom_ar": "واضية",
+    "id_wilaya": 15
+  },
+  {
+    "id": 169,
+    "nom_fr": "Ouaguenoun",
+    "nom_ar": "واقنون",
+    "id_wilaya": 15
+  },
+  {
+    "id": 170,
+    "nom_fr": "Tigzirt",
+    "nom_ar": "تيقزيرت",
+    "id_wilaya": 15
+  },
+  {
+    "id": 171,
+    "nom_fr": "Tizi Ouzou",
+    "nom_ar": "تيزي وزو",
+    "id_wilaya": 15
+  },
+  {
+    "id": 172,
+    "nom_fr": "Tizi Rached",
+    "nom_ar": "تيزي راشد",
+    "id_wilaya": 15
+  },
+  {
+    "id": 173,
+    "nom_fr": "Tizi-Ghenif",
+    "nom_ar": "تيزي غنيف",
+    "id_wilaya": 15
+  },
+  {
+    "id": 174,
+    "nom_fr": "Bab El Oued",
+    "nom_ar": "باب الوادي",
+    "id_wilaya": 16
+  },
+  {
+    "id": 175,
+    "nom_fr": "Baraki",
+    "nom_ar": "براقي",
+    "id_wilaya": 16
+  },
+  {
+    "id": 176,
+    "nom_fr": "Bir Mourad Rais",
+    "nom_ar": "بئر مراد رايس",
+    "id_wilaya": 16
+  },
+  {
+    "id": 177,
+    "nom_fr": "Birtouta",
+    "nom_ar": "بئر توتة",
+    "id_wilaya": 16
+  },
+  {
+    "id": 178,
+    "nom_fr": "Bouzareah",
+    "nom_ar": "بوزريعة",
+    "id_wilaya": 16
+  },
+  {
+    "id": 179,
+    "nom_fr": "Cheraga",
+    "nom_ar": "الشراقة",
+    "id_wilaya": 16
+  },
+  {
+    "id": 180,
+    "nom_fr": "Dar El Beida",
+    "nom_ar": "الدار البيضاء",
+    "id_wilaya": 16
+  },
+  {
+    "id": 181,
+    "nom_fr": "Draria",
+    "nom_ar": "الدرارية",
+    "id_wilaya": 16
+  },
+  {
+    "id": 182,
+    "nom_fr": "El Harrach",
+    "nom_ar": "الحراش",
+    "id_wilaya": 16
+  },
+  {
+    "id": 183,
+    "nom_fr": "Hussein Dey",
+    "nom_ar": "حسين داي",
+    "id_wilaya": 16
+  },
+  {
+    "id": 184,
+    "nom_fr": "Rouiba",
+    "nom_ar": "الرويبة",
+    "id_wilaya": 16
+  },
+  {
+    "id": 185,
+    "nom_fr": "Sidi M'hamed",
+    "nom_ar": "سيدي امحمد",
+    "id_wilaya": 16
+  },
+  {
+    "id": 186,
+    "nom_fr": "Zeralda",
+    "nom_ar": "زرالدة",
+    "id_wilaya": 16
+  },
+  {
+    "id": 187,
+    "nom_fr": "Ain El Ibel",
+    "nom_ar": "عين الإبل",
+    "id_wilaya": 17
+  },
+  {
+    "id": 188,
+    "nom_fr": "Charef",
+    "nom_ar": "الشارف",
+    "id_wilaya": 17
+  },
+  {
+    "id": 189,
+    "nom_fr": "Dar Chioukh",
+    "nom_ar": "دار الشيوخ",
+    "id_wilaya": 17
+  },
+  {
+    "id": 190,
+    "nom_fr": "Djelfa",
+    "nom_ar": "الجلفة",
+    "id_wilaya": 17
+  },
+  {
+    "id": 191,
+    "nom_fr": "El Idrissia",
+    "nom_ar": "الادريسية",
+    "id_wilaya": 17
+  },
+  {
+    "id": 192,
+    "nom_fr": "Hassi Bahbah",
+    "nom_ar": "حاسي بحبح",
+    "id_wilaya": 17
+  },
+  {
+    "id": 193,
+    "nom_fr": "Chekfa",
+    "nom_ar": "الشقفة",
+    "id_wilaya": 18
+  },
+  {
+    "id": 194,
+    "nom_fr": "Djimla",
+    "nom_ar": "جيملة",
+    "id_wilaya": 18
+  },
+  {
+    "id": 195,
+    "nom_fr": "El Ancer",
+    "nom_ar": "العنصر",
+    "id_wilaya": 18
+  },
+  {
+    "id": 196,
+    "nom_fr": "El Aouana",
+    "nom_ar": "العوانة",
+    "id_wilaya": 18
+  },
+  {
+    "id": 197,
+    "nom_fr": "El Milia",
+    "nom_ar": "الميلية",
+    "id_wilaya": 18
+  },
+  {
+    "id": 198,
+    "nom_fr": "Jijel",
+    "nom_ar": "جيجل",
+    "id_wilaya": 18
+  },
+  {
+    "id": 199,
+    "nom_fr": "Settara",
+    "nom_ar": "السطارة",
+    "id_wilaya": 18
+  },
+  {
+    "id": 200,
+    "nom_fr": "Sidi Marouf",
+    "nom_ar": "سيدي معروف",
+    "id_wilaya": 18
+  },
+  {
+    "id": 201,
+    "nom_fr": "Taher",
+    "nom_ar": "الطاهير",
+    "id_wilaya": 18
+  },
+  {
+    "id": 202,
+    "nom_fr": "Texenna",
+    "nom_ar": "تاكسنة",
+    "id_wilaya": 18
+  },
+  {
+    "id": 203,
+    "nom_fr": "Ziamah Mansouriah",
+    "nom_ar": "زيامة منصورية",
+    "id_wilaya": 18
+  },
+  {
+    "id": 204,
+    "nom_fr": "Ain Arnat",
+    "nom_ar": "عين أرنات",
+    "id_wilaya": 19
+  },
+  {
+    "id": 205,
+    "nom_fr": "Ain Azel",
+    "nom_ar": "عين أزال",
+    "id_wilaya": 19
+  },
+  {
+    "id": 206,
+    "nom_fr": "Ain El Kebira",
+    "nom_ar": "عين الكبيرة",
+    "id_wilaya": 19
+  },
+  {
+    "id": 207,
+    "nom_fr": "Ain Oulmene",
+    "nom_ar": "عين ولمان",
+    "id_wilaya": 19
+  },
+  {
+    "id": 208,
+    "nom_fr": "Amoucha",
+    "nom_ar": "عموشة",
+    "id_wilaya": 19
+  },
+  {
+    "id": 209,
+    "nom_fr": "Babor",
+    "nom_ar": "بابور",
+    "id_wilaya": 19
+  },
+  {
+    "id": 210,
+    "nom_fr": "Beni Aziz",
+    "nom_ar": "بني عزيز",
+    "id_wilaya": 19
+  },
+  {
+    "id": 211,
+    "nom_fr": "Beni Ourtilane",
+    "nom_ar": "بني ورتيلان",
+    "id_wilaya": 19
+  },
+  {
+    "id": 212,
+    "nom_fr": "Bir El Arch",
+    "nom_ar": "بئر العرش",
+    "id_wilaya": 19
+  },
+  {
+    "id": 213,
+    "nom_fr": "Bouandas",
+    "nom_ar": "بوعنداس",
+    "id_wilaya": 19
+  },
+  {
+    "id": 214,
+    "nom_fr": "Bougaa",
+    "nom_ar": "بوقاعة",
+    "id_wilaya": 19
+  },
+  {
+    "id": 215,
+    "nom_fr": "Djemila",
+    "nom_ar": "جميلة",
+    "id_wilaya": 19
+  },
+  {
+    "id": 216,
+    "nom_fr": "El Eulma",
+    "nom_ar": "العلمة",
+    "id_wilaya": 19
+  },
+  {
+    "id": 217,
+    "nom_fr": "Guenzet",
+    "nom_ar": "قنزات",
+    "id_wilaya": 19
+  },
+  {
+    "id": 218,
+    "nom_fr": "Guidjel",
+    "nom_ar": "قجال",
+    "id_wilaya": 19
+  },
+  {
+    "id": 219,
+    "nom_fr": "Hammam Guergour",
+    "nom_ar": "حمام قرقور",
+    "id_wilaya": 19
+  },
+  {
+    "id": 220,
+    "nom_fr": "Hammam Sokhna",
+    "nom_ar": "حمام السخنة",
+    "id_wilaya": 19
+  },
+  {
+    "id": 221,
+    "nom_fr": "Maoklane",
+    "nom_ar": "ماوكلان",
+    "id_wilaya": 19
+  },
+  {
+    "id": 222,
+    "nom_fr": "Salah Bey",
+    "nom_ar": "صالح باي",
+    "id_wilaya": 19
+  },
+  {
+    "id": 223,
+    "nom_fr": "Setif",
+    "nom_ar": "سطيف",
+    "id_wilaya": 19
+  },
+  {
+    "id": 224,
+    "nom_fr": "Ain El Hadjar",
+    "nom_ar": "عين الحجر",
+    "id_wilaya": 20
+  },
+  {
+    "id": 225,
+    "nom_fr": "El Hassasna",
+    "nom_ar": "الحساسنة",
+    "id_wilaya": 20
+  },
+  {
+    "id": 226,
+    "nom_fr": "Ouled Brahim",
+    "nom_ar": "أولاد ابراهيم",
+    "id_wilaya": 20
+  },
+  {
+    "id": 227,
+    "nom_fr": "Saida",
+    "nom_ar": "سعيدة",
+    "id_wilaya": 20
+  },
+  {
+    "id": 228,
+    "nom_fr": "Sidi Boubekeur",
+    "nom_ar": "سيدي بوبكر",
+    "id_wilaya": 20
+  },
+  {
+    "id": 229,
+    "nom_fr": "Youb",
+    "nom_ar": "يوب",
+    "id_wilaya": 20
+  },
+  {
+    "id": 230,
+    "nom_fr": "Ain Kechra",
+    "nom_ar": "عين قشرة",
+    "id_wilaya": 21
+  },
+  {
+    "id": 231,
+    "nom_fr": "Azzaba",
+    "nom_ar": "عزابة",
+    "id_wilaya": 21
+  },
+  {
+    "id": 232,
+    "nom_fr": "Ben Azzouz",
+    "nom_ar": "بن عزوز",
+    "id_wilaya": 21
+  },
+  {
+    "id": 233,
+    "nom_fr": "Collo",
+    "nom_ar": "القل",
+    "id_wilaya": 21
+  },
+  {
+    "id": 234,
+    "nom_fr": "El Hadaiek",
+    "nom_ar": "الحدائق",
+    "id_wilaya": 21
+  },
+  {
+    "id": 235,
+    "nom_fr": "El Harrouch",
+    "nom_ar": "الحروش",
+    "id_wilaya": 21
+  },
+  {
+    "id": 236,
+    "nom_fr": "Ouled Attia",
+    "nom_ar": "أولاد عطية",
+    "id_wilaya": 21
+  },
+  {
+    "id": 237,
+    "nom_fr": "Oum Toub",
+    "nom_ar": "أم الطوب",
+    "id_wilaya": 21
+  },
+  {
+    "id": 238,
+    "nom_fr": "Ramdane Djamel",
+    "nom_ar": "رمضان جمال",
+    "id_wilaya": 21
+  },
+  {
+    "id": 239,
+    "nom_fr": "Sidi Mezghiche",
+    "nom_ar": "سيدي مزغيش",
+    "id_wilaya": 21
+  },
+  {
+    "id": 240,
+    "nom_fr": "Skikda",
+    "nom_ar": "سكيكدة",
+    "id_wilaya": 21
+  },
+  {
+    "id": 241,
+    "nom_fr": "Tamalous",
+    "nom_ar": "تمالوس",
+    "id_wilaya": 21
+  },
+  {
+    "id": 242,
+    "nom_fr": "Zitouna",
+    "nom_ar": "الزيتونة",
+    "id_wilaya": 21
+  },
+  {
+    "id": 243,
+    "nom_fr": "Ain El Berd",
+    "nom_ar": "عين البرد",
+    "id_wilaya": 22
+  },
+  {
+    "id": 244,
+    "nom_fr": "Ben Badis",
+    "nom_ar": "بن باديس",
+    "id_wilaya": 22
+  },
+  {
+    "id": 245,
+    "nom_fr": "Marhoum",
+    "nom_ar": "مرحوم",
+    "id_wilaya": 22
+  },
+  {
+    "id": 246,
+    "nom_fr": "Merine",
+    "nom_ar": "مرين",
+    "id_wilaya": 22
+  },
+  {
+    "id": 247,
+    "nom_fr": "Mostefa Ben Brahim",
+    "nom_ar": "مصطفى بن ابراهيم",
+    "id_wilaya": 22
+  },
+  {
+    "id": 248,
+    "nom_fr": "Moulay Slissen",
+    "nom_ar": "مولاي سليسن",
+    "id_wilaya": 22
+  },
+  {
+    "id": 249,
+    "nom_fr": "Ras El Ma",
+    "nom_ar": "راس الماء",
+    "id_wilaya": 22
+  },
+  {
+    "id": 250,
+    "nom_fr": "Sfisef",
+    "nom_ar": "سفيزف",
+    "id_wilaya": 22
+  },
+  {
+    "id": 251,
+    "nom_fr": "Sidi Ali Ben Youb",
+    "nom_ar": "سيدي علي بن يوب",
+    "id_wilaya": 22
+  },
+  {
+    "id": 252,
+    "nom_fr": "Sidi Ali Boussidi",
+    "nom_ar": "سيدي علي بوسيدي",
+    "id_wilaya": 22
+  },
+  {
+    "id": 253,
+    "nom_fr": "Sidi Bel Abbes",
+    "nom_ar": "سيدي بلعباس",
+    "id_wilaya": 22
+  },
+  {
+    "id": 254,
+    "nom_fr": "Sidi Lahcene",
+    "nom_ar": "سيدي لحسن",
+    "id_wilaya": 22
+  },
+  {
+    "id": 255,
+    "nom_fr": "Telagh",
+    "nom_ar": "تلاغ",
+    "id_wilaya": 22
+  },
+  {
+    "id": 256,
+    "nom_fr": "Tenira",
+    "nom_ar": "تنيرة",
+    "id_wilaya": 22
+  },
+  {
+    "id": 257,
+    "nom_fr": "Tessala",
+    "nom_ar": "تسالة",
+    "id_wilaya": 22
+  },
+  {
+    "id": 258,
+    "nom_fr": "Ain El Berda",
+    "nom_ar": "عين الباردة",
+    "id_wilaya": 23
+  },
+  {
+    "id": 259,
+    "nom_fr": "Annaba",
+    "nom_ar": "عنابة",
+    "id_wilaya": 23
+  },
+  {
+    "id": 260,
+    "nom_fr": "Berrahal",
+    "nom_ar": "برحال",
+    "id_wilaya": 23
+  },
+  {
+    "id": 261,
+    "nom_fr": "Chetaibi",
+    "nom_ar": "شطايبي",
+    "id_wilaya": 23
+  },
+  {
+    "id": 262,
+    "nom_fr": "El Bouni",
+    "nom_ar": "البوني",
+    "id_wilaya": 23
+  },
+  {
+    "id": 263,
+    "nom_fr": "El Hadjar",
+    "nom_ar": "الحجار",
+    "id_wilaya": 23
+  },
+  {
+    "id": 264,
+    "nom_fr": "Ain Hessainia",
+    "nom_ar": "عين حساينية",
+    "id_wilaya": 24
+  },
+  {
+    "id": 265,
+    "nom_fr": "Ain Makhlouf",
+    "nom_ar": "عين مخلوف",
+    "id_wilaya": 24
+  },
+  {
+    "id": 266,
+    "nom_fr": "Bouchegouf",
+    "nom_ar": "بوشقوف",
+    "id_wilaya": 24
+  },
+  {
+    "id": 267,
+    "nom_fr": "Guelaat Bousbaa",
+    "nom_ar": "قلعة بوصبع",
+    "id_wilaya": 24
+  },
+  {
+    "id": 268,
+    "nom_fr": "Guelma",
+    "nom_ar": "قالمة",
+    "id_wilaya": 24
+  },
+  {
+    "id": 269,
+    "nom_fr": "Hammam Debagh",
+    "nom_ar": "حمام دباغ",
+    "id_wilaya": 24
+  },
+  {
+    "id": 270,
+    "nom_fr": "Hammam N'bails",
+    "nom_ar": "حمام النبايل",
+    "id_wilaya": 24
+  },
+  {
+    "id": 271,
+    "nom_fr": "Heliopolis",
+    "nom_ar": "هيليوبوليس",
+    "id_wilaya": 24
+  },
+  {
+    "id": 272,
+    "nom_fr": "Khezaras",
+    "nom_ar": "خزارة",
+    "id_wilaya": 24
+  },
+  {
+    "id": 273,
+    "nom_fr": "Oued Zenati",
+    "nom_ar": "وادي الزناتي",
+    "id_wilaya": 24
+  },
+  {
+    "id": 274,
+    "nom_fr": "Ain Abid",
+    "nom_ar": "عين عبيد",
+    "id_wilaya": 25
+  },
+  {
+    "id": 275,
+    "nom_fr": "Constantine",
+    "nom_ar": "قسنطينة",
+    "id_wilaya": 25
+  },
+  {
+    "id": 276,
+    "nom_fr": "El Khroub",
+    "nom_ar": "الخروب",
+    "id_wilaya": 25
+  },
+  {
+    "id": 277,
+    "nom_fr": "Hamma Bouziane",
+    "nom_ar": "حامة بوزيان",
+    "id_wilaya": 25
+  },
+  {
+    "id": 278,
+    "nom_fr": "Ibn Ziad",
+    "nom_ar": "ابن زياد",
+    "id_wilaya": 25
+  },
+  {
+    "id": 279,
+    "nom_fr": "Zighoud Youcef",
+    "nom_ar": "زيغود يوسف",
+    "id_wilaya": 25
+  },
+  {
+    "id": 280,
+    "nom_fr": "Ain Boucif",
+    "nom_ar": "عين بوسيف",
+    "id_wilaya": 26
+  },
+  {
+    "id": 281,
+    "nom_fr": "Beni Slimane",
+    "nom_ar": "بني سليمان",
+    "id_wilaya": 26
+  },
+  {
+    "id": 282,
+    "nom_fr": "Berrouaghia",
+    "nom_ar": "البرواقية",
+    "id_wilaya": 26
+  },
+  {
+    "id": 283,
+    "nom_fr": "Chellalat El Adhaoura",
+    "nom_ar": "شلالة العذاورة",
+    "id_wilaya": 26
+  },
+  {
+    "id": 284,
+    "nom_fr": "El Azizia",
+    "nom_ar": "العزيزية",
+    "id_wilaya": 26
+  },
+  {
+    "id": 285,
+    "nom_fr": "El Omaria",
+    "nom_ar": "العمارية",
+    "id_wilaya": 26
+  },
+  {
+    "id": 286,
+    "nom_fr": "Guelb El Kebir",
+    "nom_ar": "القلب الكبير",
+    "id_wilaya": 26
+  },
+  {
+    "id": 287,
+    "nom_fr": "Medea",
+    "nom_ar": "المدية",
+    "id_wilaya": 26
+  },
+  {
+    "id": 288,
+    "nom_fr": "Ouamri",
+    "nom_ar": "عوامري",
+    "id_wilaya": 26
+  },
+  {
+    "id": 289,
+    "nom_fr": "Ouled Antar",
+    "nom_ar": "أولاد عنتر",
+    "id_wilaya": 26
+  },
+  {
+    "id": 290,
+    "nom_fr": "Ouzera",
+    "nom_ar": "وزرة",
+    "id_wilaya": 26
+  },
+  {
+    "id": 291,
+    "nom_fr": "Seghouane",
+    "nom_ar": "سغوان",
+    "id_wilaya": 26
+  },
+  {
+    "id": 292,
+    "nom_fr": "Si Mahdjoub",
+    "nom_ar": "سي المحجوب",
+    "id_wilaya": 26
+  },
+  {
+    "id": 293,
+    "nom_fr": "Sidi Naamane",
+    "nom_ar": "سيدي نعمان",
+    "id_wilaya": 26
+  },
+  {
+    "id": 294,
+    "nom_fr": "Tablat",
+    "nom_ar": "تابلاط",
+    "id_wilaya": 26
+  },
+  {
+    "id": 295,
+    "nom_fr": "Achaacha",
+    "nom_ar": "عشعاشة",
+    "id_wilaya": 27
+  },
+  {
+    "id": 296,
+    "nom_fr": "Ain Nouicy",
+    "nom_ar": "عين نويسي",
+    "id_wilaya": 27
+  },
+  {
+    "id": 297,
+    "nom_fr": "Ain Tedeles",
+    "nom_ar": "عين تادلس",
+    "id_wilaya": 27
+  },
+  {
+    "id": 298,
+    "nom_fr": "Bouguirat",
+    "nom_ar": "بوقيراط",
+    "id_wilaya": 27
+  },
+  {
+    "id": 299,
+    "nom_fr": "Hassi Mameche",
+    "nom_ar": "حاسي ماماش",
+    "id_wilaya": 27
+  },
+  {
+    "id": 300,
+    "nom_fr": "Kheir Eddine",
+    "nom_ar": "خير الدين",
+    "id_wilaya": 27
+  },
+  {
+    "id": 301,
+    "nom_fr": "Mesra",
+    "nom_ar": "ماسرة",
+    "id_wilaya": 27
+  },
+  {
+    "id": 302,
+    "nom_fr": "Mostaganem",
+    "nom_ar": "مستغانم",
+    "id_wilaya": 27
+  },
+  {
+    "id": 303,
+    "nom_fr": "Sidi Ali",
+    "nom_ar": "سيدي علي",
+    "id_wilaya": 27
+  },
+  {
+    "id": 304,
+    "nom_fr": "Sidi Lakhdar",
+    "nom_ar": "سيدي لخضر",
+    "id_wilaya": 27
+  },
+  {
+    "id": 305,
+    "nom_fr": "Ain El Hadjel",
+    "nom_ar": "عين الحجل",
+    "id_wilaya": 28
+  },
+  {
+    "id": 306,
+    "nom_fr": "Ain El Melh",
+    "nom_ar": "عين الملح",
+    "id_wilaya": 28
+  },
+  {
+    "id": 307,
+    "nom_fr": "Chellal",
+    "nom_ar": "شلال",
+    "id_wilaya": 28
+  },
+  {
+    "id": 308,
+    "nom_fr": "Hammam Dalaa",
+    "nom_ar": "حمام الضلعة",
+    "id_wilaya": 28
+  },
+  {
+    "id": 309,
+    "nom_fr": "M'sila",
+    "nom_ar": "المسيلة",
+    "id_wilaya": 28
+  },
+  {
+    "id": 310,
+    "nom_fr": "Magra",
+    "nom_ar": "مقرة",
+    "id_wilaya": 28
+  },
+  {
+    "id": 311,
+    "nom_fr": "Medjedel",
+    "nom_ar": "امجدل",
+    "id_wilaya": 28
+  },
+  {
+    "id": 312,
+    "nom_fr": "Ouled Derradj",
+    "nom_ar": "أولاد دراج",
+    "id_wilaya": 28
+  },
+  {
+    "id": 313,
+    "nom_fr": "Sidi Aissa",
+    "nom_ar": "سيدي عيسى",
+    "id_wilaya": 28
+  },
+  {
+    "id": 314,
+    "nom_fr": "Ain Fares",
+    "nom_ar": "عين فارس",
+    "id_wilaya": 29
+  },
+  {
+    "id": 315,
+    "nom_fr": "Ain Fekan",
+    "nom_ar": "عين فكان",
+    "id_wilaya": 29
+  },
+  {
+    "id": 316,
+    "nom_fr": "Aouf",
+    "nom_ar": "عوف",
+    "id_wilaya": 29
+  },
+  {
+    "id": 317,
+    "nom_fr": "Bouhanifia",
+    "nom_ar": "بوحنيفية",
+    "id_wilaya": 29
+  },
+  {
+    "id": 318,
+    "nom_fr": "El Bordj",
+    "nom_ar": "البرج",
+    "id_wilaya": 29
+  },
+  {
+    "id": 319,
+    "nom_fr": "Ghriss",
+    "nom_ar": "غريس",
+    "id_wilaya": 29
+  },
+  {
+    "id": 320,
+    "nom_fr": "Hachem",
+    "nom_ar": "الحشم",
+    "id_wilaya": 29
+  },
+  {
+    "id": 321,
+    "nom_fr": "Mascara",
+    "nom_ar": "معسكر",
+    "id_wilaya": 29
+  },
+  {
+    "id": 322,
+    "nom_fr": "Mohammadia",
+    "nom_ar": "المحمدية",
+    "id_wilaya": 29
+  },
+  {
+    "id": 323,
+    "nom_fr": "Oggaz",
+    "nom_ar": "عقاز",
+    "id_wilaya": 29
+  },
+  {
+    "id": 324,
+    "nom_fr": "Oued El Abtal",
+    "nom_ar": "وادي الأبطال",
+    "id_wilaya": 29
+  },
+  {
+    "id": 325,
+    "nom_fr": "Oued Taria",
+    "nom_ar": "وادي التاغية",
+    "id_wilaya": 29
+  },
+  {
+    "id": 326,
+    "nom_fr": "Sig",
+    "nom_ar": "سيق",
+    "id_wilaya": 29
+  },
+  {
+    "id": 327,
+    "nom_fr": "Tighennif",
+    "nom_ar": "تيغنيف",
+    "id_wilaya": 29
+  },
+  {
+    "id": 328,
+    "nom_fr": "Tizi",
+    "nom_ar": "تيزي",
+    "id_wilaya": 29
+  },
+  {
+    "id": 329,
+    "nom_fr": "Zahana",
+    "nom_ar": "زهانة",
+    "id_wilaya": 29
+  },
+  {
+    "id": 330,
+    "nom_fr": "El Borma",
+    "nom_ar": "البرمة",
+    "id_wilaya": 30
+  },
+  {
+    "id": 331,
+    "nom_fr": "Hassi Messaoud",
+    "nom_ar": "حاسي مسعود",
+    "id_wilaya": 30
+  },
+  {
+    "id": 332,
+    "nom_fr": "N'goussa",
+    "nom_ar": "انقوسة",
+    "id_wilaya": 30
+  },
+  {
+    "id": 333,
+    "nom_fr": "Ouargla",
+    "nom_ar": "ورقلة",
+    "id_wilaya": 30
+  },
+  {
+    "id": 334,
+    "nom_fr": "Sidi Khouiled",
+    "nom_ar": "سيدي خويلد",
+    "id_wilaya": 30
+  },
+  {
+    "id": 335,
+    "nom_fr": "Ain Turk",
+    "nom_ar": "عين الترك",
+    "id_wilaya": 31
+  },
+  {
+    "id": 336,
+    "nom_fr": "Arzew",
+    "nom_ar": "أرزيو",
+    "id_wilaya": 31
+  },
+  {
+    "id": 337,
+    "nom_fr": "Bethioua",
+    "nom_ar": "بطيوة",
+    "id_wilaya": 31
+  },
+  {
+    "id": 338,
+    "nom_fr": "Bir El Djir",
+    "nom_ar": "بئر الجير",
+    "id_wilaya": 31
+  },
+  {
+    "id": 339,
+    "nom_fr": "Boutlelis",
+    "nom_ar": "بوتليليس",
+    "id_wilaya": 31
+  },
+  {
+    "id": 340,
+    "nom_fr": "Es Senia",
+    "nom_ar": "السانية",
+    "id_wilaya": 31
+  },
+  {
+    "id": 341,
+    "nom_fr": "Gdyel",
+    "nom_ar": "قديل",
+    "id_wilaya": 31
+  },
+  {
+    "id": 342,
+    "nom_fr": "Oran",
+    "nom_ar": "وهران",
+    "id_wilaya": 31
+  },
+  {
+    "id": 343,
+    "nom_fr": "Oued Tlelat",
+    "nom_ar": "وادي تليلات",
+    "id_wilaya": 31
+  },
+  {
+    "id": 344,
+    "nom_fr": "Boualem",
+    "nom_ar": "بوعلام",
+    "id_wilaya": 32
+  },
+  {
+    "id": 345,
+    "nom_fr": "Bougtoub",
+    "nom_ar": "بوقطب",
+    "id_wilaya": 32
+  },
+  {
+    "id": 346,
+    "nom_fr": "Chellala",
+    "nom_ar": "شلالة",
+    "id_wilaya": 32
+  },
+  {
+    "id": 347,
+    "nom_fr": "El Bayadh",
+    "nom_ar": "البيض",
+    "id_wilaya": 32
+  },
+  {
+    "id": 348,
+    "nom_fr": "Rogassa",
+    "nom_ar": "رقاصة",
+    "id_wilaya": 32
+  },
+  {
+    "id": 349,
+    "nom_fr": "Ain Amenas",
+    "nom_ar": "عين أمناس",
+    "id_wilaya": 33
+  },
+  {
+    "id": 350,
+    "nom_fr": "Illizi",
+    "nom_ar": "إيليزي",
+    "id_wilaya": 33
+  },
+  {
+    "id": 351,
+    "nom_fr": "Ain Taghrout",
+    "nom_ar": "عين تاغروت",
+    "id_wilaya": 34
+  },
+  {
+    "id": 352,
+    "nom_fr": "Bir Kasdali",
+    "nom_ar": "بئر قاصد علي",
+    "id_wilaya": 34
+  },
+  {
+    "id": 353,
+    "nom_fr": "Bordj Bou Arreridj",
+    "nom_ar": "برج بوعريريج",
+    "id_wilaya": 34
+  },
+  {
+    "id": 354,
+    "nom_fr": "Bordj Ghedir",
+    "nom_ar": "برج الغدير",
+    "id_wilaya": 34
+  },
+  {
+    "id": 355,
+    "nom_fr": "Bordj Zemmoura",
+    "nom_ar": "برج زمورة",
+    "id_wilaya": 34
+  },
+  {
+    "id": 356,
+    "nom_fr": "Djaafra",
+    "nom_ar": "جعافرة",
+    "id_wilaya": 34
+  },
+  {
+    "id": 357,
+    "nom_fr": "El Hamadia",
+    "nom_ar": "الحمادية",
+    "id_wilaya": 34
+  },
+  {
+    "id": 358,
+    "nom_fr": "Mansourah",
+    "nom_ar": "المنصورة",
+    "id_wilaya": 34
+  },
+  {
+    "id": 359,
+    "nom_fr": "Medjana",
+    "nom_ar": "مجانة",
+    "id_wilaya": 34
+  },
+  {
+    "id": 360,
+    "nom_fr": "Ras El Oued",
+    "nom_ar": "رأس الوادي",
+    "id_wilaya": 34
+  },
+  {
+    "id": 361,
+    "nom_fr": "Baghlia",
+    "nom_ar": "بغلية",
+    "id_wilaya": 35
+  },
+  {
+    "id": 362,
+    "nom_fr": "Bordj Menaiel",
+    "nom_ar": "برج منايل",
+    "id_wilaya": 35
+  },
+  {
+    "id": 363,
+    "nom_fr": "Boudouaou",
+    "nom_ar": "بودواو",
+    "id_wilaya": 35
+  },
+  {
+    "id": 364,
+    "nom_fr": "Boumerdes",
+    "nom_ar": "بومرداس",
+    "id_wilaya": 35
+  },
+  {
+    "id": 365,
+    "nom_fr": "Dellys",
+    "nom_ar": "دلس",
+    "id_wilaya": 35
+  },
+  {
+    "id": 366,
+    "nom_fr": "Isser",
+    "nom_ar": "يسر",
+    "id_wilaya": 35
+  },
+  {
+    "id": 367,
+    "nom_fr": "Khemis El Khechna",
+    "nom_ar": "خميس الخشنة",
+    "id_wilaya": 35
+  },
+  {
+    "id": 368,
+    "nom_fr": "Naciria",
+    "nom_ar": "الناصرية",
+    "id_wilaya": 35
+  },
+  {
+    "id": 369,
+    "nom_fr": "Thenia",
+    "nom_ar": "الثنية",
+    "id_wilaya": 35
+  },
+  {
+    "id": 370,
+    "nom_fr": "Ben M'hidi",
+    "nom_ar": "بن مهيدي",
+    "id_wilaya": 36
+  },
+  {
+    "id": 371,
+    "nom_fr": "Besbes",
+    "nom_ar": "البسباس",
+    "id_wilaya": 36
+  },
+  {
+    "id": 372,
+    "nom_fr": "Bouhadjar",
+    "nom_ar": "بوحجار",
+    "id_wilaya": 36
+  },
+  {
+    "id": 373,
+    "nom_fr": "Bouteldja",
+    "nom_ar": "بوثلجة",
+    "id_wilaya": 36
+  },
+  {
+    "id": 374,
+    "nom_fr": "Drean",
+    "nom_ar": "الذرعان",
+    "id_wilaya": 36
+  },
+  {
+    "id": 375,
+    "nom_fr": "El Kala",
+    "nom_ar": "القالة",
+    "id_wilaya": 36
+  },
+  {
+    "id": 376,
+    "nom_fr": "El Tarf",
+    "nom_ar": "الطارف",
+    "id_wilaya": 36
+  },
+  {
+    "id": 377,
+    "nom_fr": "Tindouf",
+    "nom_ar": "تندوف",
+    "id_wilaya": 37
+  },
+  {
+    "id": 378,
+    "nom_fr": "Ammari",
+    "nom_ar": "عماري",
+    "id_wilaya": 38
+  },
+  {
+    "id": 379,
+    "nom_fr": "Bordj Bounaama",
+    "nom_ar": "برج بونعامة",
+    "id_wilaya": 38
+  },
+  {
+    "id": 380,
+    "nom_fr": "Bordj Emir Abdelkader",
+    "nom_ar": "برج الأمير عبد القادر",
+    "id_wilaya": 38
+  },
+  {
+    "id": 381,
+    "nom_fr": "Khemisti",
+    "nom_ar": "خميستي",
+    "id_wilaya": 38
+  },
+  {
+    "id": 382,
+    "nom_fr": "Lardjem",
+    "nom_ar": "لرجام",
+    "id_wilaya": 38
+  },
+  {
+    "id": 383,
+    "nom_fr": "Lazharia",
+    "nom_ar": "الأزهرية",
+    "id_wilaya": 38
+  },
+  {
+    "id": 384,
+    "nom_fr": "Theniet El Had",
+    "nom_ar": "ثنية الاحد",
+    "id_wilaya": 38
+  },
+  {
+    "id": 385,
+    "nom_fr": "Tissemsilt",
+    "nom_ar": "تيسمسيلت",
+    "id_wilaya": 38
+  },
+  {
+    "id": 386,
+    "nom_fr": "Bayadha",
+    "nom_ar": "البياضة",
+    "id_wilaya": 39
+  },
+  {
+    "id": 387,
+    "nom_fr": "Debila",
+    "nom_ar": "الدبيلة",
+    "id_wilaya": 39
+  },
+  {
+    "id": 388,
+    "nom_fr": "El Oued",
+    "nom_ar": "الوادي",
+    "id_wilaya": 39
+  },
+  {
+    "id": 389,
+    "nom_fr": "Guemar",
+    "nom_ar": "قمار",
+    "id_wilaya": 39
+  },
+  {
+    "id": 390,
+    "nom_fr": "Hassi Khalifa",
+    "nom_ar": "حاسي خليفة",
+    "id_wilaya": 39
+  },
+  {
+    "id": 391,
+    "nom_fr": "Magrane",
+    "nom_ar": "المقرن",
+    "id_wilaya": 39
+  },
+  {
+    "id": 392,
+    "nom_fr": "Mih Ouensa",
+    "nom_ar": "اميه وانسة",
+    "id_wilaya": 39
+  },
+  {
+    "id": 393,
+    "nom_fr": "Reguiba",
+    "nom_ar": "الرقيبة",
+    "id_wilaya": 39
+  },
+  {
+    "id": 394,
+    "nom_fr": "Robbah",
+    "nom_ar": "الرباح",
+    "id_wilaya": 39
+  },
+  {
+    "id": 395,
+    "nom_fr": "Taleb Larbi",
+    "nom_ar": "الطالب العربي",
+    "id_wilaya": 39
+  },
+  {
+    "id": 396,
+    "nom_fr": "Ain Touila",
+    "nom_ar": "عين الطويلة",
+    "id_wilaya": 40
+  },
+  {
+    "id": 397,
+    "nom_fr": "Babar",
+    "nom_ar": "بابار",
+    "id_wilaya": 40
+  },
+  {
+    "id": 398,
+    "nom_fr": "Bouhmama",
+    "nom_ar": "بوحمامة",
+    "id_wilaya": 40
+  },
+  {
+    "id": 399,
+    "nom_fr": "Chechar",
+    "nom_ar": "ششار",
+    "id_wilaya": 40
+  },
+  {
+    "id": 400,
+    "nom_fr": "El Hamma",
+    "nom_ar": "الحامة",
+    "id_wilaya": 40
+  },
+  {
+    "id": 401,
+    "nom_fr": "Kais",
+    "nom_ar": "قايس",
+    "id_wilaya": 40
+  },
+  {
+    "id": 402,
+    "nom_fr": "Khenchela",
+    "nom_ar": "خنشلة",
+    "id_wilaya": 40
+  },
+  {
+    "id": 403,
+    "nom_fr": "Ouled Rechache",
+    "nom_ar": "أولاد رشاش",
+    "id_wilaya": 40
+  },
+  {
+    "id": 404,
+    "nom_fr": "Bir Bouhouche",
+    "nom_ar": "بئر بوحوش",
+    "id_wilaya": 41
+  },
+  {
+    "id": 405,
+    "nom_fr": "Haddada",
+    "nom_ar": "الحدادة",
+    "id_wilaya": 41
+  },
+  {
+    "id": 406,
+    "nom_fr": "M'daourouche",
+    "nom_ar": "مداوروش",
+    "id_wilaya": 41
+  },
+  {
+    "id": 407,
+    "nom_fr": "Mechroha",
+    "nom_ar": "المشروحة",
+    "id_wilaya": 41
+  },
+  {
+    "id": 408,
+    "nom_fr": "Merahna",
+    "nom_ar": "المراهنة",
+    "id_wilaya": 41
+  },
+  {
+    "id": 409,
+    "nom_fr": "Ouled Driss",
+    "nom_ar": "أولاد إدريس",
+    "id_wilaya": 41
+  },
+  {
+    "id": 410,
+    "nom_fr": "Oum El Adhaim",
+    "nom_ar": "أم العظايم",
+    "id_wilaya": 41
+  },
+  {
+    "id": 411,
+    "nom_fr": "Sedrata",
+    "nom_ar": "سدراتة",
+    "id_wilaya": 41
+  },
+  {
+    "id": 412,
+    "nom_fr": "Souk Ahras",
+    "nom_ar": "سوق أهراس",
+    "id_wilaya": 41
+  },
+  {
+    "id": 413,
+    "nom_fr": "Taoura",
+    "nom_ar": "تاورة",
+    "id_wilaya": 41
+  },
+  {
+    "id": 414,
+    "nom_fr": "Ahmar El Ain",
+    "nom_ar": "أحمر العين",
+    "id_wilaya": 42
+  },
+  {
+    "id": 415,
+    "nom_fr": "Bou Ismail",
+    "nom_ar": "بواسماعيل",
+    "id_wilaya": 42
+  },
+  {
+    "id": 416,
+    "nom_fr": "Cherchell",
+    "nom_ar": "شرشال",
+    "id_wilaya": 42
+  },
+  {
+    "id": 417,
+    "nom_fr": "Damous",
+    "nom_ar": "الداموس",
+    "id_wilaya": 42
+  },
+  {
+    "id": 418,
+    "nom_fr": "Fouka",
+    "nom_ar": "فوكة",
+    "id_wilaya": 42
+  },
+  {
+    "id": 419,
+    "nom_fr": "Gouraya",
+    "nom_ar": "قوراية",
+    "id_wilaya": 42
+  },
+  {
+    "id": 420,
+    "nom_fr": "Hadjout",
+    "nom_ar": "حجوط",
+    "id_wilaya": 42
+  },
+  {
+    "id": 421,
+    "nom_fr": "Kolea",
+    "nom_ar": "القليعة",
+    "id_wilaya": 42
+  },
+  {
+    "id": 422,
+    "nom_fr": "Sidi Amar",
+    "nom_ar": "سيدي أعمر",
+    "id_wilaya": 42
+  },
+  {
+    "id": 423,
+    "nom_fr": "Tipaza",
+    "nom_ar": "تيبازة",
+    "id_wilaya": 42
+  },
+  {
+    "id": 424,
+    "nom_fr": "Ain Beida Harriche",
+    "nom_ar": "عين البيضاء أحريش",
+    "id_wilaya": 43
+  },
+  {
+    "id": 425,
+    "nom_fr": "Bouhatem",
+    "nom_ar": "بوحاتم",
+    "id_wilaya": 43
+  },
+  {
+    "id": 426,
+    "nom_fr": "Chelghoum Laid",
+    "nom_ar": "شلغوم العيد",
+    "id_wilaya": 43
+  },
+  {
+    "id": 427,
+    "nom_fr": "Ferdjioua",
+    "nom_ar": "فرجيوة",
+    "id_wilaya": 43
+  },
+  {
+    "id": 428,
+    "nom_fr": "Grarem Gouga",
+    "nom_ar": "القرارم قوقة",
+    "id_wilaya": 43
+  },
+  {
+    "id": 429,
+    "nom_fr": "Mila",
+    "nom_ar": "ميلة",
+    "id_wilaya": 43
+  },
+  {
+    "id": 430,
+    "nom_fr": "Oued Endja",
+    "nom_ar": "وادي النجاء",
+    "id_wilaya": 43
+  },
+  {
+    "id": 431,
+    "nom_fr": "Rouached",
+    "nom_ar": "الرواشد",
+    "id_wilaya": 43
+  },
+  {
+    "id": 432,
+    "nom_fr": "Sidi Merouane",
+    "nom_ar": "سيدي مروان",
+    "id_wilaya": 43
+  },
+  {
+    "id": 433,
+    "nom_fr": "Tadjenanet",
+    "nom_ar": "تاجنانت",
+    "id_wilaya": 43
+  },
+  {
+    "id": 434,
+    "nom_fr": "Tassadane Haddada",
+    "nom_ar": "تسدان حدادة",
+    "id_wilaya": 43
+  },
+  {
+    "id": 435,
+    "nom_fr": "Teleghma",
+    "nom_ar": "التلاغمة",
+    "id_wilaya": 43
+  },
+  {
+    "id": 436,
+    "nom_fr": "Terrai Bainen",
+    "nom_ar": "ترعي باينان",
+    "id_wilaya": 43
+  },
+  {
+    "id": 437,
+    "nom_fr": "Ain Defla",
+    "nom_ar": "عين الدفلى",
+    "id_wilaya": 44
+  },
+  {
+    "id": 438,
+    "nom_fr": "Ain Lechiakh",
+    "nom_ar": "عين الاشياخ",
+    "id_wilaya": 44
+  },
+  {
+    "id": 439,
+    "nom_fr": "Bathia",
+    "nom_ar": "بطحية",
+    "id_wilaya": 44
+  },
+  {
+    "id": 440,
+    "nom_fr": "Bordj El Emir Khaled",
+    "nom_ar": "برج الأمير خالد",
+    "id_wilaya": 44
+  },
+  {
+    "id": 441,
+    "nom_fr": "Boumedfaa",
+    "nom_ar": "بومدفع",
+    "id_wilaya": 44
+  },
+  {
+    "id": 442,
+    "nom_fr": "Djelida",
+    "nom_ar": "جليدة",
+    "id_wilaya": 44
+  },
+  {
+    "id": 443,
+    "nom_fr": "Djendel",
+    "nom_ar": "جندل",
+    "id_wilaya": 44
+  },
+  {
+    "id": 444,
+    "nom_fr": "El Abadia",
+    "nom_ar": "العبادية",
+    "id_wilaya": 44
+  },
+  {
+    "id": 445,
+    "nom_fr": "El Amra",
+    "nom_ar": "العامرة",
+    "id_wilaya": 44
+  },
+  {
+    "id": 446,
+    "nom_fr": "El Attaf",
+    "nom_ar": "العطاف",
+    "id_wilaya": 44
+  },
+  {
+    "id": 447,
+    "nom_fr": "Hammam Righa",
+    "nom_ar": "حمام ريغة",
+    "id_wilaya": 44
+  },
+  {
+    "id": 448,
+    "nom_fr": "Khemis",
+    "nom_ar": "خميس",
+    "id_wilaya": 44
+  },
+  {
+    "id": 449,
+    "nom_fr": "Miliana",
+    "nom_ar": "مليانة",
+    "id_wilaya": 44
+  },
+  {
+    "id": 450,
+    "nom_fr": "Rouina",
+    "nom_ar": "الروينة",
+    "id_wilaya": 44
+  },
+  {
+    "id": 451,
+    "nom_fr": "Ain Sefra",
+    "nom_ar": "عين الصفراء",
+    "id_wilaya": 45
+  },
+  {
+    "id": 452,
+    "nom_fr": "Asla",
+    "nom_ar": "عسلة",
+    "id_wilaya": 45
+  },
+  {
+    "id": 453,
+    "nom_fr": "Mecheria",
+    "nom_ar": "المشرية",
+    "id_wilaya": 45
+  },
+  {
+    "id": 454,
+    "nom_fr": "Mekmen Ben Amar",
+    "nom_ar": "مكمن بن عمار",
+    "id_wilaya": 45
+  },
+  {
+    "id": 455,
+    "nom_fr": "Moghrar",
+    "nom_ar": "مغرار",
+    "id_wilaya": 45
+  },
+  {
+    "id": 456,
+    "nom_fr": "Naama",
+    "nom_ar": "النعامة",
+    "id_wilaya": 45
+  },
+  {
+    "id": 457,
+    "nom_fr": "Sfissifa",
+    "nom_ar": "سفيسيفة",
+    "id_wilaya": 45
+  },
+  {
+    "id": 458,
+    "nom_fr": "Ain Kihel",
+    "nom_ar": "عين الكيحل",
+    "id_wilaya": 46
+  },
+  {
+    "id": 459,
+    "nom_fr": "Ain Larbaa",
+    "nom_ar": "عين الأربعاء",
+    "id_wilaya": 46
+  },
+  {
+    "id": 460,
+    "nom_fr": "Ain Temouchent",
+    "nom_ar": "عين تموشنت",
+    "id_wilaya": 46
+  },
+  {
+    "id": 461,
+    "nom_fr": "Beni Saf",
+    "nom_ar": "بني صاف",
+    "id_wilaya": 46
+  },
+  {
+    "id": 462,
+    "nom_fr": "El Amria",
+    "nom_ar": "العامرية",
+    "id_wilaya": 46
+  },
+  {
+    "id": 463,
+    "nom_fr": "El Maleh",
+    "nom_ar": "المالح",
+    "id_wilaya": 46
+  },
+  {
+    "id": 464,
+    "nom_fr": "Hammam Bou Hadjar",
+    "nom_ar": "حمام بوحجر",
+    "id_wilaya": 46
+  },
+  {
+    "id": 465,
+    "nom_fr": "Oulhassa Gheraba",
+    "nom_ar": "ولهاصة الغرابة",
+    "id_wilaya": 46
+  },
+  {
+    "id": 466,
+    "nom_fr": "Berriane",
+    "nom_ar": "بريان",
+    "id_wilaya": 47
+  },
+  {
+    "id": 467,
+    "nom_fr": "Bounoura",
+    "nom_ar": "بونورة",
+    "id_wilaya": 47
+  },
+  {
+    "id": 468,
+    "nom_fr": "Dhayet Ben Dhahoua",
+    "nom_ar": "ضاية بن ضحوة",
+    "id_wilaya": 47
+  },
+  {
+    "id": 469,
+    "nom_fr": "El Guerrara",
+    "nom_ar": "القرارة",
+    "id_wilaya": 47
+  },
+  {
+    "id": 470,
+    "nom_fr": "Ghardaia",
+    "nom_ar": "غرداية",
+    "id_wilaya": 47
+  },
+  {
+    "id": 471,
+    "nom_fr": "Mansourah",
+    "nom_ar": "المنصورة",
+    "id_wilaya": 47
+  },
+  {
+    "id": 472,
+    "nom_fr": "Metlili",
+    "nom_ar": "متليلي",
+    "id_wilaya": 47
+  },
+  {
+    "id": 473,
+    "nom_fr": "Zelfana",
+    "nom_ar": "زلفانة",
+    "id_wilaya": 47
+  },
+  {
+    "id": 474,
+    "nom_fr": "Ain Tarek",
+    "nom_ar": "عين طارق",
+    "id_wilaya": 48
+  },
+  {
+    "id": 475,
+    "nom_fr": "Ammi Moussa",
+    "nom_ar": "عمي موسى",
+    "id_wilaya": 48
+  },
+  {
+    "id": 476,
+    "nom_fr": "Djidiouia",
+    "nom_ar": "جديوية",
+    "id_wilaya": 48
+  },
+  {
+    "id": 477,
+    "nom_fr": "El H'madna",
+    "nom_ar": "الحمادنة",
+    "id_wilaya": 48
+  },
+  {
+    "id": 478,
+    "nom_fr": "El Matmar",
+    "nom_ar": "المطمر",
+    "id_wilaya": 48
+  },
+  {
+    "id": 479,
+    "nom_fr": "Mazouna",
+    "nom_ar": "مازونة",
+    "id_wilaya": 48
+  },
+  {
+    "id": 480,
+    "nom_fr": "Mendes",
+    "nom_ar": "منداس",
+    "id_wilaya": 48
+  },
+  {
+    "id": 481,
+    "nom_fr": "Oued Rhiou",
+    "nom_ar": "وادي رهيو",
+    "id_wilaya": 48
+  },
+  {
+    "id": 482,
+    "nom_fr": "Ramka",
+    "nom_ar": "الرمكة",
+    "id_wilaya": 48
+  },
+  {
+    "id": 483,
+    "nom_fr": "Relizane",
+    "nom_ar": "غليزان",
+    "id_wilaya": 48
+  },
+  {
+    "id": 484,
+    "nom_fr": "Sidi M'hamed Ben Ali",
+    "nom_ar": "سيدي أمحمد بن علي",
+    "id_wilaya": 48
+  },
+  {
+    "id": 485,
+    "nom_fr": "Yellel",
+    "nom_ar": "يلل",
+    "id_wilaya": 48
+  },
+  {
+    "id": 486,
+    "nom_fr": "Zemmoura",
+    "nom_ar": "زمورة",
+    "id_wilaya": 48
+  },
+  {
+    "id": 487,
+    "nom_fr": "Aougrout",
+    "nom_ar": "أوقروت",
+    "id_wilaya": 49
+  },
+  {
+    "id": 488,
+    "nom_fr": "Charouine",
+    "nom_ar": "شروين",
+    "id_wilaya": 49
+  },
+  {
+    "id": 489,
+    "nom_fr": "Timimoun",
+    "nom_ar": "تيميمون",
+    "id_wilaya": 49
+  },
+  {
+    "id": 490,
+    "nom_fr": "Tinerkouk",
+    "nom_ar": "تنركوك",
+    "id_wilaya": 49
+  },
+  {
+    "id": 491,
+    "nom_fr": "Bordj Badji Mokhtar",
+    "nom_ar": "برج باجي مختار",
+    "id_wilaya": 50
+  },
+  {
+    "id": 492,
+    "nom_fr": "Ouled Djellal",
+    "nom_ar": "أولاد جلال",
+    "id_wilaya": 51
+  },
+  {
+    "id": 493,
+    "nom_fr": "Sidi Khaled",
+    "nom_ar": "سيدي خالد",
+    "id_wilaya": 51
+  },
+  {
+    "id": 494,
+    "nom_fr": "Beni Abbes",
+    "nom_ar": "بني عباس",
+    "id_wilaya": 52
+  },
+  {
+    "id": 495,
+    "nom_fr": "El Ouata",
+    "nom_ar": "الواتة",
+    "id_wilaya": 52
+  },
+  {
+    "id": 496,
+    "nom_fr": "Igli",
+    "nom_ar": "إقلي",
+    "id_wilaya": 52
+  },
+  {
+    "id": 497,
+    "nom_fr": "Kerzaz",
+    "nom_ar": "كرزاز",
+    "id_wilaya": 52
+  },
+  {
+    "id": 498,
+    "nom_fr": "Ouled Khodeir",
+    "nom_ar": "أولاد خضير",
+    "id_wilaya": 52
+  },
+  {
+    "id": 499,
+    "nom_fr": "Ain Ghar",
+    "nom_ar": "عين غار",
+    "id_wilaya": 53
+  },
+  {
+    "id": 500,
+    "nom_fr": "Ain Salah",
+    "nom_ar": "عين صالح",
+    "id_wilaya": 53
+  },
+  {
+    "id": 501,
+    "nom_fr": "Ain Guezzam",
+    "nom_ar": "عين قزام",
+    "id_wilaya": 54
+  },
+  {
+    "id": 502,
+    "nom_fr": "Tin Zouatine",
+    "nom_ar": "تين زواتين",
+    "id_wilaya": 54
+  },
+  {
+    "id": 503,
+    "nom_fr": "El-Hadjira",
+    "nom_ar": "الحجيرة",
+    "id_wilaya": 55
+  },
+  {
+    "id": 504,
+    "nom_fr": "Megarine",
+    "nom_ar": "المقارين",
+    "id_wilaya": 55
+  },
+  {
+    "id": 505,
+    "nom_fr": "Taibet",
+    "nom_ar": "الطيبات",
+    "id_wilaya": 55
+  },
+  {
+    "id": 506,
+    "nom_fr": "Temacine",
+    "nom_ar": "تماسين",
+    "id_wilaya": 55
+  },
+  {
+    "id": 507,
+    "nom_fr": "Touggourt",
+    "nom_ar": "تقرت",
+    "id_wilaya": 55
+  },
+  {
+    "id": 508,
+    "nom_fr": "Djanet",
+    "nom_ar": "جانت",
+    "id_wilaya": 56
+  },
+  {
+    "id": 509,
+    "nom_fr": "Djamaa",
+    "nom_ar": "جامعة",
+    "id_wilaya": 57
+  },
+  {
+    "id": 510,
+    "nom_fr": "El Meghaier",
+    "nom_ar": "المغير",
+    "id_wilaya": 57
+  },
+  {
+    "id": 511,
+    "nom_fr": "El Menia",
+    "nom_ar": "المنيعة",
+    "id_wilaya": 58
+  },
+  {
+    "id": 512,
+    "nom_fr": "Mansourah",
+    "nom_ar": "المنصورة",
+    "id_wilaya": 58
+  },
+  {
+    "id": 513,
+    "nom_fr": "Aflou",
+    "nom_ar": "أفلو",
+    "id_wilaya": 59
+  },
+  {
+    "id": 514,
+    "nom_fr": "Brida",
+    "nom_ar": "بريدة",
+    "id_wilaya": 59
+  },
+  {
+    "id": 515,
+    "nom_fr": "El Ghicha",
+    "nom_ar": "الغيشة",
+    "id_wilaya": 59
+  },
+  {
+    "id": 516,
+    "nom_fr": "Oued Morra",
+    "nom_ar": "وادي مرة",
+    "id_wilaya": 59
+  },
+  {
+    "id": 517,
+    "nom_fr": "Barika",
+    "nom_ar": "بريكة",
+    "id_wilaya": 60
+  },
+  {
+    "id": 518,
+    "nom_fr": "Djezzar",
+    "nom_ar": "الجزار",
+    "id_wilaya": 60
+  },
+  {
+    "id": 519,
+    "nom_fr": "Seggana",
+    "nom_ar": "سقانة",
+    "id_wilaya": 60
+  },
+  {
+    "id": 520,
+    "nom_fr": "Djemorah",
+    "nom_ar": "جمورة",
+    "id_wilaya": 61
+  },
+  {
+    "id": 521,
+    "nom_fr": "El Kantara",
+    "nom_ar": "القنطرة",
+    "id_wilaya": 61
+  },
+  {
+    "id": 522,
+    "nom_fr": "El Outaya",
+    "nom_ar": "الوطاية",
+    "id_wilaya": 61
+  },
+  {
+    "id": 523,
+    "nom_fr": "Bir El Ater",
+    "nom_ar": "بئر العاتر",
+    "id_wilaya": 62
+  },
+  {
+    "id": 524,
+    "nom_fr": "Negrine",
+    "nom_ar": "نقرين",
+    "id_wilaya": 62
+  },
+  {
+    "id": 525,
+    "nom_fr": "Beni Snous",
+    "nom_ar": "بني سنوس",
+    "id_wilaya": 63
+  },
+  {
+    "id": 526,
+    "nom_fr": "Sebdou",
+    "nom_ar": "سبدو",
+    "id_wilaya": 63
+  },
+  {
+    "id": 527,
+    "nom_fr": "Sidi Djillali",
+    "nom_ar": "سيدي الجيلالي",
+    "id_wilaya": 63
+  },
+  {
+    "id": 528,
+    "nom_fr": "Hamadia",
+    "nom_ar": "حمادية",
+    "id_wilaya": 64
+  },
+  {
+    "id": 529,
+    "nom_fr": "Ksar Chellala",
+    "nom_ar": "قصر الشلالة",
+    "id_wilaya": 64
+  },
+  {
+    "id": 530,
+    "nom_fr": "Ain Oussera",
+    "nom_ar": "عين وسارة",
+    "id_wilaya": 65
+  },
+  {
+    "id": 531,
+    "nom_fr": "Birine",
+    "nom_ar": "بيرين",
+    "id_wilaya": 65
+  },
+  {
+    "id": 532,
+    "nom_fr": "Had Sahary",
+    "nom_ar": "حد الصحاري",
+    "id_wilaya": 65
+  },
+  {
+    "id": 533,
+    "nom_fr": "Sidi Laadjel",
+    "nom_ar": "سيدي لعجال",
+    "id_wilaya": 65
+  },
+  {
+    "id": 534,
+    "nom_fr": "Faidh El Botma",
+    "nom_ar": "فيض البطمة",
+    "id_wilaya": 66
+  },
+  {
+    "id": 535,
+    "nom_fr": "Messaad",
+    "nom_ar": "مسعد",
+    "id_wilaya": 66
+  },
+  {
+    "id": 536,
+    "nom_fr": "Aziz",
+    "nom_ar": "عزيز",
+    "id_wilaya": 67
+  },
+  {
+    "id": 537,
+    "nom_fr": "Chahbounia",
+    "nom_ar": "الشهبونية",
+    "id_wilaya": 67
+  },
+  {
+    "id": 538,
+    "nom_fr": "Ksar El Boukhari",
+    "nom_ar": "قصر البخاري",
+    "id_wilaya": 67
+  },
+  {
+    "id": 539,
+    "nom_fr": "Souaghi",
+    "nom_ar": "السواقي",
+    "id_wilaya": 67
+  },
+  {
+    "id": 540,
+    "nom_fr": "Ben Srour",
+    "nom_ar": "بن سرور",
+    "id_wilaya": 68
+  },
+  {
+    "id": 541,
+    "nom_fr": "Bousaada",
+    "nom_ar": "بوسعادة",
+    "id_wilaya": 68
+  },
+  {
+    "id": 542,
+    "nom_fr": "Djebel Messaad",
+    "nom_ar": "جبل مساعد",
+    "id_wilaya": 68
+  },
+  {
+    "id": 543,
+    "nom_fr": "Khoubana",
+    "nom_ar": "خبانة",
+    "id_wilaya": 68
+  },
+  {
+    "id": 544,
+    "nom_fr": "Ouled Sidi Brahim",
+    "nom_ar": "أولاد سيدي ابراهيم",
+    "id_wilaya": 68
+  },
+  {
+    "id": 545,
+    "nom_fr": "Sidi Ameur",
+    "nom_ar": "سيدي عامر",
+    "id_wilaya": 68
+  },
+  {
+    "id": 546,
+    "nom_fr": "Boussemghoun",
+    "nom_ar": "بوسمغون",
+    "id_wilaya": 69
+  },
+  {
+    "id": 547,
+    "nom_fr": "Brezina",
+    "nom_ar": "بريزينة",
+    "id_wilaya": 69
+  },
+  {
+    "id": 548,
+    "nom_fr": "Labiodh Sidi Cheikh",
+    "nom_ar": "الأبيض سيدي الشيخ",
+    "id_wilaya": 69
+  }
+]
