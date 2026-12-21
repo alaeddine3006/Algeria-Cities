@@ -1,4 +1,4 @@
-name: Validate Dataset
+name: Validate Dataset & API
 
 on:
   push:
@@ -10,24 +10,18 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Run dataset validation
+      - name: Run recursive dataset & API validation
         run: python scripts/validate.py
-
-      - name: Verify Python usage example
+      - name: Run Python usage example
         run: python examples/python/usage.py
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4
         with:
           node-version: "20"
-
-      - name: Verify JavaScript usage example
-        run: node examples/javascript/usage.js
+      - name: Run Node.js & E-commerce carrier examples
+        run: |
+          node examples/javascript/usage.js
+          node examples/javascript/ecommerce-wocart-checkout.js

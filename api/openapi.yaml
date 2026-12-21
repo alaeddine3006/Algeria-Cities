@@ -1,0 +1,121 @@
+openapi: 3.0.3
+info:
+  title: Algeria-Cities Static REST API
+  version: 2.1.0
+  description: |
+    Zero-cost, key-free static REST API for Algeria's 69 wilayas, 551 daïras/circonscriptions,
+    1,541 communes, and 3,907 Algérie Poste offices (aligned with Law n° 26-06, Decree n° 26-112,
+    ONS 2021, ARPCE, and GeoAlgeria / data-dz.com).
+  license:
+    name: MIT (Code) / ODbL-1.0 (Geographic Data Attribution)
+servers:
+  - url: https://alaeddine3006.github.io/Algeria-Cities/api/v1
+    description: GitHub Pages (Static REST API)
+  - url: https://cdn.jsdelivr.net/gh/alaeddine3006/Algeria-Cities@main/api/v1
+    description: jsDelivr Global CDN
+paths:
+  /index.json:
+    get:
+      summary: API manifest and dataset counts
+      responses:
+        '200':
+          description: Manifest JSON
+  /wilayas.json:
+    get:
+      summary: List all 69 wilayas (with phone codes, postal prefixes, 58/48 lineage, GPS, counts)
+      responses:
+        '200':
+          description: Array of 69 wilaya objects
+  /wilayas/{id}.json:
+    get:
+      summary: Full wilaya details with nested dairas and communes
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 69
+      responses:
+        '200':
+          description: Wilaya detail object
+  /wilayas/{id}/dairas.json:
+    get:
+      summary: List dairas/circonscriptions in a wilaya
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 69
+      responses:
+        '200':
+          description: Array of dairas
+  /wilayas/{id}/communes.json:
+    get:
+      summary: List communes in a wilaya
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 69
+      responses:
+        '200':
+          description: Array of communes
+  /wilayas/{id}/postoffices.json:
+    get:
+      summary: List Algérie Poste offices in a wilaya
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+            minimum: 1
+            maximum: 69
+      responses:
+        '200':
+          description: Array of post offices
+  /dairas.json:
+    get:
+      summary: List all 551 dairas and administrative circonscriptions
+      responses:
+        '200':
+          description: Array of 551 dairas
+  /dairas/{id}.json:
+    get:
+      summary: Daira details with parent wilaya and communes
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Daira object with communes
+  /postal-codes/by-prefix/{prefix}.json:
+    get:
+      summary: Lookup map of all 5-digit postal codes sharing a 2-digit prefix (01..58)
+      parameters:
+        - name: prefix
+          in: path
+          required: true
+          schema:
+            type: string
+            pattern: '^(0[1-9]|[1-4][0-9]|5[0-8])$'
+      responses:
+        '200':
+          description: Dictionary keyed by 5-digit code_postal
+  /search-index.json:
+    get:
+      summary: Compact client-side search index for all 69 wilayas and 1,541 communes
+      responses:
+        '200':
+          description: Compact search arrays

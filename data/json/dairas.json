@@ -3,3288 +3,3857 @@
     "id": 1,
     "nom_fr": "Adrar",
     "nom_ar": "أدرار",
+    "type": "daira",
     "id_wilaya": 1
   },
   {
     "id": 2,
     "nom_fr": "Aoulef",
     "nom_ar": "أولف",
+    "type": "daira",
     "id_wilaya": 1
   },
   {
     "id": 3,
     "nom_fr": "Fenoughil",
     "nom_ar": "فنوغيل",
+    "type": "daira",
     "id_wilaya": 1
   },
   {
     "id": 4,
     "nom_fr": "Reggane",
     "nom_ar": "رقان",
+    "type": "daira",
     "id_wilaya": 1
   },
   {
     "id": 5,
     "nom_fr": "Tsabit",
     "nom_ar": "تسابيت",
+    "type": "daira",
     "id_wilaya": 1
   },
   {
     "id": 6,
     "nom_fr": "Zaouiat Kounta",
     "nom_ar": "زاوية كنتة",
+    "type": "daira",
     "id_wilaya": 1
   },
   {
     "id": 7,
     "nom_fr": "Abou El Hassane",
     "nom_ar": "أبو الحسن",
+    "type": "daira",
     "id_wilaya": 2
   },
   {
     "id": 8,
     "nom_fr": "Ain Merane",
     "nom_ar": "عين مران",
+    "type": "daira",
     "id_wilaya": 2
   },
   {
     "id": 9,
     "nom_fr": "Beni Haoua",
     "nom_ar": "بني حواء",
+    "type": "daira",
     "id_wilaya": 2
   },
   {
     "id": 10,
     "nom_fr": "Boukadir",
     "nom_ar": "بوقادير",
+    "type": "daira",
     "id_wilaya": 2
   },
   {
     "id": 11,
     "nom_fr": "Chlef",
     "nom_ar": "الشلف",
+    "type": "daira",
     "id_wilaya": 2
   },
   {
     "id": 12,
     "nom_fr": "El Karimia",
     "nom_ar": "الكريمية",
+    "type": "daira",
     "id_wilaya": 2
   },
   {
     "id": 13,
     "nom_fr": "El Marsa",
     "nom_ar": "المرسى",
+    "type": "daira",
     "id_wilaya": 2
   },
   {
     "id": 14,
     "nom_fr": "Oued Fodda",
     "nom_ar": "وادي الفضة",
+    "type": "daira",
     "id_wilaya": 2
   },
   {
     "id": 15,
     "nom_fr": "Ouled Ben Abdelkader",
     "nom_ar": "أولاد بن عبد القادر",
+    "type": "daira",
     "id_wilaya": 2
   },
   {
     "id": 16,
     "nom_fr": "Ouled Fares",
     "nom_ar": "أولاد فارس",
+    "type": "daira",
     "id_wilaya": 2
   },
   {
     "id": 17,
     "nom_fr": "Taougrit",
     "nom_ar": "تاوقريت",
+    "type": "daira",
     "id_wilaya": 2
   },
   {
     "id": 18,
     "nom_fr": "Tenes",
     "nom_ar": "تنس",
+    "type": "daira",
     "id_wilaya": 2
   },
   {
     "id": 19,
     "nom_fr": "Zeboudja",
     "nom_ar": "الزبوجة",
+    "type": "daira",
     "id_wilaya": 2
   },
   {
     "id": 20,
     "nom_fr": "Ain Madhi",
     "nom_ar": "عين ماضي",
+    "type": "daira",
     "id_wilaya": 3
   },
   {
     "id": 21,
     "nom_fr": "Gueltat Sidi Saad",
-    "nom_ar": "قتلة سيدي سعيد",
-    "id_wilaya": 3
+    "nom_ar": "قلتة سيدي سعد",
+    "type": "daira",
+    "id_wilaya": 59
   },
   {
     "id": 22,
     "nom_fr": "Hassi R'mel",
     "nom_ar": "حاسي الرمل",
+    "type": "daira",
     "id_wilaya": 3
   },
   {
     "id": 23,
     "nom_fr": "Ksar El Hirane",
     "nom_ar": "قصر الحيران",
+    "type": "daira",
     "id_wilaya": 3
   },
   {
     "id": 24,
     "nom_fr": "Laghouat",
     "nom_ar": "الأغواط",
+    "type": "daira",
     "id_wilaya": 3
   },
   {
     "id": 25,
     "nom_fr": "Sidi Makhlouf",
     "nom_ar": "سيدي مخلوف",
+    "type": "daira",
     "id_wilaya": 3
   },
   {
     "id": 26,
     "nom_fr": "Ain Babouche",
     "nom_ar": "عين ببوش",
+    "type": "daira",
     "id_wilaya": 4
   },
   {
     "id": 27,
     "nom_fr": "Ain Beida",
     "nom_ar": "عين البيضاء",
+    "type": "daira",
     "id_wilaya": 4
   },
   {
     "id": 28,
     "nom_fr": "Ain Fekroun",
     "nom_ar": "عين فكرون",
+    "type": "daira",
     "id_wilaya": 4
   },
   {
     "id": 29,
     "nom_fr": "Ain Kercha",
     "nom_ar": "عين كرشة",
+    "type": "daira",
     "id_wilaya": 4
   },
   {
     "id": 30,
     "nom_fr": "Ain M'lila",
     "nom_ar": "عين مليلة",
+    "type": "daira",
     "id_wilaya": 4
   },
   {
     "id": 31,
     "nom_fr": "Dhalaa",
     "nom_ar": "الضلعة",
+    "type": "daira",
     "id_wilaya": 4
   },
   {
     "id": 32,
     "nom_fr": "F'kirina",
     "nom_ar": "فكيرينة",
+    "type": "daira",
     "id_wilaya": 4
   },
   {
     "id": 33,
     "nom_fr": "Ksar Sbahi",
     "nom_ar": "قصر الصباحي",
+    "type": "daira",
     "id_wilaya": 4
   },
   {
     "id": 34,
     "nom_fr": "Meskiana",
     "nom_ar": "مسكيانة",
+    "type": "daira",
     "id_wilaya": 4
   },
   {
     "id": 35,
     "nom_fr": "Oum El Bouaghi",
     "nom_ar": "أم البواقي",
+    "type": "daira",
     "id_wilaya": 4
   },
   {
     "id": 36,
     "nom_fr": "Sigus",
     "nom_ar": "سيقوس",
+    "type": "daira",
     "id_wilaya": 4
   },
   {
     "id": 37,
     "nom_fr": "Souk Naamane",
     "nom_ar": "سوق نعمان",
+    "type": "daira",
     "id_wilaya": 4
   },
   {
     "id": 38,
     "nom_fr": "Ain Djasser",
     "nom_ar": "عين جاسر",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 39,
     "nom_fr": "Ain Touta",
     "nom_ar": "عين التوتة",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 40,
     "nom_fr": "Arris",
     "nom_ar": "أريس",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 41,
     "nom_fr": "Batna",
     "nom_ar": "باتنة",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 42,
     "nom_fr": "Bouzina",
     "nom_ar": "بوزينة",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 43,
     "nom_fr": "Chemora",
     "nom_ar": "الشمرة",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 44,
     "nom_fr": "El Madher",
     "nom_ar": "المعذر",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 45,
     "nom_fr": "Ichemoul",
     "nom_ar": "إشمول",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 46,
     "nom_fr": "Menaa",
     "nom_ar": "منعة",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 47,
     "nom_fr": "Merouana",
     "nom_ar": "مروانة",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 48,
     "nom_fr": "N'gaous",
     "nom_ar": "نقاوس",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 49,
     "nom_fr": "Ouled Si Slimane",
     "nom_ar": "أولاد سي سليمان",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 50,
     "nom_fr": "Ras El Aioun",
     "nom_ar": "رأس العيون",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 51,
     "nom_fr": "Seriana",
     "nom_ar": "سريانة",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 52,
     "nom_fr": "Tazoult",
     "nom_ar": "تازولت",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 53,
     "nom_fr": "Theniet El Abed",
     "nom_ar": "ثنية العابد",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 54,
     "nom_fr": "Timgad",
     "nom_ar": "تيمقاد",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 55,
     "nom_fr": "Tkout",
     "nom_ar": "تكوت",
+    "type": "daira",
     "id_wilaya": 5
   },
   {
     "id": 56,
     "nom_fr": "Adekar",
     "nom_ar": "أدكار",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 57,
     "nom_fr": "Akbou",
     "nom_ar": "أقبو",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 58,
     "nom_fr": "Amizour",
     "nom_ar": "أميزور",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 59,
     "nom_fr": "Aokas",
     "nom_ar": "أوقاس",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 60,
     "nom_fr": "Barbacha",
     "nom_ar": "برباشة",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 61,
     "nom_fr": "Bejaia",
     "nom_ar": "بجاية",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 62,
     "nom_fr": "Beni Maouche",
     "nom_ar": "بني معوش",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 63,
     "nom_fr": "Chemini",
     "nom_ar": "شميني",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 64,
     "nom_fr": "Darguina",
     "nom_ar": "درقينة",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 65,
     "nom_fr": "El Kseur",
     "nom_ar": "القصر",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 66,
     "nom_fr": "Ifri Ouzellaguene",
     "nom_ar": "إفري أوزلاقن",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 67,
     "nom_fr": "Ighil Ali",
     "nom_ar": "إغيل علي",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 68,
     "nom_fr": "Kherrata",
     "nom_ar": "خراطة",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 69,
     "nom_fr": "Seddouk",
     "nom_ar": "صدوق",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 70,
     "nom_fr": "Sidi Aich",
     "nom_ar": "سيدي عيش",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 71,
     "nom_fr": "Souk El Tenine",
     "nom_ar": "سوق الإثنين",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 72,
     "nom_fr": "Tazmalt",
     "nom_ar": "تازملت",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 73,
     "nom_fr": "Tichy",
     "nom_ar": "تيشي",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 74,
     "nom_fr": "Timezrit",
     "nom_ar": "تيمزريت",
+    "type": "daira",
     "id_wilaya": 6
   },
   {
     "id": 75,
     "nom_fr": "Biskra",
     "nom_ar": "بسكرة",
+    "type": "daira",
     "id_wilaya": 7
   },
   {
     "id": 76,
     "nom_fr": "Foughala",
     "nom_ar": "فوغالة",
+    "type": "daira",
     "id_wilaya": 7
   },
   {
     "id": 77,
     "nom_fr": "Mechouneche",
     "nom_ar": "مشونش",
+    "type": "daira",
     "id_wilaya": 7
   },
   {
     "id": 78,
     "nom_fr": "Ourlal",
     "nom_ar": "أورلال",
+    "type": "daira",
     "id_wilaya": 7
   },
   {
     "id": 79,
     "nom_fr": "Sidi Okba",
     "nom_ar": "سيدي عقبة",
+    "type": "daira",
     "id_wilaya": 7
   },
   {
     "id": 80,
     "nom_fr": "Tolga",
     "nom_ar": "طولقة",
+    "type": "daira",
     "id_wilaya": 7
   },
   {
     "id": 81,
     "nom_fr": "Zeribet El Oued",
     "nom_ar": "زريبة الوادي",
+    "type": "daira",
     "id_wilaya": 7
   },
   {
     "id": 82,
     "nom_fr": "Abadla",
     "nom_ar": "العبادلة",
+    "type": "daira",
     "id_wilaya": 8
   },
   {
     "id": 83,
     "nom_fr": "Bechar",
     "nom_ar": "بشار",
+    "type": "daira",
     "id_wilaya": 8
   },
   {
     "id": 84,
     "nom_fr": "Beni Ounif",
     "nom_ar": "بني ونيف",
+    "type": "daira",
     "id_wilaya": 8
   },
   {
     "id": 85,
     "nom_fr": "Kenadsa",
     "nom_ar": "القنادسة",
+    "type": "daira",
     "id_wilaya": 8
   },
   {
     "id": 86,
     "nom_fr": "Lahmar",
     "nom_ar": "لحمر",
+    "type": "daira",
     "id_wilaya": 8
   },
   {
     "id": 87,
     "nom_fr": "Tabelbala",
     "nom_ar": "تبلبالة",
-    "id_wilaya": 8
+    "type": "daira",
+    "id_wilaya": 52
   },
   {
     "id": 88,
     "nom_fr": "Taghit",
     "nom_ar": "تاغيت",
+    "type": "daira",
     "id_wilaya": 8
   },
   {
     "id": 89,
     "nom_fr": "Blida",
     "nom_ar": "البليدة",
+    "type": "daira",
     "id_wilaya": 9
   },
   {
     "id": 90,
     "nom_fr": "Boufarik",
     "nom_ar": "بوفاريك",
+    "type": "daira",
     "id_wilaya": 9
   },
   {
     "id": 91,
     "nom_fr": "Bougara",
     "nom_ar": "بوقرة",
+    "type": "daira",
     "id_wilaya": 9
   },
   {
     "id": 92,
     "nom_fr": "Bouinan",
     "nom_ar": "بوعينان",
+    "type": "daira",
     "id_wilaya": 9
   },
   {
     "id": 93,
     "nom_fr": "El Affroun",
     "nom_ar": "العفرون",
+    "type": "daira",
     "id_wilaya": 9
   },
   {
     "id": 94,
     "nom_fr": "Larbaa",
     "nom_ar": "الأربعاء",
+    "type": "daira",
     "id_wilaya": 9
   },
   {
     "id": 95,
     "nom_fr": "Meftah",
     "nom_ar": "مفتاح",
+    "type": "daira",
     "id_wilaya": 9
   },
   {
     "id": 96,
     "nom_fr": "Mouzaia",
     "nom_ar": "موزاية",
+    "type": "daira",
     "id_wilaya": 9
   },
   {
     "id": 97,
     "nom_fr": "Oued El Alleug",
     "nom_ar": "وادي العلايق",
+    "type": "daira",
     "id_wilaya": 9
   },
   {
     "id": 98,
     "nom_fr": "Ouled Yaich",
     "nom_ar": "أولاد يعيش",
+    "type": "daira",
     "id_wilaya": 9
   },
   {
     "id": 99,
     "nom_fr": "Ain Bessem",
     "nom_ar": "عين بسام",
+    "type": "daira",
     "id_wilaya": 10
   },
   {
     "id": 100,
     "nom_fr": "Bechloul",
     "nom_ar": "بشلول",
+    "type": "daira",
     "id_wilaya": 10
   },
   {
     "id": 101,
     "nom_fr": "Bir Ghbalou",
     "nom_ar": "بئر غبالو",
+    "type": "daira",
     "id_wilaya": 10
   },
   {
     "id": 102,
     "nom_fr": "Bordj Okhriss",
     "nom_ar": "برج أوخريص",
+    "type": "daira",
     "id_wilaya": 10
   },
   {
     "id": 103,
     "nom_fr": "Bouira",
     "nom_ar": "البويرة",
+    "type": "daira",
     "id_wilaya": 10
   },
   {
     "id": 104,
     "nom_fr": "El Hachimia",
     "nom_ar": "الهاشمية",
+    "type": "daira",
     "id_wilaya": 10
   },
   {
     "id": 105,
     "nom_fr": "Haizer",
     "nom_ar": "الحيزر",
+    "type": "daira",
     "id_wilaya": 10
   },
   {
     "id": 106,
     "nom_fr": "Kadiria",
     "nom_ar": "القادرية",
+    "type": "daira",
     "id_wilaya": 10
   },
   {
     "id": 107,
     "nom_fr": "Lakhdaria",
     "nom_ar": "الأخضرية",
+    "type": "daira",
     "id_wilaya": 10
   },
   {
     "id": 108,
     "nom_fr": "M'chedallah",
     "nom_ar": "مشد الله",
+    "type": "daira",
     "id_wilaya": 10
   },
   {
     "id": 109,
     "nom_fr": "Souk El Khemis",
     "nom_ar": "سوق الخميس",
+    "type": "daira",
     "id_wilaya": 10
   },
   {
     "id": 110,
     "nom_fr": "Sour El Ghozlane",
     "nom_ar": "سور الغزلان",
+    "type": "daira",
     "id_wilaya": 10
   },
   {
     "id": 111,
     "nom_fr": "Silet",
     "nom_ar": "سيلت",
+    "type": "daira",
     "id_wilaya": 11
   },
   {
     "id": 112,
     "nom_fr": "Tamanrasset",
     "nom_ar": "تمنراست",
+    "type": "daira",
     "id_wilaya": 11
   },
   {
     "id": 113,
     "nom_fr": "Tazrouk",
     "nom_ar": "تاظروك",
+    "type": "daira",
     "id_wilaya": 11
   },
   {
     "id": 114,
     "nom_fr": "Bir Mokadem",
     "nom_ar": "بئر مقدم",
+    "type": "daira",
     "id_wilaya": 12
   },
   {
     "id": 115,
     "nom_fr": "Cheria",
     "nom_ar": "الشريعة",
+    "type": "daira",
     "id_wilaya": 12
   },
   {
     "id": 116,
     "nom_fr": "El Aouinet",
     "nom_ar": "العوينات",
+    "type": "daira",
     "id_wilaya": 12
   },
   {
     "id": 117,
     "nom_fr": "El Kouif",
     "nom_ar": "الكويف",
+    "type": "daira",
     "id_wilaya": 12
   },
   {
     "id": 118,
     "nom_fr": "El Malabiod",
     "nom_ar": "الماء الابيض",
+    "type": "daira",
     "id_wilaya": 12
   },
   {
     "id": 119,
     "nom_fr": "El Ogla",
     "nom_ar": "العقلة",
+    "type": "daira",
     "id_wilaya": 12
   },
   {
     "id": 120,
     "nom_fr": "Morsott",
     "nom_ar": "مرسط",
+    "type": "daira",
     "id_wilaya": 12
   },
   {
     "id": 121,
     "nom_fr": "Ouenza",
     "nom_ar": "الونزة",
+    "type": "daira",
     "id_wilaya": 12
   },
   {
     "id": 122,
     "nom_fr": "Oum Ali",
     "nom_ar": "أم علي",
+    "type": "daira",
     "id_wilaya": 12
   },
   {
     "id": 123,
     "nom_fr": "Tebessa",
     "nom_ar": "تبسة",
+    "type": "daira",
     "id_wilaya": 12
   },
   {
     "id": 124,
     "nom_fr": "Ain Tellout",
     "nom_ar": "عين تالوت",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 125,
     "nom_fr": "Bab El Assa",
     "nom_ar": "باب العسة",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 126,
     "nom_fr": "Beni Boussaid",
     "nom_ar": "بني بوسعيد",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 127,
     "nom_fr": "Bensekrane",
     "nom_ar": "بن سكران",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 128,
     "nom_fr": "Chetouane",
     "nom_ar": "شتوان",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 129,
     "nom_fr": "Fellaoucene",
     "nom_ar": "فلاوسن",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 130,
     "nom_fr": "Ghazaouet",
     "nom_ar": "الغزوات",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 131,
     "nom_fr": "Hennaya",
     "nom_ar": "الحناية",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 132,
     "nom_fr": "Honnaine",
     "nom_ar": "هنين",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 133,
     "nom_fr": "Maghnia",
     "nom_ar": "مغنية",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 134,
     "nom_fr": "Mansourah",
     "nom_ar": "منصورة",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 135,
     "nom_fr": "Marsa Ben Mehdi",
     "nom_ar": "مرسى بن مهيدي",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 136,
     "nom_fr": "Nedroma",
     "nom_ar": "ندرومة",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 137,
     "nom_fr": "Ouled Mimoun",
     "nom_ar": "أولاد ميمون",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 138,
     "nom_fr": "Remchi",
     "nom_ar": "الرمشي",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 139,
     "nom_fr": "Sabra",
     "nom_ar": "صبرة",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 140,
     "nom_fr": "Tlemcen",
     "nom_ar": "تلمسان",
+    "type": "daira",
     "id_wilaya": 13
   },
   {
     "id": 141,
     "nom_fr": "Ain Deheb",
     "nom_ar": "عين الذهب",
+    "type": "daira",
     "id_wilaya": 14
   },
   {
     "id": 142,
     "nom_fr": "Ain Kermes",
     "nom_ar": "عين كرمس",
+    "type": "daira",
     "id_wilaya": 14
   },
   {
     "id": 143,
     "nom_fr": "Dahmouni",
     "nom_ar": "دحموني",
+    "type": "daira",
     "id_wilaya": 14
   },
   {
     "id": 144,
     "nom_fr": "Frenda",
     "nom_ar": "فرندة",
+    "type": "daira",
     "id_wilaya": 14
   },
   {
     "id": 145,
     "nom_fr": "Mahdia",
     "nom_ar": "مهدية",
+    "type": "daira",
     "id_wilaya": 14
   },
   {
     "id": 146,
     "nom_fr": "Mechraa Sfa",
     "nom_ar": "مشرع الصفا",
+    "type": "daira",
     "id_wilaya": 14
   },
   {
     "id": 147,
     "nom_fr": "Medroussa",
     "nom_ar": "مدروسة",
+    "type": "daira",
     "id_wilaya": 14
   },
   {
     "id": 148,
     "nom_fr": "Meghila",
     "nom_ar": "مغيلة",
+    "type": "daira",
     "id_wilaya": 14
   },
   {
     "id": 149,
     "nom_fr": "Oued Lili",
     "nom_ar": "وادي ليلي",
+    "type": "daira",
     "id_wilaya": 14
   },
   {
     "id": 150,
     "nom_fr": "Rahouia",
     "nom_ar": "رحوية",
+    "type": "daira",
     "id_wilaya": 14
   },
   {
     "id": 151,
     "nom_fr": "Sougueur",
     "nom_ar": "السوقر",
+    "type": "daira",
     "id_wilaya": 14
   },
   {
     "id": 152,
     "nom_fr": "Tiaret",
     "nom_ar": "تيارت",
+    "type": "daira",
     "id_wilaya": 14
   },
   {
     "id": 153,
     "nom_fr": "Ain El Hammam",
     "nom_ar": "عين الحمام",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 154,
     "nom_fr": "Azazga",
     "nom_ar": "عزازقة",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 155,
     "nom_fr": "Azeffoun",
     "nom_ar": "أزفون",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 156,
     "nom_fr": "Beni Douala",
     "nom_ar": "بني دوالة",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 157,
     "nom_fr": "Benni Yenni",
     "nom_ar": "بني يني",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 158,
     "nom_fr": "Boghni",
     "nom_ar": "بوغني",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 159,
     "nom_fr": "Bouzeguene",
     "nom_ar": "بوزقن",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 160,
     "nom_fr": "Draa Ben Khedda",
     "nom_ar": "ذراع بن خدة",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 161,
     "nom_fr": "Draa El Mizan",
     "nom_ar": "ذراع الميزان",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 162,
     "nom_fr": "Iferhounene",
     "nom_ar": "إفرحونان",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 163,
     "nom_fr": "Larbaa Nath Iraten",
     "nom_ar": "الأربعاء ناث إيراثن",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 164,
     "nom_fr": "Maatkas",
     "nom_ar": "معاتقة",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 165,
     "nom_fr": "Makouda",
     "nom_ar": "ماكودة",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 166,
     "nom_fr": "Mekla",
     "nom_ar": "مقلع",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 167,
     "nom_fr": "Ouacif",
     "nom_ar": "واسيف",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 168,
     "nom_fr": "Ouadhias",
     "nom_ar": "واضية",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 169,
     "nom_fr": "Ouaguenoun",
     "nom_ar": "واقنون",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 170,
     "nom_fr": "Tigzirt",
     "nom_ar": "تيقزيرت",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 171,
     "nom_fr": "Tizi Ouzou",
     "nom_ar": "تيزي وزو",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 172,
     "nom_fr": "Tizi Rached",
     "nom_ar": "تيزي راشد",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 173,
     "nom_fr": "Tizi-Ghenif",
     "nom_ar": "تيزي غنيف",
+    "type": "daira",
     "id_wilaya": 15
   },
   {
     "id": 174,
     "nom_fr": "Bab El Oued",
     "nom_ar": "باب الوادي",
+    "type": "circonscription",
     "id_wilaya": 16
   },
   {
     "id": 175,
     "nom_fr": "Baraki",
     "nom_ar": "براقي",
+    "type": "circonscription",
     "id_wilaya": 16
   },
   {
     "id": 176,
     "nom_fr": "Bir Mourad Rais",
     "nom_ar": "بئر مراد رايس",
+    "type": "circonscription",
     "id_wilaya": 16
   },
   {
     "id": 177,
     "nom_fr": "Birtouta",
     "nom_ar": "بئر توتة",
+    "type": "circonscription",
     "id_wilaya": 16
   },
   {
     "id": 178,
     "nom_fr": "Bouzareah",
     "nom_ar": "بوزريعة",
+    "type": "circonscription",
     "id_wilaya": 16
   },
   {
     "id": 179,
     "nom_fr": "Cheraga",
     "nom_ar": "الشراقة",
+    "type": "circonscription",
     "id_wilaya": 16
   },
   {
     "id": 180,
     "nom_fr": "Dar El Beida",
     "nom_ar": "الدار البيضاء",
+    "type": "circonscription",
     "id_wilaya": 16
   },
   {
     "id": 181,
     "nom_fr": "Draria",
     "nom_ar": "الدرارية",
+    "type": "circonscription",
     "id_wilaya": 16
   },
   {
     "id": 182,
     "nom_fr": "El Harrach",
     "nom_ar": "الحراش",
+    "type": "circonscription",
     "id_wilaya": 16
   },
   {
     "id": 183,
     "nom_fr": "Hussein Dey",
     "nom_ar": "حسين داي",
+    "type": "circonscription",
     "id_wilaya": 16
   },
   {
     "id": 184,
     "nom_fr": "Rouiba",
     "nom_ar": "الرويبة",
+    "type": "circonscription",
     "id_wilaya": 16
   },
   {
     "id": 185,
     "nom_fr": "Sidi M'hamed",
     "nom_ar": "سيدي امحمد",
+    "type": "circonscription",
     "id_wilaya": 16
   },
   {
     "id": 186,
     "nom_fr": "Zeralda",
     "nom_ar": "زرالدة",
+    "type": "circonscription",
     "id_wilaya": 16
   },
   {
     "id": 187,
     "nom_fr": "Ain El Ibel",
     "nom_ar": "عين الإبل",
+    "type": "daira",
     "id_wilaya": 17
   },
   {
     "id": 188,
     "nom_fr": "Charef",
     "nom_ar": "الشارف",
+    "type": "daira",
     "id_wilaya": 17
   },
   {
     "id": 189,
     "nom_fr": "Dar Chioukh",
     "nom_ar": "دار الشيوخ",
+    "type": "daira",
     "id_wilaya": 17
   },
   {
     "id": 190,
     "nom_fr": "Djelfa",
     "nom_ar": "الجلفة",
+    "type": "daira",
     "id_wilaya": 17
   },
   {
     "id": 191,
     "nom_fr": "El Idrissia",
     "nom_ar": "الادريسية",
+    "type": "daira",
     "id_wilaya": 17
   },
   {
     "id": 192,
     "nom_fr": "Hassi Bahbah",
     "nom_ar": "حاسي بحبح",
+    "type": "daira",
     "id_wilaya": 17
   },
   {
     "id": 193,
     "nom_fr": "Chekfa",
     "nom_ar": "الشقفة",
+    "type": "daira",
     "id_wilaya": 18
   },
   {
     "id": 194,
     "nom_fr": "Djimla",
     "nom_ar": "جيملة",
+    "type": "daira",
     "id_wilaya": 18
   },
   {
     "id": 195,
     "nom_fr": "El Ancer",
     "nom_ar": "العنصر",
+    "type": "daira",
     "id_wilaya": 18
   },
   {
     "id": 196,
     "nom_fr": "El Aouana",
     "nom_ar": "العوانة",
+    "type": "daira",
     "id_wilaya": 18
   },
   {
     "id": 197,
     "nom_fr": "El Milia",
     "nom_ar": "الميلية",
+    "type": "daira",
     "id_wilaya": 18
   },
   {
     "id": 198,
     "nom_fr": "Jijel",
     "nom_ar": "جيجل",
+    "type": "daira",
     "id_wilaya": 18
   },
   {
     "id": 199,
     "nom_fr": "Settara",
     "nom_ar": "السطارة",
+    "type": "daira",
     "id_wilaya": 18
   },
   {
     "id": 200,
     "nom_fr": "Sidi Marouf",
     "nom_ar": "سيدي معروف",
+    "type": "daira",
     "id_wilaya": 18
   },
   {
     "id": 201,
     "nom_fr": "Taher",
     "nom_ar": "الطاهير",
+    "type": "daira",
     "id_wilaya": 18
   },
   {
     "id": 202,
     "nom_fr": "Texenna",
     "nom_ar": "تاكسنة",
+    "type": "daira",
     "id_wilaya": 18
   },
   {
     "id": 203,
     "nom_fr": "Ziamah Mansouriah",
     "nom_ar": "زيامة منصورية",
+    "type": "daira",
     "id_wilaya": 18
   },
   {
     "id": 204,
     "nom_fr": "Ain Arnat",
     "nom_ar": "عين أرنات",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 205,
     "nom_fr": "Ain Azel",
     "nom_ar": "عين أزال",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 206,
     "nom_fr": "Ain El Kebira",
     "nom_ar": "عين الكبيرة",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 207,
     "nom_fr": "Ain Oulmene",
     "nom_ar": "عين ولمان",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 208,
     "nom_fr": "Amoucha",
     "nom_ar": "عموشة",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 209,
     "nom_fr": "Babor",
     "nom_ar": "بابور",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 210,
     "nom_fr": "Beni Aziz",
     "nom_ar": "بني عزيز",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 211,
     "nom_fr": "Beni Ourtilane",
     "nom_ar": "بني ورتيلان",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 212,
     "nom_fr": "Bir El Arch",
     "nom_ar": "بئر العرش",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 213,
     "nom_fr": "Bouandas",
     "nom_ar": "بوعنداس",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 214,
     "nom_fr": "Bougaa",
     "nom_ar": "بوقاعة",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 215,
     "nom_fr": "Djemila",
     "nom_ar": "جميلة",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 216,
     "nom_fr": "El Eulma",
     "nom_ar": "العلمة",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 217,
     "nom_fr": "Guenzet",
     "nom_ar": "قنزات",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 218,
     "nom_fr": "Guidjel",
     "nom_ar": "قجال",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 219,
     "nom_fr": "Hammam Guergour",
     "nom_ar": "حمام قرقور",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 220,
     "nom_fr": "Hammam Sokhna",
     "nom_ar": "حمام السخنة",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 221,
     "nom_fr": "Maoklane",
     "nom_ar": "ماوكلان",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 222,
     "nom_fr": "Salah Bey",
     "nom_ar": "صالح باي",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 223,
     "nom_fr": "Setif",
     "nom_ar": "سطيف",
+    "type": "daira",
     "id_wilaya": 19
   },
   {
     "id": 224,
     "nom_fr": "Ain El Hadjar",
     "nom_ar": "عين الحجر",
+    "type": "daira",
     "id_wilaya": 20
   },
   {
     "id": 225,
     "nom_fr": "El Hassasna",
     "nom_ar": "الحساسنة",
+    "type": "daira",
     "id_wilaya": 20
   },
   {
     "id": 226,
     "nom_fr": "Ouled Brahim",
     "nom_ar": "أولاد ابراهيم",
+    "type": "daira",
     "id_wilaya": 20
   },
   {
     "id": 227,
     "nom_fr": "Saida",
     "nom_ar": "سعيدة",
+    "type": "daira",
     "id_wilaya": 20
   },
   {
     "id": 228,
     "nom_fr": "Sidi Boubekeur",
     "nom_ar": "سيدي بوبكر",
+    "type": "daira",
     "id_wilaya": 20
   },
   {
     "id": 229,
     "nom_fr": "Youb",
     "nom_ar": "يوب",
+    "type": "daira",
     "id_wilaya": 20
   },
   {
     "id": 230,
     "nom_fr": "Ain Kechra",
     "nom_ar": "عين قشرة",
+    "type": "daira",
     "id_wilaya": 21
   },
   {
     "id": 231,
     "nom_fr": "Azzaba",
     "nom_ar": "عزابة",
+    "type": "daira",
     "id_wilaya": 21
   },
   {
     "id": 232,
     "nom_fr": "Ben Azzouz",
     "nom_ar": "بن عزوز",
+    "type": "daira",
     "id_wilaya": 21
   },
   {
     "id": 233,
     "nom_fr": "Collo",
     "nom_ar": "القل",
+    "type": "daira",
     "id_wilaya": 21
   },
   {
     "id": 234,
     "nom_fr": "El Hadaiek",
     "nom_ar": "الحدائق",
+    "type": "daira",
     "id_wilaya": 21
   },
   {
     "id": 235,
     "nom_fr": "El Harrouch",
     "nom_ar": "الحروش",
+    "type": "daira",
     "id_wilaya": 21
   },
   {
     "id": 236,
     "nom_fr": "Ouled Attia",
     "nom_ar": "أولاد عطية",
+    "type": "daira",
     "id_wilaya": 21
   },
   {
     "id": 237,
     "nom_fr": "Oum Toub",
     "nom_ar": "أم الطوب",
+    "type": "daira",
     "id_wilaya": 21
   },
   {
     "id": 238,
     "nom_fr": "Ramdane Djamel",
     "nom_ar": "رمضان جمال",
+    "type": "daira",
     "id_wilaya": 21
   },
   {
     "id": 239,
     "nom_fr": "Sidi Mezghiche",
     "nom_ar": "سيدي مزغيش",
+    "type": "daira",
     "id_wilaya": 21
   },
   {
     "id": 240,
     "nom_fr": "Skikda",
     "nom_ar": "سكيكدة",
+    "type": "daira",
     "id_wilaya": 21
   },
   {
     "id": 241,
     "nom_fr": "Tamalous",
     "nom_ar": "تمالوس",
+    "type": "daira",
     "id_wilaya": 21
   },
   {
     "id": 242,
     "nom_fr": "Zitouna",
     "nom_ar": "الزيتونة",
+    "type": "daira",
     "id_wilaya": 21
   },
   {
     "id": 243,
     "nom_fr": "Ain El Berd",
     "nom_ar": "عين البرد",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 244,
     "nom_fr": "Ben Badis",
     "nom_ar": "بن باديس",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 245,
     "nom_fr": "Marhoum",
     "nom_ar": "مرحوم",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 246,
     "nom_fr": "Merine",
     "nom_ar": "مرين",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 247,
     "nom_fr": "Mostefa Ben Brahim",
     "nom_ar": "مصطفى بن ابراهيم",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 248,
     "nom_fr": "Moulay Slissen",
     "nom_ar": "مولاي سليسن",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 249,
     "nom_fr": "Ras El Ma",
     "nom_ar": "راس الماء",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 250,
     "nom_fr": "Sfisef",
     "nom_ar": "سفيزف",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 251,
     "nom_fr": "Sidi Ali Ben Youb",
     "nom_ar": "سيدي علي بن يوب",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 252,
     "nom_fr": "Sidi Ali Boussidi",
     "nom_ar": "سيدي علي بوسيدي",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 253,
     "nom_fr": "Sidi Bel Abbes",
     "nom_ar": "سيدي بلعباس",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 254,
     "nom_fr": "Sidi Lahcene",
     "nom_ar": "سيدي لحسن",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 255,
     "nom_fr": "Telagh",
     "nom_ar": "تلاغ",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 256,
     "nom_fr": "Tenira",
     "nom_ar": "تنيرة",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 257,
     "nom_fr": "Tessala",
     "nom_ar": "تسالة",
+    "type": "daira",
     "id_wilaya": 22
   },
   {
     "id": 258,
     "nom_fr": "Ain El Berda",
     "nom_ar": "عين الباردة",
+    "type": "daira",
     "id_wilaya": 23
   },
   {
     "id": 259,
     "nom_fr": "Annaba",
     "nom_ar": "عنابة",
+    "type": "daira",
     "id_wilaya": 23
   },
   {
     "id": 260,
     "nom_fr": "Berrahal",
     "nom_ar": "برحال",
+    "type": "daira",
     "id_wilaya": 23
   },
   {
     "id": 261,
     "nom_fr": "Chetaibi",
     "nom_ar": "شطايبي",
+    "type": "daira",
     "id_wilaya": 23
   },
   {
     "id": 262,
     "nom_fr": "El Bouni",
     "nom_ar": "البوني",
+    "type": "daira",
     "id_wilaya": 23
   },
   {
     "id": 263,
     "nom_fr": "El Hadjar",
     "nom_ar": "الحجار",
+    "type": "daira",
     "id_wilaya": 23
   },
   {
     "id": 264,
-    "nom_fr": "Ain Hessainia",
-    "nom_ar": "عين حساينية",
+    "nom_fr": "Houari Boumédiène",
+    "nom_ar": "هواري بومدين",
+    "type": "daira",
     "id_wilaya": 24
   },
   {
     "id": 265,
     "nom_fr": "Ain Makhlouf",
     "nom_ar": "عين مخلوف",
+    "type": "daira",
     "id_wilaya": 24
   },
   {
     "id": 266,
     "nom_fr": "Bouchegouf",
     "nom_ar": "بوشقوف",
+    "type": "daira",
     "id_wilaya": 24
   },
   {
     "id": 267,
     "nom_fr": "Guelaat Bousbaa",
     "nom_ar": "قلعة بوصبع",
+    "type": "daira",
     "id_wilaya": 24
   },
   {
     "id": 268,
     "nom_fr": "Guelma",
     "nom_ar": "قالمة",
+    "type": "daira",
     "id_wilaya": 24
   },
   {
     "id": 269,
     "nom_fr": "Hammam Debagh",
     "nom_ar": "حمام دباغ",
+    "type": "daira",
     "id_wilaya": 24
   },
   {
     "id": 270,
     "nom_fr": "Hammam N'bails",
     "nom_ar": "حمام النبايل",
+    "type": "daira",
     "id_wilaya": 24
   },
   {
     "id": 271,
     "nom_fr": "Heliopolis",
     "nom_ar": "هيليوبوليس",
+    "type": "daira",
     "id_wilaya": 24
   },
   {
     "id": 272,
     "nom_fr": "Khezaras",
     "nom_ar": "خزارة",
+    "type": "daira",
     "id_wilaya": 24
   },
   {
     "id": 273,
     "nom_fr": "Oued Zenati",
     "nom_ar": "وادي الزناتي",
+    "type": "daira",
     "id_wilaya": 24
   },
   {
     "id": 274,
     "nom_fr": "Ain Abid",
     "nom_ar": "عين عبيد",
+    "type": "daira",
     "id_wilaya": 25
   },
   {
     "id": 275,
     "nom_fr": "Constantine",
     "nom_ar": "قسنطينة",
+    "type": "daira",
     "id_wilaya": 25
   },
   {
     "id": 276,
     "nom_fr": "El Khroub",
     "nom_ar": "الخروب",
+    "type": "daira",
     "id_wilaya": 25
   },
   {
     "id": 277,
     "nom_fr": "Hamma Bouziane",
     "nom_ar": "حامة بوزيان",
+    "type": "daira",
     "id_wilaya": 25
   },
   {
     "id": 278,
     "nom_fr": "Ibn Ziad",
     "nom_ar": "ابن زياد",
+    "type": "daira",
     "id_wilaya": 25
   },
   {
     "id": 279,
     "nom_fr": "Zighoud Youcef",
     "nom_ar": "زيغود يوسف",
+    "type": "daira",
     "id_wilaya": 25
   },
   {
     "id": 280,
     "nom_fr": "Ain Boucif",
     "nom_ar": "عين بوسيف",
-    "id_wilaya": 26
+    "type": "daira",
+    "id_wilaya": 67
   },
   {
     "id": 281,
     "nom_fr": "Beni Slimane",
     "nom_ar": "بني سليمان",
+    "type": "daira",
     "id_wilaya": 26
   },
   {
     "id": 282,
     "nom_fr": "Berrouaghia",
     "nom_ar": "البرواقية",
+    "type": "daira",
     "id_wilaya": 26
   },
   {
     "id": 283,
     "nom_fr": "Chellalat El Adhaoura",
     "nom_ar": "شلالة العذاورة",
-    "id_wilaya": 26
+    "type": "daira",
+    "id_wilaya": 67
   },
   {
     "id": 284,
     "nom_fr": "El Azizia",
     "nom_ar": "العزيزية",
+    "type": "daira",
     "id_wilaya": 26
   },
   {
     "id": 285,
     "nom_fr": "El Omaria",
     "nom_ar": "العمارية",
+    "type": "daira",
     "id_wilaya": 26
   },
   {
     "id": 286,
     "nom_fr": "Guelb El Kebir",
     "nom_ar": "القلب الكبير",
+    "type": "daira",
     "id_wilaya": 26
   },
   {
     "id": 287,
     "nom_fr": "Medea",
     "nom_ar": "المدية",
+    "type": "daira",
     "id_wilaya": 26
   },
   {
     "id": 288,
     "nom_fr": "Ouamri",
     "nom_ar": "عوامري",
+    "type": "daira",
     "id_wilaya": 26
   },
   {
     "id": 289,
     "nom_fr": "Ouled Antar",
     "nom_ar": "أولاد عنتر",
-    "id_wilaya": 26
+    "type": "daira",
+    "id_wilaya": 67
   },
   {
     "id": 290,
     "nom_fr": "Ouzera",
     "nom_ar": "وزرة",
+    "type": "daira",
     "id_wilaya": 26
   },
   {
     "id": 291,
     "nom_fr": "Seghouane",
     "nom_ar": "سغوان",
+    "type": "daira",
     "id_wilaya": 26
   },
   {
     "id": 292,
     "nom_fr": "Si Mahdjoub",
     "nom_ar": "سي المحجوب",
+    "type": "daira",
     "id_wilaya": 26
   },
   {
     "id": 293,
     "nom_fr": "Sidi Naamane",
     "nom_ar": "سيدي نعمان",
+    "type": "daira",
     "id_wilaya": 26
   },
   {
     "id": 294,
     "nom_fr": "Tablat",
     "nom_ar": "تابلاط",
+    "type": "daira",
     "id_wilaya": 26
   },
   {
     "id": 295,
     "nom_fr": "Achaacha",
     "nom_ar": "عشعاشة",
+    "type": "daira",
     "id_wilaya": 27
   },
   {
     "id": 296,
     "nom_fr": "Ain Nouicy",
     "nom_ar": "عين نويسي",
+    "type": "daira",
     "id_wilaya": 27
   },
   {
     "id": 297,
     "nom_fr": "Ain Tedeles",
     "nom_ar": "عين تادلس",
+    "type": "daira",
     "id_wilaya": 27
   },
   {
     "id": 298,
     "nom_fr": "Bouguirat",
     "nom_ar": "بوقيراط",
+    "type": "daira",
     "id_wilaya": 27
   },
   {
     "id": 299,
     "nom_fr": "Hassi Mameche",
     "nom_ar": "حاسي ماماش",
+    "type": "daira",
     "id_wilaya": 27
   },
   {
     "id": 300,
     "nom_fr": "Kheir Eddine",
     "nom_ar": "خير الدين",
+    "type": "daira",
     "id_wilaya": 27
   },
   {
     "id": 301,
     "nom_fr": "Mesra",
     "nom_ar": "ماسرة",
+    "type": "daira",
     "id_wilaya": 27
   },
   {
     "id": 302,
     "nom_fr": "Mostaganem",
     "nom_ar": "مستغانم",
+    "type": "daira",
     "id_wilaya": 27
   },
   {
     "id": 303,
     "nom_fr": "Sidi Ali",
     "nom_ar": "سيدي علي",
+    "type": "daira",
     "id_wilaya": 27
   },
   {
     "id": 304,
     "nom_fr": "Sidi Lakhdar",
     "nom_ar": "سيدي لخضر",
+    "type": "daira",
     "id_wilaya": 27
   },
   {
     "id": 305,
     "nom_fr": "Ain El Hadjel",
     "nom_ar": "عين الحجل",
+    "type": "daira",
     "id_wilaya": 28
   },
   {
     "id": 306,
     "nom_fr": "Ain El Melh",
     "nom_ar": "عين الملح",
-    "id_wilaya": 28
+    "type": "daira",
+    "id_wilaya": 68
   },
   {
     "id": 307,
     "nom_fr": "Chellal",
     "nom_ar": "شلال",
+    "type": "daira",
     "id_wilaya": 28
   },
   {
     "id": 308,
     "nom_fr": "Hammam Dalaa",
     "nom_ar": "حمام الضلعة",
+    "type": "daira",
     "id_wilaya": 28
   },
   {
     "id": 309,
     "nom_fr": "M'sila",
     "nom_ar": "المسيلة",
+    "type": "daira",
     "id_wilaya": 28
   },
   {
     "id": 310,
     "nom_fr": "Magra",
     "nom_ar": "مقرة",
+    "type": "daira",
     "id_wilaya": 28
   },
   {
     "id": 311,
     "nom_fr": "Medjedel",
     "nom_ar": "امجدل",
-    "id_wilaya": 28
+    "type": "daira",
+    "id_wilaya": 68
   },
   {
     "id": 312,
     "nom_fr": "Ouled Derradj",
     "nom_ar": "أولاد دراج",
+    "type": "daira",
     "id_wilaya": 28
   },
   {
     "id": 313,
     "nom_fr": "Sidi Aissa",
     "nom_ar": "سيدي عيسى",
+    "type": "daira",
     "id_wilaya": 28
   },
   {
     "id": 314,
     "nom_fr": "Ain Fares",
     "nom_ar": "عين فارس",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 315,
     "nom_fr": "Ain Fekan",
     "nom_ar": "عين فكان",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 316,
     "nom_fr": "Aouf",
     "nom_ar": "عوف",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 317,
     "nom_fr": "Bouhanifia",
     "nom_ar": "بوحنيفية",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 318,
     "nom_fr": "El Bordj",
     "nom_ar": "البرج",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 319,
     "nom_fr": "Ghriss",
     "nom_ar": "غريس",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 320,
     "nom_fr": "Hachem",
     "nom_ar": "الحشم",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 321,
     "nom_fr": "Mascara",
     "nom_ar": "معسكر",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 322,
     "nom_fr": "Mohammadia",
     "nom_ar": "المحمدية",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 323,
     "nom_fr": "Oggaz",
     "nom_ar": "عقاز",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 324,
     "nom_fr": "Oued El Abtal",
     "nom_ar": "وادي الأبطال",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 325,
     "nom_fr": "Oued Taria",
     "nom_ar": "وادي التاغية",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 326,
     "nom_fr": "Sig",
     "nom_ar": "سيق",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 327,
     "nom_fr": "Tighennif",
     "nom_ar": "تيغنيف",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 328,
     "nom_fr": "Tizi",
     "nom_ar": "تيزي",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 329,
     "nom_fr": "Zahana",
     "nom_ar": "زهانة",
+    "type": "daira",
     "id_wilaya": 29
   },
   {
     "id": 330,
     "nom_fr": "El Borma",
     "nom_ar": "البرمة",
+    "type": "daira",
     "id_wilaya": 30
   },
   {
     "id": 331,
     "nom_fr": "Hassi Messaoud",
     "nom_ar": "حاسي مسعود",
+    "type": "daira",
     "id_wilaya": 30
   },
   {
     "id": 332,
     "nom_fr": "N'goussa",
     "nom_ar": "انقوسة",
+    "type": "daira",
     "id_wilaya": 30
   },
   {
     "id": 333,
     "nom_fr": "Ouargla",
     "nom_ar": "ورقلة",
+    "type": "daira",
     "id_wilaya": 30
   },
   {
     "id": 334,
     "nom_fr": "Sidi Khouiled",
     "nom_ar": "سيدي خويلد",
+    "type": "daira",
     "id_wilaya": 30
   },
   {
     "id": 335,
     "nom_fr": "Ain Turk",
     "nom_ar": "عين الترك",
+    "type": "daira",
     "id_wilaya": 31
   },
   {
     "id": 336,
     "nom_fr": "Arzew",
     "nom_ar": "أرزيو",
+    "type": "daira",
     "id_wilaya": 31
   },
   {
     "id": 337,
     "nom_fr": "Bethioua",
     "nom_ar": "بطيوة",
+    "type": "daira",
     "id_wilaya": 31
   },
   {
     "id": 338,
     "nom_fr": "Bir El Djir",
     "nom_ar": "بئر الجير",
+    "type": "daira",
     "id_wilaya": 31
   },
   {
     "id": 339,
     "nom_fr": "Boutlelis",
     "nom_ar": "بوتليليس",
+    "type": "daira",
     "id_wilaya": 31
   },
   {
     "id": 340,
     "nom_fr": "Es Senia",
     "nom_ar": "السانية",
+    "type": "daira",
     "id_wilaya": 31
   },
   {
     "id": 341,
     "nom_fr": "Gdyel",
     "nom_ar": "قديل",
+    "type": "daira",
     "id_wilaya": 31
   },
   {
     "id": 342,
     "nom_fr": "Oran",
     "nom_ar": "وهران",
+    "type": "daira",
     "id_wilaya": 31
   },
   {
     "id": 343,
     "nom_fr": "Oued Tlelat",
     "nom_ar": "وادي تليلات",
+    "type": "daira",
     "id_wilaya": 31
   },
   {
     "id": 344,
     "nom_fr": "Boualem",
     "nom_ar": "بوعلام",
+    "type": "daira",
     "id_wilaya": 32
   },
   {
     "id": 345,
     "nom_fr": "Bougtoub",
     "nom_ar": "بوقطب",
+    "type": "daira",
     "id_wilaya": 32
   },
   {
     "id": 346,
     "nom_fr": "Chellala",
-    "nom_ar": "شلالة",
-    "id_wilaya": 32
+    "nom_ar": "الشلالة",
+    "type": "daira",
+    "id_wilaya": 69
   },
   {
     "id": 347,
     "nom_fr": "El Bayadh",
     "nom_ar": "البيض",
+    "type": "daira",
     "id_wilaya": 32
   },
   {
     "id": 348,
     "nom_fr": "Rogassa",
     "nom_ar": "رقاصة",
+    "type": "daira",
     "id_wilaya": 32
   },
   {
     "id": 349,
-    "nom_fr": "Ain Amenas",
-    "nom_ar": "عين أمناس",
+    "nom_fr": "In Amenas",
+    "nom_ar": "إن أمناس",
+    "type": "daira",
     "id_wilaya": 33
   },
   {
     "id": 350,
     "nom_fr": "Illizi",
     "nom_ar": "إيليزي",
+    "type": "daira",
     "id_wilaya": 33
   },
   {
     "id": 351,
     "nom_fr": "Ain Taghrout",
     "nom_ar": "عين تاغروت",
+    "type": "daira",
     "id_wilaya": 34
   },
   {
     "id": 352,
     "nom_fr": "Bir Kasdali",
     "nom_ar": "بئر قاصد علي",
+    "type": "daira",
     "id_wilaya": 34
   },
   {
     "id": 353,
     "nom_fr": "Bordj Bou Arreridj",
     "nom_ar": "برج بوعريريج",
+    "type": "daira",
     "id_wilaya": 34
   },
   {
     "id": 354,
     "nom_fr": "Bordj Ghedir",
     "nom_ar": "برج الغدير",
+    "type": "daira",
     "id_wilaya": 34
   },
   {
     "id": 355,
     "nom_fr": "Bordj Zemmoura",
     "nom_ar": "برج زمورة",
+    "type": "daira",
     "id_wilaya": 34
   },
   {
     "id": 356,
     "nom_fr": "Djaafra",
     "nom_ar": "جعافرة",
+    "type": "daira",
     "id_wilaya": 34
   },
   {
     "id": 357,
     "nom_fr": "El Hamadia",
     "nom_ar": "الحمادية",
+    "type": "daira",
     "id_wilaya": 34
   },
   {
     "id": 358,
     "nom_fr": "Mansourah",
     "nom_ar": "المنصورة",
+    "type": "daira",
     "id_wilaya": 34
   },
   {
     "id": 359,
     "nom_fr": "Medjana",
     "nom_ar": "مجانة",
+    "type": "daira",
     "id_wilaya": 34
   },
   {
     "id": 360,
     "nom_fr": "Ras El Oued",
     "nom_ar": "رأس الوادي",
+    "type": "daira",
     "id_wilaya": 34
   },
   {
     "id": 361,
     "nom_fr": "Baghlia",
     "nom_ar": "بغلية",
+    "type": "daira",
     "id_wilaya": 35
   },
   {
     "id": 362,
     "nom_fr": "Bordj Menaiel",
     "nom_ar": "برج منايل",
+    "type": "daira",
     "id_wilaya": 35
   },
   {
     "id": 363,
     "nom_fr": "Boudouaou",
     "nom_ar": "بودواو",
+    "type": "daira",
     "id_wilaya": 35
   },
   {
     "id": 364,
     "nom_fr": "Boumerdes",
     "nom_ar": "بومرداس",
+    "type": "daira",
     "id_wilaya": 35
   },
   {
     "id": 365,
     "nom_fr": "Dellys",
     "nom_ar": "دلس",
+    "type": "daira",
     "id_wilaya": 35
   },
   {
     "id": 366,
     "nom_fr": "Isser",
     "nom_ar": "يسر",
+    "type": "daira",
     "id_wilaya": 35
   },
   {
     "id": 367,
     "nom_fr": "Khemis El Khechna",
     "nom_ar": "خميس الخشنة",
+    "type": "daira",
     "id_wilaya": 35
   },
   {
     "id": 368,
     "nom_fr": "Naciria",
     "nom_ar": "الناصرية",
+    "type": "daira",
     "id_wilaya": 35
   },
   {
     "id": 369,
     "nom_fr": "Thenia",
     "nom_ar": "الثنية",
+    "type": "daira",
     "id_wilaya": 35
   },
   {
     "id": 370,
     "nom_fr": "Ben M'hidi",
     "nom_ar": "بن مهيدي",
+    "type": "daira",
     "id_wilaya": 36
   },
   {
     "id": 371,
     "nom_fr": "Besbes",
     "nom_ar": "البسباس",
+    "type": "daira",
     "id_wilaya": 36
   },
   {
     "id": 372,
     "nom_fr": "Bouhadjar",
     "nom_ar": "بوحجار",
+    "type": "daira",
     "id_wilaya": 36
   },
   {
     "id": 373,
     "nom_fr": "Bouteldja",
     "nom_ar": "بوثلجة",
+    "type": "daira",
     "id_wilaya": 36
   },
   {
     "id": 374,
     "nom_fr": "Drean",
     "nom_ar": "الذرعان",
+    "type": "daira",
     "id_wilaya": 36
   },
   {
     "id": 375,
     "nom_fr": "El Kala",
     "nom_ar": "القالة",
+    "type": "daira",
     "id_wilaya": 36
   },
   {
     "id": 376,
     "nom_fr": "El Tarf",
     "nom_ar": "الطارف",
+    "type": "daira",
     "id_wilaya": 36
   },
   {
     "id": 377,
     "nom_fr": "Tindouf",
     "nom_ar": "تندوف",
+    "type": "daira",
     "id_wilaya": 37
   },
   {
     "id": 378,
     "nom_fr": "Ammari",
     "nom_ar": "عماري",
+    "type": "daira",
     "id_wilaya": 38
   },
   {
     "id": 379,
     "nom_fr": "Bordj Bounaama",
     "nom_ar": "برج بونعامة",
+    "type": "daira",
     "id_wilaya": 38
   },
   {
     "id": 380,
     "nom_fr": "Bordj Emir Abdelkader",
     "nom_ar": "برج الأمير عبد القادر",
+    "type": "daira",
     "id_wilaya": 38
   },
   {
     "id": 381,
     "nom_fr": "Khemisti",
     "nom_ar": "خميستي",
+    "type": "daira",
     "id_wilaya": 38
   },
   {
     "id": 382,
     "nom_fr": "Lardjem",
     "nom_ar": "لرجام",
+    "type": "daira",
     "id_wilaya": 38
   },
   {
     "id": 383,
     "nom_fr": "Lazharia",
     "nom_ar": "الأزهرية",
+    "type": "daira",
     "id_wilaya": 38
   },
   {
     "id": 384,
     "nom_fr": "Theniet El Had",
     "nom_ar": "ثنية الاحد",
+    "type": "daira",
     "id_wilaya": 38
   },
   {
     "id": 385,
     "nom_fr": "Tissemsilt",
     "nom_ar": "تيسمسيلت",
+    "type": "daira",
     "id_wilaya": 38
   },
   {
     "id": 386,
     "nom_fr": "Bayadha",
     "nom_ar": "البياضة",
+    "type": "daira",
     "id_wilaya": 39
   },
   {
     "id": 387,
     "nom_fr": "Debila",
     "nom_ar": "الدبيلة",
+    "type": "daira",
     "id_wilaya": 39
   },
   {
     "id": 388,
     "nom_fr": "El Oued",
     "nom_ar": "الوادي",
+    "type": "daira",
     "id_wilaya": 39
   },
   {
     "id": 389,
     "nom_fr": "Guemar",
     "nom_ar": "قمار",
+    "type": "daira",
     "id_wilaya": 39
   },
   {
     "id": 390,
     "nom_fr": "Hassi Khalifa",
     "nom_ar": "حاسي خليفة",
+    "type": "daira",
     "id_wilaya": 39
   },
   {
     "id": 391,
     "nom_fr": "Magrane",
     "nom_ar": "المقرن",
+    "type": "daira",
     "id_wilaya": 39
   },
   {
     "id": 392,
     "nom_fr": "Mih Ouensa",
     "nom_ar": "اميه وانسة",
+    "type": "daira",
     "id_wilaya": 39
   },
   {
     "id": 393,
     "nom_fr": "Reguiba",
     "nom_ar": "الرقيبة",
+    "type": "daira",
     "id_wilaya": 39
   },
   {
     "id": 394,
     "nom_fr": "Robbah",
     "nom_ar": "الرباح",
+    "type": "daira",
     "id_wilaya": 39
   },
   {
     "id": 395,
     "nom_fr": "Taleb Larbi",
     "nom_ar": "الطالب العربي",
+    "type": "daira",
     "id_wilaya": 39
   },
   {
     "id": 396,
     "nom_fr": "Ain Touila",
     "nom_ar": "عين الطويلة",
+    "type": "daira",
     "id_wilaya": 40
   },
   {
     "id": 397,
     "nom_fr": "Babar",
     "nom_ar": "بابار",
+    "type": "daira",
     "id_wilaya": 40
   },
   {
     "id": 398,
     "nom_fr": "Bouhmama",
     "nom_ar": "بوحمامة",
+    "type": "daira",
     "id_wilaya": 40
   },
   {
     "id": 399,
     "nom_fr": "Chechar",
     "nom_ar": "ششار",
+    "type": "daira",
     "id_wilaya": 40
   },
   {
     "id": 400,
     "nom_fr": "El Hamma",
     "nom_ar": "الحامة",
+    "type": "daira",
     "id_wilaya": 40
   },
   {
     "id": 401,
     "nom_fr": "Kais",
     "nom_ar": "قايس",
+    "type": "daira",
     "id_wilaya": 40
   },
   {
     "id": 402,
     "nom_fr": "Khenchela",
     "nom_ar": "خنشلة",
+    "type": "daira",
     "id_wilaya": 40
   },
   {
     "id": 403,
     "nom_fr": "Ouled Rechache",
     "nom_ar": "أولاد رشاش",
+    "type": "daira",
     "id_wilaya": 40
   },
   {
     "id": 404,
     "nom_fr": "Bir Bouhouche",
     "nom_ar": "بئر بوحوش",
+    "type": "daira",
     "id_wilaya": 41
   },
   {
     "id": 405,
     "nom_fr": "Haddada",
     "nom_ar": "الحدادة",
+    "type": "daira",
     "id_wilaya": 41
   },
   {
     "id": 406,
     "nom_fr": "M'daourouche",
     "nom_ar": "مداوروش",
+    "type": "daira",
     "id_wilaya": 41
   },
   {
     "id": 407,
     "nom_fr": "Mechroha",
     "nom_ar": "المشروحة",
+    "type": "daira",
     "id_wilaya": 41
   },
   {
     "id": 408,
     "nom_fr": "Merahna",
     "nom_ar": "المراهنة",
+    "type": "daira",
     "id_wilaya": 41
   },
   {
     "id": 409,
     "nom_fr": "Ouled Driss",
     "nom_ar": "أولاد إدريس",
+    "type": "daira",
     "id_wilaya": 41
   },
   {
     "id": 410,
     "nom_fr": "Oum El Adhaim",
     "nom_ar": "أم العظايم",
+    "type": "daira",
     "id_wilaya": 41
   },
   {
     "id": 411,
     "nom_fr": "Sedrata",
     "nom_ar": "سدراتة",
+    "type": "daira",
     "id_wilaya": 41
   },
   {
     "id": 412,
     "nom_fr": "Souk Ahras",
     "nom_ar": "سوق أهراس",
+    "type": "daira",
     "id_wilaya": 41
   },
   {
     "id": 413,
     "nom_fr": "Taoura",
     "nom_ar": "تاورة",
+    "type": "daira",
     "id_wilaya": 41
   },
   {
     "id": 414,
     "nom_fr": "Ahmar El Ain",
     "nom_ar": "أحمر العين",
+    "type": "daira",
     "id_wilaya": 42
   },
   {
     "id": 415,
     "nom_fr": "Bou Ismail",
     "nom_ar": "بواسماعيل",
+    "type": "daira",
     "id_wilaya": 42
   },
   {
     "id": 416,
     "nom_fr": "Cherchell",
     "nom_ar": "شرشال",
+    "type": "daira",
     "id_wilaya": 42
   },
   {
     "id": 417,
     "nom_fr": "Damous",
     "nom_ar": "الداموس",
+    "type": "daira",
     "id_wilaya": 42
   },
   {
     "id": 418,
     "nom_fr": "Fouka",
     "nom_ar": "فوكة",
+    "type": "daira",
     "id_wilaya": 42
   },
   {
     "id": 419,
     "nom_fr": "Gouraya",
     "nom_ar": "قوراية",
+    "type": "daira",
     "id_wilaya": 42
   },
   {
     "id": 420,
     "nom_fr": "Hadjout",
     "nom_ar": "حجوط",
+    "type": "daira",
     "id_wilaya": 42
   },
   {
     "id": 421,
     "nom_fr": "Kolea",
     "nom_ar": "القليعة",
+    "type": "daira",
     "id_wilaya": 42
   },
   {
     "id": 422,
     "nom_fr": "Sidi Amar",
     "nom_ar": "سيدي أعمر",
+    "type": "daira",
     "id_wilaya": 42
   },
   {
     "id": 423,
     "nom_fr": "Tipaza",
     "nom_ar": "تيبازة",
+    "type": "daira",
     "id_wilaya": 42
   },
   {
     "id": 424,
     "nom_fr": "Ain Beida Harriche",
     "nom_ar": "عين البيضاء أحريش",
+    "type": "daira",
     "id_wilaya": 43
   },
   {
     "id": 425,
     "nom_fr": "Bouhatem",
     "nom_ar": "بوحاتم",
+    "type": "daira",
     "id_wilaya": 43
   },
   {
     "id": 426,
     "nom_fr": "Chelghoum Laid",
     "nom_ar": "شلغوم العيد",
+    "type": "daira",
     "id_wilaya": 43
   },
   {
     "id": 427,
     "nom_fr": "Ferdjioua",
     "nom_ar": "فرجيوة",
+    "type": "daira",
     "id_wilaya": 43
   },
   {
     "id": 428,
     "nom_fr": "Grarem Gouga",
     "nom_ar": "القرارم قوقة",
+    "type": "daira",
     "id_wilaya": 43
   },
   {
     "id": 429,
     "nom_fr": "Mila",
     "nom_ar": "ميلة",
+    "type": "daira",
     "id_wilaya": 43
   },
   {
     "id": 430,
     "nom_fr": "Oued Endja",
     "nom_ar": "وادي النجاء",
+    "type": "daira",
     "id_wilaya": 43
   },
   {
     "id": 431,
     "nom_fr": "Rouached",
     "nom_ar": "الرواشد",
+    "type": "daira",
     "id_wilaya": 43
   },
   {
     "id": 432,
     "nom_fr": "Sidi Merouane",
     "nom_ar": "سيدي مروان",
+    "type": "daira",
     "id_wilaya": 43
   },
   {
     "id": 433,
     "nom_fr": "Tadjenanet",
     "nom_ar": "تاجنانت",
+    "type": "daira",
     "id_wilaya": 43
   },
   {
     "id": 434,
     "nom_fr": "Tassadane Haddada",
     "nom_ar": "تسدان حدادة",
+    "type": "daira",
     "id_wilaya": 43
   },
   {
     "id": 435,
     "nom_fr": "Teleghma",
     "nom_ar": "التلاغمة",
+    "type": "daira",
     "id_wilaya": 43
   },
   {
     "id": 436,
     "nom_fr": "Terrai Bainen",
     "nom_ar": "ترعي باينان",
+    "type": "daira",
     "id_wilaya": 43
   },
   {
     "id": 437,
     "nom_fr": "Ain Defla",
     "nom_ar": "عين الدفلى",
+    "type": "daira",
     "id_wilaya": 44
   },
   {
     "id": 438,
     "nom_fr": "Ain Lechiakh",
     "nom_ar": "عين الاشياخ",
+    "type": "daira",
     "id_wilaya": 44
   },
   {
     "id": 439,
     "nom_fr": "Bathia",
     "nom_ar": "بطحية",
+    "type": "daira",
     "id_wilaya": 44
   },
   {
     "id": 440,
     "nom_fr": "Bordj El Emir Khaled",
     "nom_ar": "برج الأمير خالد",
+    "type": "daira",
     "id_wilaya": 44
   },
   {
     "id": 441,
     "nom_fr": "Boumedfaa",
     "nom_ar": "بومدفع",
+    "type": "daira",
     "id_wilaya": 44
   },
   {
     "id": 442,
     "nom_fr": "Djelida",
     "nom_ar": "جليدة",
+    "type": "daira",
     "id_wilaya": 44
   },
   {
     "id": 443,
     "nom_fr": "Djendel",
     "nom_ar": "جندل",
+    "type": "daira",
     "id_wilaya": 44
   },
   {
     "id": 444,
     "nom_fr": "El Abadia",
     "nom_ar": "العبادية",
+    "type": "daira",
     "id_wilaya": 44
   },
   {
     "id": 445,
     "nom_fr": "El Amra",
     "nom_ar": "العامرة",
+    "type": "daira",
     "id_wilaya": 44
   },
   {
     "id": 446,
     "nom_fr": "El Attaf",
     "nom_ar": "العطاف",
+    "type": "daira",
     "id_wilaya": 44
   },
   {
     "id": 447,
     "nom_fr": "Hammam Righa",
     "nom_ar": "حمام ريغة",
+    "type": "daira",
     "id_wilaya": 44
   },
   {
     "id": 448,
     "nom_fr": "Khemis",
     "nom_ar": "خميس",
+    "type": "daira",
     "id_wilaya": 44
   },
   {
     "id": 449,
     "nom_fr": "Miliana",
     "nom_ar": "مليانة",
+    "type": "daira",
     "id_wilaya": 44
   },
   {
     "id": 450,
     "nom_fr": "Rouina",
     "nom_ar": "الروينة",
+    "type": "daira",
     "id_wilaya": 44
   },
   {
     "id": 451,
     "nom_fr": "Ain Sefra",
     "nom_ar": "عين الصفراء",
+    "type": "daira",
     "id_wilaya": 45
   },
   {
     "id": 452,
     "nom_fr": "Asla",
     "nom_ar": "عسلة",
+    "type": "daira",
     "id_wilaya": 45
   },
   {
     "id": 453,
     "nom_fr": "Mecheria",
     "nom_ar": "المشرية",
+    "type": "daira",
     "id_wilaya": 45
   },
   {
     "id": 454,
     "nom_fr": "Mekmen Ben Amar",
     "nom_ar": "مكمن بن عمار",
+    "type": "daira",
     "id_wilaya": 45
   },
   {
     "id": 455,
     "nom_fr": "Moghrar",
     "nom_ar": "مغرار",
+    "type": "daira",
     "id_wilaya": 45
   },
   {
     "id": 456,
     "nom_fr": "Naama",
     "nom_ar": "النعامة",
+    "type": "daira",
     "id_wilaya": 45
   },
   {
     "id": 457,
     "nom_fr": "Sfissifa",
     "nom_ar": "سفيسيفة",
+    "type": "daira",
     "id_wilaya": 45
   },
   {
     "id": 458,
     "nom_fr": "Ain Kihel",
     "nom_ar": "عين الكيحل",
+    "type": "daira",
     "id_wilaya": 46
   },
   {
     "id": 459,
     "nom_fr": "Ain Larbaa",
     "nom_ar": "عين الأربعاء",
+    "type": "daira",
     "id_wilaya": 46
   },
   {
     "id": 460,
     "nom_fr": "Ain Temouchent",
     "nom_ar": "عين تموشنت",
+    "type": "daira",
     "id_wilaya": 46
   },
   {
     "id": 461,
     "nom_fr": "Beni Saf",
     "nom_ar": "بني صاف",
+    "type": "daira",
     "id_wilaya": 46
   },
   {
     "id": 462,
     "nom_fr": "El Amria",
     "nom_ar": "العامرية",
+    "type": "daira",
     "id_wilaya": 46
   },
   {
     "id": 463,
     "nom_fr": "El Maleh",
     "nom_ar": "المالح",
+    "type": "daira",
     "id_wilaya": 46
   },
   {
     "id": 464,
     "nom_fr": "Hammam Bou Hadjar",
     "nom_ar": "حمام بوحجر",
+    "type": "daira",
     "id_wilaya": 46
   },
   {
     "id": 465,
     "nom_fr": "Oulhassa Gheraba",
     "nom_ar": "ولهاصة الغرابة",
+    "type": "daira",
     "id_wilaya": 46
   },
   {
     "id": 466,
     "nom_fr": "Berriane",
     "nom_ar": "بريان",
+    "type": "daira",
     "id_wilaya": 47
   },
   {
     "id": 467,
     "nom_fr": "Bounoura",
     "nom_ar": "بونورة",
+    "type": "daira",
     "id_wilaya": 47
   },
   {
     "id": 468,
     "nom_fr": "Dhayet Ben Dhahoua",
     "nom_ar": "ضاية بن ضحوة",
+    "type": "daira",
     "id_wilaya": 47
   },
   {
     "id": 469,
     "nom_fr": "El Guerrara",
     "nom_ar": "القرارة",
+    "type": "daira",
     "id_wilaya": 47
   },
   {
     "id": 470,
     "nom_fr": "Ghardaia",
     "nom_ar": "غرداية",
+    "type": "daira",
     "id_wilaya": 47
   },
   {
     "id": 471,
     "nom_fr": "Mansourah",
     "nom_ar": "المنصورة",
+    "type": "daira",
     "id_wilaya": 47
   },
   {
     "id": 472,
     "nom_fr": "Metlili",
     "nom_ar": "متليلي",
+    "type": "daira",
     "id_wilaya": 47
   },
   {
     "id": 473,
     "nom_fr": "Zelfana",
     "nom_ar": "زلفانة",
+    "type": "daira",
     "id_wilaya": 47
   },
   {
     "id": 474,
     "nom_fr": "Ain Tarek",
     "nom_ar": "عين طارق",
+    "type": "daira",
     "id_wilaya": 48
   },
   {
     "id": 475,
     "nom_fr": "Ammi Moussa",
     "nom_ar": "عمي موسى",
+    "type": "daira",
     "id_wilaya": 48
   },
   {
     "id": 476,
     "nom_fr": "Djidiouia",
     "nom_ar": "جديوية",
+    "type": "daira",
     "id_wilaya": 48
   },
   {
     "id": 477,
     "nom_fr": "El H'madna",
     "nom_ar": "الحمادنة",
+    "type": "daira",
     "id_wilaya": 48
   },
   {
     "id": 478,
     "nom_fr": "El Matmar",
     "nom_ar": "المطمر",
+    "type": "daira",
     "id_wilaya": 48
   },
   {
     "id": 479,
     "nom_fr": "Mazouna",
     "nom_ar": "مازونة",
+    "type": "daira",
     "id_wilaya": 48
   },
   {
     "id": 480,
     "nom_fr": "Mendes",
     "nom_ar": "منداس",
+    "type": "daira",
     "id_wilaya": 48
   },
   {
     "id": 481,
     "nom_fr": "Oued Rhiou",
     "nom_ar": "وادي رهيو",
+    "type": "daira",
     "id_wilaya": 48
   },
   {
     "id": 482,
     "nom_fr": "Ramka",
     "nom_ar": "الرمكة",
+    "type": "daira",
     "id_wilaya": 48
   },
   {
     "id": 483,
     "nom_fr": "Relizane",
     "nom_ar": "غليزان",
+    "type": "daira",
     "id_wilaya": 48
   },
   {
     "id": 484,
     "nom_fr": "Sidi M'hamed Ben Ali",
     "nom_ar": "سيدي أمحمد بن علي",
+    "type": "daira",
     "id_wilaya": 48
   },
   {
     "id": 485,
     "nom_fr": "Yellel",
     "nom_ar": "يلل",
+    "type": "daira",
     "id_wilaya": 48
   },
   {
     "id": 486,
     "nom_fr": "Zemmoura",
     "nom_ar": "زمورة",
+    "type": "daira",
     "id_wilaya": 48
   },
   {
     "id": 487,
     "nom_fr": "Aougrout",
     "nom_ar": "أوقروت",
+    "type": "daira",
     "id_wilaya": 49
   },
   {
     "id": 488,
     "nom_fr": "Charouine",
     "nom_ar": "شروين",
+    "type": "daira",
     "id_wilaya": 49
   },
   {
     "id": 489,
     "nom_fr": "Timimoun",
     "nom_ar": "تيميمون",
+    "type": "daira",
     "id_wilaya": 49
   },
   {
     "id": 490,
     "nom_fr": "Tinerkouk",
     "nom_ar": "تنركوك",
+    "type": "daira",
     "id_wilaya": 49
   },
   {
     "id": 491,
     "nom_fr": "Bordj Badji Mokhtar",
     "nom_ar": "برج باجي مختار",
+    "type": "daira",
     "id_wilaya": 50
   },
   {
     "id": 492,
     "nom_fr": "Ouled Djellal",
     "nom_ar": "أولاد جلال",
+    "type": "daira",
     "id_wilaya": 51
   },
   {
     "id": 493,
     "nom_fr": "Sidi Khaled",
     "nom_ar": "سيدي خالد",
+    "type": "daira",
     "id_wilaya": 51
   },
   {
     "id": 494,
     "nom_fr": "Beni Abbes",
     "nom_ar": "بني عباس",
+    "type": "daira",
     "id_wilaya": 52
   },
   {
     "id": 495,
     "nom_fr": "El Ouata",
     "nom_ar": "الواتة",
+    "type": "daira",
     "id_wilaya": 52
   },
   {
     "id": 496,
     "nom_fr": "Igli",
     "nom_ar": "إقلي",
+    "type": "daira",
     "id_wilaya": 52
   },
   {
     "id": 497,
     "nom_fr": "Kerzaz",
     "nom_ar": "كرزاز",
+    "type": "daira",
     "id_wilaya": 52
   },
   {
     "id": 498,
     "nom_fr": "Ouled Khodeir",
     "nom_ar": "أولاد خضير",
+    "type": "daira",
     "id_wilaya": 52
   },
   {
     "id": 499,
     "nom_fr": "Ain Ghar",
     "nom_ar": "عين غار",
+    "type": "daira",
     "id_wilaya": 53
   },
   {
     "id": 500,
     "nom_fr": "Ain Salah",
     "nom_ar": "عين صالح",
+    "type": "daira",
     "id_wilaya": 53
   },
   {
     "id": 501,
     "nom_fr": "Ain Guezzam",
     "nom_ar": "عين قزام",
+    "type": "daira",
     "id_wilaya": 54
   },
   {
     "id": 502,
     "nom_fr": "Tin Zouatine",
     "nom_ar": "تين زواتين",
+    "type": "daira",
     "id_wilaya": 54
   },
   {
     "id": 503,
     "nom_fr": "El-Hadjira",
     "nom_ar": "الحجيرة",
+    "type": "daira",
     "id_wilaya": 55
   },
   {
     "id": 504,
     "nom_fr": "Megarine",
     "nom_ar": "المقارين",
+    "type": "daira",
     "id_wilaya": 55
   },
   {
     "id": 505,
     "nom_fr": "Taibet",
     "nom_ar": "الطيبات",
+    "type": "daira",
     "id_wilaya": 55
   },
   {
     "id": 506,
     "nom_fr": "Temacine",
     "nom_ar": "تماسين",
+    "type": "daira",
     "id_wilaya": 55
   },
   {
     "id": 507,
     "nom_fr": "Touggourt",
     "nom_ar": "تقرت",
+    "type": "daira",
     "id_wilaya": 55
   },
   {
     "id": 508,
     "nom_fr": "Djanet",
     "nom_ar": "جانت",
+    "type": "daira",
     "id_wilaya": 56
   },
   {
     "id": 509,
     "nom_fr": "Djamaa",
     "nom_ar": "جامعة",
+    "type": "daira",
     "id_wilaya": 57
   },
   {
     "id": 510,
     "nom_fr": "El Meghaier",
     "nom_ar": "المغير",
+    "type": "daira",
     "id_wilaya": 57
   },
   {
     "id": 511,
-    "nom_fr": "El Menia",
+    "nom_fr": "El Meniaa",
     "nom_ar": "المنيعة",
-    "id_wilaya": 58
-  },
-  {
-    "id": 512,
-    "nom_fr": "Mansourah",
-    "nom_ar": "المنصورة",
+    "type": "daira",
     "id_wilaya": 58
   },
   {
     "id": 513,
     "nom_fr": "Aflou",
-    "nom_ar": "أفلو",
+    "nom_ar": "آفلو",
+    "type": "daira",
     "id_wilaya": 59
   },
   {
     "id": 514,
     "nom_fr": "Brida",
     "nom_ar": "بريدة",
+    "type": "daira",
     "id_wilaya": 59
   },
   {
     "id": 515,
     "nom_fr": "El Ghicha",
     "nom_ar": "الغيشة",
+    "type": "daira",
     "id_wilaya": 59
   },
   {
     "id": 516,
     "nom_fr": "Oued Morra",
     "nom_ar": "وادي مرة",
+    "type": "daira",
     "id_wilaya": 59
   },
   {
     "id": 517,
     "nom_fr": "Barika",
     "nom_ar": "بريكة",
+    "type": "daira",
     "id_wilaya": 60
   },
   {
     "id": 518,
     "nom_fr": "Djezzar",
     "nom_ar": "الجزار",
+    "type": "daira",
     "id_wilaya": 60
   },
   {
     "id": 519,
     "nom_fr": "Seggana",
     "nom_ar": "سقانة",
+    "type": "daira",
     "id_wilaya": 60
   },
   {
     "id": 520,
     "nom_fr": "Djemorah",
     "nom_ar": "جمورة",
+    "type": "daira",
     "id_wilaya": 61
   },
   {
     "id": 521,
     "nom_fr": "El Kantara",
     "nom_ar": "القنطرة",
+    "type": "daira",
     "id_wilaya": 61
   },
   {
     "id": 522,
     "nom_fr": "El Outaya",
     "nom_ar": "الوطاية",
+    "type": "daira",
     "id_wilaya": 61
   },
   {
     "id": 523,
     "nom_fr": "Bir El Ater",
     "nom_ar": "بئر العاتر",
+    "type": "daira",
     "id_wilaya": 62
   },
   {
     "id": 524,
     "nom_fr": "Negrine",
     "nom_ar": "نقرين",
+    "type": "daira",
     "id_wilaya": 62
   },
   {
     "id": 525,
     "nom_fr": "Beni Snous",
     "nom_ar": "بني سنوس",
-    "id_wilaya": 63
+    "type": "daira",
+    "id_wilaya": 13
   },
   {
     "id": 526,
     "nom_fr": "Sebdou",
     "nom_ar": "سبدو",
-    "id_wilaya": 63
+    "type": "daira",
+    "id_wilaya": 13
   },
   {
     "id": 527,
     "nom_fr": "Sidi Djillali",
     "nom_ar": "سيدي الجيلالي",
+    "type": "daira",
     "id_wilaya": 63
   },
   {
     "id": 528,
     "nom_fr": "Hamadia",
     "nom_ar": "حمادية",
+    "type": "daira",
     "id_wilaya": 64
   },
   {
     "id": 529,
     "nom_fr": "Ksar Chellala",
     "nom_ar": "قصر الشلالة",
+    "type": "daira",
     "id_wilaya": 64
   },
   {
     "id": 530,
     "nom_fr": "Ain Oussera",
     "nom_ar": "عين وسارة",
+    "type": "daira",
     "id_wilaya": 65
   },
   {
     "id": 531,
     "nom_fr": "Birine",
-    "nom_ar": "بيرين",
+    "nom_ar": "البيرين",
+    "type": "daira",
     "id_wilaya": 65
   },
   {
     "id": 532,
     "nom_fr": "Had Sahary",
     "nom_ar": "حد الصحاري",
+    "type": "daira",
     "id_wilaya": 65
   },
   {
     "id": 533,
     "nom_fr": "Sidi Laadjel",
     "nom_ar": "سيدي لعجال",
+    "type": "daira",
     "id_wilaya": 65
   },
   {
     "id": 534,
     "nom_fr": "Faidh El Botma",
     "nom_ar": "فيض البطمة",
+    "type": "daira",
     "id_wilaya": 66
   },
   {
     "id": 535,
     "nom_fr": "Messaad",
     "nom_ar": "مسعد",
+    "type": "daira",
     "id_wilaya": 66
   },
   {
     "id": 536,
     "nom_fr": "Aziz",
     "nom_ar": "عزيز",
+    "type": "daira",
     "id_wilaya": 67
   },
   {
     "id": 537,
     "nom_fr": "Chahbounia",
     "nom_ar": "الشهبونية",
+    "type": "daira",
     "id_wilaya": 67
   },
   {
     "id": 538,
     "nom_fr": "Ksar El Boukhari",
     "nom_ar": "قصر البخاري",
+    "type": "daira",
     "id_wilaya": 67
   },
   {
     "id": 539,
-    "nom_fr": "Souaghi",
+    "nom_fr": "Souagui",
     "nom_ar": "السواقي",
-    "id_wilaya": 67
+    "type": "daira",
+    "id_wilaya": 26
   },
   {
     "id": 540,
     "nom_fr": "Ben Srour",
     "nom_ar": "بن سرور",
+    "type": "daira",
     "id_wilaya": 68
   },
   {
     "id": 541,
-    "nom_fr": "Bousaada",
+    "nom_fr": "Bou Saâda",
     "nom_ar": "بوسعادة",
+    "type": "daira",
     "id_wilaya": 68
   },
   {
     "id": 542,
     "nom_fr": "Djebel Messaad",
     "nom_ar": "جبل مساعد",
+    "type": "daira",
     "id_wilaya": 68
   },
   {
     "id": 543,
     "nom_fr": "Khoubana",
-    "nom_ar": "خبانة",
+    "nom_ar": "الخبانة",
+    "type": "daira",
     "id_wilaya": 68
   },
   {
     "id": 544,
     "nom_fr": "Ouled Sidi Brahim",
-    "nom_ar": "أولاد سيدي ابراهيم",
+    "nom_ar": "أولاد سيدي إبراهيم",
+    "type": "daira",
     "id_wilaya": 68
   },
   {
     "id": 545,
     "nom_fr": "Sidi Ameur",
     "nom_ar": "سيدي عامر",
+    "type": "daira",
     "id_wilaya": 68
   },
   {
     "id": 546,
     "nom_fr": "Boussemghoun",
     "nom_ar": "بوسمغون",
+    "type": "daira",
     "id_wilaya": 69
   },
   {
     "id": 547,
     "nom_fr": "Brezina",
     "nom_ar": "بريزينة",
-    "id_wilaya": 69
+    "type": "daira",
+    "id_wilaya": 32
   },
   {
     "id": 548,
     "nom_fr": "Labiodh Sidi Cheikh",
     "nom_ar": "الأبيض سيدي الشيخ",
+    "type": "daira",
     "id_wilaya": 69
+  },
+  {
+    "id": 549,
+    "nom_fr": "El Aricha",
+    "nom_ar": "العريشة",
+    "type": "daira",
+    "id_wilaya": 63
+  },
+  {
+    "id": 550,
+    "nom_fr": "Aïn Smara",
+    "nom_ar": "عين سمارة",
+    "type": "daira",
+    "id_wilaya": 25
+  },
+  {
+    "id": 551,
+    "nom_fr": "Bordj Omar Driss",
+    "nom_ar": "برج عمر إدريس",
+    "type": "daira",
+    "id_wilaya": 33
+  },
+  {
+    "id": 552,
+    "nom_fr": "Debdeb",
+    "nom_ar": "دبداب",
+    "type": "daira",
+    "id_wilaya": 33
   }
 ]

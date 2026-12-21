@@ -3,330 +3,111 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Algeria Cities — Wilaya / Daïra / Commune Demo</title>
+  <title>Algeria-Cities v2.1.0 — Sélecteur Wilaya → Daïra → Commune → Bureau de Poste</title>
   <style>
-    :root {
-      --bg: #f6f8fa;
-      --card: #ffffff;
-      --border: #d0d7de;
-      --text: #1f2328;
-      --muted: #656d76;
-      --accent: #006233;
-      --accent-hover: #004d28;
-      --badge: #e6f4ec;
-    }
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      padding: 2rem 1rem;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Arabic", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-    }
-    .container {
-      max-width: 680px;
-      margin: 0 auto;
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 2rem;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
-    }
-    .header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-      margin-bottom: 1.5rem;
-      flex-wrap: wrap;
-    }
-    h1 { margin: 0; font-size: 1.4rem; }
-    .subtitle { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.92rem; }
-    .lang-btn {
-      border: 1px solid var(--accent);
-      background: var(--badge);
-      color: var(--accent);
-      font-weight: 600;
-      border-radius: 8px;
-      padding: 0.45rem 0.9rem;
-      cursor: pointer;
-    }
-    .lang-btn:hover { background: var(--accent); color: #fff; }
-    .field { margin-bottom: 1rem; }
-    label { display: block; font-weight: 600; margin-bottom: 0.35rem; font-size: 0.95rem; }
-    select {
-      width: 100%;
-      padding: 0.65rem 0.8rem;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      font-size: 1rem;
-      background: #fff;
-    }
-    select:disabled { background: #f0f2f5; color: var(--muted); cursor: not-allowed; }
-    .result {
-      margin-top: 1.5rem;
-      padding: 1rem 1.2rem;
-      border: 1px solid #b8e0c9;
-      background: var(--badge);
-      border-radius: 8px;
-      display: none;
-    }
-    .result.visible { display: block; }
-    .result p { margin: 0.35rem 0; font-size: 0.95rem; }
-    .result a { color: var(--accent); font-weight: 600; }
-    .error {
-      margin-top: 1rem;
-      padding: 0.9rem;
-      border-radius: 8px;
-      background: #ffebe9;
-      border: 1px solid #ff8182;
-      color: #82071e;
-      font-size: 0.9rem;
-      display: none;
-    }
-    .footer {
-      margin-top: 1.5rem;
-      font-size: 0.85rem;
-      color: var(--muted);
-      text-align: center;
-    }
-    .footer a { color: var(--accent); text-decoration: none; }
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 680px; margin: 2rem auto; padding: 0 1rem; background: #f8fafc; color: #0f172a; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,.04); }
+    label { display: block; font-weight: 600; margin-top: 1rem; margin-bottom: .35rem; }
+    select { width: 100%; padding: .6rem .75rem; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 1rem; background: #fff; }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    button { padding: .45rem .8rem; border: 1px solid #059669; background: #059669; color: #fff; border-radius: 8px; cursor: pointer; font-weight: 600; }
+    .result { margin-top: 1.25rem; padding: 1rem; background: #f1f5f9; border-radius: 8px; font-size: .92rem; line-height: 1.6; }
+    code { background: #e2e8f0; padding: .1rem .35rem; border-radius: 4px; }
   </style>
 </head>
 <body>
-  <div class="container">
-    <div class="header">
-      <div>
-        <h1 id="title">Algérie — Wilaya, Daïra &amp; Commune</h1>
-        <p class="subtitle" id="subtitle">69 wilayas • 548 daïras • 1 541 communes</p>
-      </div>
-      <button class="lang-btn" id="langToggle" type="button">العربية (AR)</button>
+  <div class="card">
+    <div class="top">
+      <h2 style="margin:0">🇩🇿 Algeria-Cities v2.1.0</h2>
+      <button id="toggleLang" type="button">العربية (RTL)</button>
     </div>
 
-    <div class="field">
-      <label for="wilayaSelect" id="wilayaLabel">Wilaya</label>
-      <select id="wilayaSelect" disabled>
-        <option value="">Chargement...</option>
-      </select>
-    </div>
+    <label for="wilaya">Wilaya (69)</label>
+    <select id="wilaya"></select>
 
-    <div class="field">
-      <label for="dairaSelect" id="dairaLabel">Daïra</label>
-      <select id="dairaSelect" disabled>
-        <option value="">-- Sélectionnez d'abord une wilaya --</option>
-      </select>
-    </div>
+    <label for="daira">Daïra / Circonscription (551)</label>
+    <select id="daira"></select>
 
-    <div class="field">
-      <label for="communeSelect" id="communeLabel">Commune</label>
-      <select id="communeSelect" disabled>
-        <option value="">-- Sélectionnez d'abord une daïra --</option>
-      </select>
-    </div>
+    <label for="commune">Commune (1 541)</label>
+    <select id="commune"></select>
 
-    <div class="result" id="resultCard"></div>
-    <div class="error" id="errorBox"></div>
+    <label for="poste">Bureau de Poste (3 907)</label>
+    <select id="poste"></select>
 
-    <div class="footer">
-      Données : <a href="https://github.com/alaeddine3006/Algeria-Cities" target="_blank" rel="noopener">alaeddine3006/Algeria-Cities</a>
-    </div>
+    <div id="info" class="result"></div>
   </div>
 
   <script>
-    const DATA_URL = "../../data/json/algeria_wilayas_dairas_communes.json";
-    let db = { wilayas: [], dairas: [], communes: [] };
-    let lang = "fr";
+    let DB = null;
+    let lang = 'fr';
+    const $ = id => document.getElementById(id);
 
-    const i18n = {
-      fr: {
-        dir: "ltr",
-        toggle: "العربية (AR)",
-        title: "Algérie — Wilaya, Daïra & Commune",
-        subtitle: "69 wilayas • 548 daïras • 1 541 communes",
-        wilayaLabel: "Wilaya",
-        dairaLabel: "Daïra",
-        communeLabel: "Commune",
-        pickWilaya: "-- Sélectionnez une wilaya --",
-        pickDaira: "-- Sélectionnez une daïra --",
-        pickDairaFirst: "-- Sélectionnez d'abord une wilaya --",
-        pickCommune: "-- Sélectionnez une commune --",
-        pickCommuneFirst: "-- Sélectionnez d'abord une daïra --",
-        code: "Code commune",
-        coords: "Coordonnées GPS",
-        maps: "Ouvrir dans Google Maps",
-        dairaId: "ID Daïra",
-      },
-      ar: {
-        dir: "rtl",
-        toggle: "Français (FR)",
-        title: "الجزائر — الولاية، الدائرة والبلدية",
-        subtitle: "69 ولاية • 548 دائرة • 1541 بلدية",
-        wilayaLabel: "الولاية",
-        dairaLabel: "الدائرة",
-        communeLabel: "البلدية",
-        pickWilaya: "-- اختر الولاية --",
-        pickDaira: "-- اختر الدائرة --",
-        pickDairaFirst: "-- اختر الولاية أولاً --",
-        pickCommune: "-- اختر البلدية --",
-        pickCommuneFirst: "-- اختر الدائرة أولاً --",
-        code: "رمز البلدية",
-        coords: "الإحداثيات الجغرافية",
-        maps: "فتح في خرائط جوجل",
-        dairaId: "معرّف الدائرة",
-      }
-    };
-
-    const wilayaSelect = document.getElementById("wilayaSelect");
-    const dairaSelect = document.getElementById("dairaSelect");
-    const communeSelect = document.getElementById("communeSelect");
-    const resultCard = document.getElementById("resultCard");
-    const errorBox = document.getElementById("errorBox");
-    const langToggle = document.getElementById("langToggle");
-
-    const nameKey = () => (lang === "ar" ? "nom_ar" : "nom_fr");
-
-    function applyLanguage() {
-      const t = i18n[lang];
-      document.documentElement.lang = lang;
-      document.documentElement.dir = t.dir;
-      langToggle.textContent = t.toggle;
-      document.getElementById("title").textContent = t.title;
-      document.getElementById("subtitle").textContent = t.subtitle;
-      document.getElementById("wilayaLabel").textContent = t.wilayaLabel;
-      document.getElementById("dairaLabel").textContent = t.dairaLabel;
-      document.getElementById("communeLabel").textContent = t.communeLabel;
-
-      const prevW = wilayaSelect.value;
-      const prevD = dairaSelect.value;
-      const prevC = communeSelect.value;
-
-      populateWilayas(prevW);
-      if (prevW) {
-        populateDairas(Number(prevW), prevD);
-        if (prevD) {
-          populateCommunes(Number(prevD), prevC);
-          if (prevC) renderResult(Number(prevC));
-        }
-      } else {
-        dairaSelect.innerHTML = `<option value="">${t.pickDairaFirst}</option>`;
-        dairaSelect.disabled = true;
-        communeSelect.innerHTML = `<option value="">${t.pickCommuneFirst}</option>`;
-        communeSelect.disabled = true;
-      }
+    async function init() {
+      const res = await fetch('../../data/json/algeria_wilayas_dairas_communes.json');
+      DB = await res.json();
+      populateWilayas();
     }
 
-    function populateWilayas(selectedId = "") {
-      const t = i18n[lang];
-      wilayaSelect.innerHTML = `<option value="">${t.pickWilaya}</option>`;
-      for (const w of db.wilayas) {
-        const opt = document.createElement("option");
-        opt.value = w.id;
-        opt.textContent = `${String(w.id).padStart(2, "0")} — ${w[nameKey()]}`;
-        if (String(w.id) === String(selectedId)) opt.selected = true;
-        wilayaSelect.appendChild(opt);
-      }
-      wilayaSelect.disabled = false;
+    function populateWilayas() {
+      const sel = $('wilaya');
+      const prev = Number(sel.value) || 68;
+      sel.innerHTML = DB.wilayas.map(w =>
+        `<option value="${w.id}">${String(w.id).padStart(2,'0')} — ${lang==='ar' ? w.nom_ar : w.nom_fr} (${w.indicatif_tel})</option>`
+      ).join('');
+      sel.value = prev;
+      populateDairas();
     }
 
-    function populateDairas(wilayaId, selectedId = "") {
-      const t = i18n[lang];
-      const list = db.dairas.filter(d => d.id_wilaya === wilayaId);
-      dairaSelect.innerHTML = `<option value="">${t.pickDaira}</option>`;
-      for (const d of list) {
-        const opt = document.createElement("option");
-        opt.value = d.id;
-        opt.textContent = d[nameKey()];
-        if (String(d.id) === String(selectedId)) opt.selected = true;
-        dairaSelect.appendChild(opt);
-      }
-      dairaSelect.disabled = false;
+    function populateDairas() {
+      const wid = Number($('wilaya').value);
+      const list = DB.dairas.filter(d => d.id_wilaya === wid);
+      $('daira').innerHTML = list.map(d =>
+        `<option value="${d.id}">${lang==='ar' ? d.nom_ar : d.nom_fr}</option>`
+      ).join('');
+      populateCommunes();
     }
 
-    function populateCommunes(dairaId, selectedId = "") {
-      const t = i18n[lang];
-      const list = db.communes.filter(c => c.id_daira === dairaId);
-      communeSelect.innerHTML = `<option value="">${t.pickCommune}</option>`;
-      for (const c of list) {
-        const opt = document.createElement("option");
-        opt.value = c.id;
-        opt.textContent = c[nameKey()];
-        if (String(c.id) === String(selectedId)) opt.selected = true;
-        communeSelect.appendChild(opt);
-      }
-      communeSelect.disabled = false;
+    function populateCommunes() {
+      const did = Number($('daira').value);
+      const list = DB.communes.filter(c => c.id_daira === did);
+      $('commune').innerHTML = list.map(c =>
+        `<option value="${c.id}">${lang==='ar' ? c.nom_ar : c.nom_fr} ${c.code_postal ? '('+c.code_postal+')' : ''}</option>`
+      ).join('');
+      populatePostes();
     }
 
-    function renderResult(communeId) {
-      const c = db.communes.find(item => item.id === communeId);
-      if (!c) {
-        resultCard.classList.remove("visible");
-        return;
-      }
-      const d = db.dairas.find(item => item.id === c.id_daira);
-      const w = db.wilayas.find(item => item.id === d.id_wilaya);
-      const t = i18n[lang];
-      const mapsUrl = `https://www.google.com/maps?q=${c.lat},${c.long}`;
-      resultCard.innerHTML = `
-        <p><strong>${c.nom_fr} (${c.nom_ar})</strong></p>
-        <p>${t.wilayaLabel} : ${String(w.id).padStart(2, "0")} — ${w[nameKey()]} | ${t.dairaLabel} : ${d[nameKey()]} (${t.dairaId}: ${d.id})</p>
-        <p>${t.code} : <code>${c.code_commune}</code> | ${t.coords} : <code>${c.lat}, ${c.long}</code></p>
-        <p><a href="${mapsUrl}" target="_blank" rel="noopener">${t.maps} →</a></p>
+    function populatePostes() {
+      const cid = Number($('commune').value);
+      const list = DB.bureaux_poste.filter(b => b.id_commune === cid);
+      $('poste').innerHTML = list.length
+        ? list.map(b => `<option value="${b.id}">${b.code_postal} — ${lang==='ar' && b.nom_ar ? b.nom_ar : b.nom_fr}</option>`).join('')
+        : `<option value="">Aucun bureau de poste sur la commune</option>`;
+      renderInfo();
+    }
+
+    function renderInfo() {
+      const w = DB.wilayas.find(x => x.id === Number($('wilaya').value));
+      const c = DB.communes.find(x => x.id === Number($('commune').value));
+      const b = DB.bureaux_poste.find(x => x.id === Number($('poste').value));
+      $('info').innerHTML = `
+        <strong>Wilaya:</strong> ${w.nom_fr} / ${w.nom_ar} · <strong>Indicatif:</strong> <code>${w.indicatif_tel}</code> · <strong>Filiation 58/48:</strong> <code>${w.wilaya_code_58}</code> / <code>${w.wilaya_code_48}</code><br/>
+        <strong>Commune:</strong> ${c.nom_fr} / ${c.nom_ar} · <strong>ONS:</strong> <code>${String(c.code_commune).padStart(4,'0')}</code> · <strong>Code Postal:</strong> <code>${c.code_postal || 'N/A'}</code><br/>
+        <strong>GPS (data-dz):</strong> <code>${c.lat}, ${c.long}</code><br/>
+        <strong>Bureau sélectionné:</strong> ${b ? `${b.nom_fr} (<code>${b.code_postal}</code>, classe ${b.classe || '—'})` : 'Aucun (courrier via bureau voisin)'}
       `;
-      resultCard.classList.add("visible");
     }
 
-    wilayaSelect.addEventListener("change", () => {
-      resultCard.classList.remove("visible");
-      const t = i18n[lang];
-      if (!wilayaSelect.value) {
-        dairaSelect.innerHTML = `<option value="">${t.pickDairaFirst}</option>`;
-        dairaSelect.disabled = true;
-        communeSelect.innerHTML = `<option value="">${t.pickCommuneFirst}</option>`;
-        communeSelect.disabled = true;
-        return;
-      }
-      populateDairas(Number(wilayaSelect.value));
-      communeSelect.innerHTML = `<option value="">${t.pickCommuneFirst}</option>`;
-      communeSelect.disabled = true;
+    $('wilaya').addEventListener('change', populateDairas);
+    $('daira').addEventListener('change', populateCommunes);
+    $('commune').addEventListener('change', populatePostes);
+    $('poste').addEventListener('change', renderInfo);
+    $('toggleLang').addEventListener('click', () => {
+      lang = lang === 'fr' ? 'ar' : 'fr';
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+      $('toggleLang').textContent = lang === 'ar' ? 'Français (LTR)' : 'العربية (RTL)';
+      populateWilayas();
     });
-
-    dairaSelect.addEventListener("change", () => {
-      resultCard.classList.remove("visible");
-      const t = i18n[lang];
-      if (!dairaSelect.value) {
-        communeSelect.innerHTML = `<option value="">${t.pickCommuneFirst}</option>`;
-        communeSelect.disabled = true;
-        return;
-      }
-      populateCommunes(Number(dairaSelect.value));
-    });
-
-    communeSelect.addEventListener("change", () => {
-      if (!communeSelect.value) {
-        resultCard.classList.remove("visible");
-        return;
-      }
-      renderResult(Number(communeSelect.value));
-    });
-
-    langToggle.addEventListener("click", () => {
-      lang = lang === "fr" ? "ar" : "fr";
-      applyLanguage();
-    });
-
-    fetch(DATA_URL)
-      .then(res => {
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        return res.json();
-      })
-      .then(json => {
-        db = json;
-        applyLanguage();
-      })
-      .catch(err => {
-        errorBox.style.display = "block";
-        errorBox.textContent = `Impossible de charger le JSON (${err.message}). Ouvrez cette page via un serveur local (ex: Live Server ou "python -m http.server").`;
-      });
+    init();
   </script>
 </body>
 </html>

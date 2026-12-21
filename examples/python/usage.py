@@ -1,50 +1,30 @@
 #!/usr/bin/env python3
-"""Python usage example for alaeddine3006/Algeria-Cities.
-
-Run from repository root:
-    python examples/python/usage.py
-"""
+"""Python usage example for Algeria-Cities v2.1.0."""
 
 import json
 from pathlib import Path
 
-DATA_PATH = Path(__file__).resolve().parents[2] / "data" / "json" / "algeria_wilayas_dairas_communes.json"
+ROOT = Path(__file__).resolve().parent.parent.parent
+data = json.loads((ROOT / "data" / "json" / "algeria_wilayas_dairas_communes.json").read_text(encoding="utf-8"))
 
+w_map = {w["id"]: w for w in data["wilayas"]}
+d_map = {d["id"]: d for d in data["dairas"]}
+c_map = {c["id"]: c for c in data["communes"]}
 
-def load_data() -> dict:
-    return json.loads(DATA_PATH.read_text(encoding="utf-8"))
+# 1. Inspect Wilaya 68 (Bou Saâda)
+w68 = w_map[68]
+w68_dairas = {d["id"] for d in data["dairas"] if d["id_wilaya"] == 68}
+w68_communes = [c for c in data["communes"] if c["id_daira"] in w68_dairas]
+print(f"Wilaya 68: {w68['nom_fr']} ({w68['nom_ar']}) | Tel: {w68['indicatif_tel']} | Prefix: {w68['code_postal_prefixe']} | Communes: {len(w68_communes)}")
 
+# 2. Postal code lookup -> full administrative hierarchy
+bp_map = {b["code_postal"]: b for b in data["bureaux_poste"]}
+bp = bp_map["05000"]
+c = c_map[bp["id_commune"]]
+d = d_map[c["id_daira"]]
+w = w_map[d["id_wilaya"]]
+print(f"Postal 05000 -> {bp['nom_fr']} | {c['nom_fr']} ({d['nom_fr']}, {w['nom_fr']})")
 
-def get_communes_by_wilaya(db: dict, wilaya_id: int) -> list[dict]:
-    daira_ids = {d["id"] for d in db["dairas"] if d["id_wilaya"] == wilaya_id}
-    return [c for c in db["communes"] if c["id_daira"] in daira_ids]
-
-
-def search_communes(db: dict, query: str) -> list[dict]:
-    q = query.strip().lower()
-    wilayas = {w["id"]: w for w in db["wilayas"]}
-    dairas = {d["id"]: d for d in db["dairas"]}
-    matches = []
-    for c in db["communes"]:
-        if q in c["nom_fr"].lower() or q in c["nom_ar"]:
-            d = dairas[c["id_daira"]]
-            w = wilayas[d["id_wilaya"]]
-            matches.append(
-                {
-                    "commune": f"{c['nom_fr']} ({c['nom_ar']})",
-                    "daira": f"{d['nom_fr']} ({d['nom_ar']})",
-                    "wilaya": f"{w['id']:02d} - {w['nom_fr']} ({w['nom_ar']})",
-                    "lat": c["lat"],
-                    "long": c["long"],
-                }
-            )
-    return matches
-
-
-if __name__ == "__main__":
-    db = load_data()
-    print(f"Loaded: {len(db['wilayas'])} wilayas, {len(db['dairas'])} dairas, {len(db['communes'])} communes")
-    print(f"Communes in Touggourt (55): {len(get_communes_by_wilaya(db, 55))}")
-    print(f"Communes in Boussaâda (68): {len(get_communes_by_wilaya(db, 68))}")
-    print("Search 'El Hamel':", search_communes(db, "El Hamel"))
-    print("Search 'باتنة':", search_communes(db, "باتنة"))
+# 3. Verify Constantine (25) has 7 dairas including Aïn Smara (Décret 18-302)
+w25_dairas = [d["nom_fr"] for d in data["dairas"] if d["id_wilaya"] == 25]
+print(f"Constantine (25) dairas ({len(w25_dairas)}): {', '.join(w25_dairas)}")

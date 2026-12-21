@@ -1,78 +1,126 @@
-# Algeria-Cities (Wilayas, Daïras & Communes) 🇩🇿
+# Algeria-Cities v2.1.0 (Wilayas, Daïras, Communes, Bureaux de Poste & Static REST API) 🇩🇿
 
-[![Dataset](https://img.shields.io/badge/Wilayas-69-006233?style=flat-square)](#dataset-overview)
-[![Daïras](https://img.shields.io/badge/Daïras-548-006233?style=flat-square)](#dataset-overview)
+[![Version](https://img.shields.io/badge/Version-2.1.0-059669?style=flat-square)](CHANGELOG.md)
+[![Wilayas](https://img.shields.io/badge/Wilayas-69-006233?style=flat-square)](#dataset-overview)
+[![Daïras](https://img.shields.io/badge/Da%C3%AFras%20%2F%20Circ.-551-006233?style=flat-square)](#dataset-overview)
 [![Communes](https://img.shields.io/badge/Communes-1541-006233?style=flat-square)](#dataset-overview)
-[![Formats](https://img.shields.io/badge/Formats-JSON%20|%20CSV%20|%20MySQL%20|%20PostgreSQL%20|%20SQLite-blue?style=flat-square)](#repository-structure)
+[![Post Offices](https://img.shields.io/badge/Bureaux%20de%20Poste-3907-d97706?style=flat-square)](#dataset-overview)
+[![Formats](https://img.shields.io/badge/Formats-REST%20API%20|%20JSON%20|%20CSV%20|%20GeoJSON%20|%20MySQL%20|%20PostgreSQL%20|%20SQLite%20|%20SVG-blue?style=flat-square)](#repository-structure)
 [![Validate Dataset](https://github.com/alaeddine3006/Algeria-Cities/actions/workflows/validate-data.yml/badge.svg)](https://github.com/alaeddine3006/Algeria-Cities/actions/workflows/validate-data.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/alaeddine3006/Algeria-Cities?style=flat-square)](https://github.com/alaeddine3006/Algeria-Cities/stargazers)
 
-A **normalized, relational, bilingual (French & Arabic)** dataset of Algeria's administrative divisions (**69 wilayas**, **548 daïras**, and **1,541 communes**) with GPS coordinates — ready to drop into **JSON**, **CSV**, **MySQL/MariaDB**, **PostgreSQL**, or **SQLite**.
+A **normalized (3NF), relational, bilingual (French & Arabic)** open-source database and **zero-cost Static REST API** of Algeria's complete administrative divisions — **69 wilayas**, **551 daïras & circonscriptions**, **1,541 communes**, and **3,907 Algérie Poste offices** — aligned with **JORADP 2026** (Law n° 26-06 & Decree n° 26-112), **ONS 2021**, **ARPCE**, and **GeoAlgeria / data-dz.com**.
 
-> **FR :** Base de données relationnelle normalisée et bilingue (FR/AR) des 69 wilayas, 548 daïras et 1 541 communes d'Algérie, avec coordonnées GPS, prête à l'emploi en JSON, CSV, MySQL, PostgreSQL et SQLite.
+> **FR :** Base relationnelle 3NF bilingue (FR/AR), API REST statique gratuite (sans clé), carte SVG interactive des 69 wilayas et adaptateur livraison/e-commerce (Yalidine, ZR Express, Maystro, Wocart).
 >
-> **AR :** قاعدة بيانات علائقية موحّدة وثنائية اللغة (فرنسي/عربي) تضم 69 ولاية و548 دائرة و1541 بلدية في الجزائر مع الإحداثيات الجغرافية، جاهزة للاستخدام بصيغ JSON وCSV وMySQL وPostgreSQL وSQLite.
+> **AR :** قاعدة بيانات علائقية (3NF) ثنائية اللغة مع واجهة برمجة REST مجانية وخريطة SVG تفاعلية للولايات الـ69 و3907 مكتب بريد، متوافقة مع الجريدة الرسمية 2026 وdata-dz.
 
 ---
 
-## Why This Repo?
+## What's New in v2.1.0
 
-- **Properly normalized (3NF):** Zero repeated wilaya or daïra strings across 1,541 commune rows — clean `id_wilaya` and `id_daira` foreign keys.
-- **69 Wilayas included:** Covers wilayas `01–58` plus newly designated wilayas `59–69` (including fixes for **Touggourt 55** and **Boussaâda 68**).
-- **Multiple ready-to-import formats:** Single combined JSON, split JSON tables, Excel-safe CSV (`UTF-8 BOM` for Arabic), MySQL (`utf8mb4`), PostgreSQL, and SQLite 3.
-- **Automated quality checks:** Every commit and Pull Request is validated automatically by GitHub Actions (`scripts/validate.py`).
-- **Live demo included:** Bilingual FR/AR (with RTL switch) cascading dropdown (`Wilaya → Daïra → Commune`) in pure HTML/JS.
+- **Static REST API v1 (`api/v1/` + `api/openapi.yaml`):** Zero-server, key-free REST endpoints ready for **GitHub Pages** and **jsDelivr CDN** — no manual file downloads needed.
+- **100% Polygon-Verified GPS Coordinates (`data-dz.com`):** Replaced legacy GPS coordinates with `data-dz` (GeoAlgeria) coordinates + polygon interior verification (`1,541 / 1,541` communes strictly inside their official boundaries, `0` duplicates).
+- **3,907 Real Algérie Poste Offices (`bureaux_poste`):** Full `1 commune → N post offices` network with unique 5-digit `code_postal`, classes (`CE`, `HC`, `R1`–`R4`, `GA`), GPS, and 135 mojibake addresses cleaned (`1,540 / 1,541` communes covered; `Larbaa 0561` confirmed `null` per Wilaya de Batna).
+- **JORADP 2026 Legal Alignment (`551` daïras/circonscriptions):** Includes **Décret présidentiel n° 26-112 (8 mars 2026)** for Alger, **Aïn Smara (25)**, **Tabelbala → Béni Abbès (52)**, **Illizi (33)** (4 daïras), **El Meniaa (58)** (1 daïra), **Houari Boumédiène (24)**, and **Ordonnance n° 21-03** for **El Borma (30)**.
+- **Telephone Area Codes (`indicatif_tel`):** Included for all **69 wilayas** (ARPCE geographic zones inherited by cohorts `49–58` and `59–69`).
+- **Interactive 69-Wilaya SVG Map (`docs/index.html` + `assets/algeria-69-wilayas.svg`):** Real geographic contours, clickable wilayas, FR/AR RTL toggle, search, and API snippet generator.
+- **E-Commerce & Delivery Compatibility (`data/carriers/`):** Ready-to-use `69 ↔ 58/48` wilaya mapping for Yalidine, ZR Express, Maystro, Wocart, and WooCommerce checkouts.
+- **Recursive Validation (`scripts/validate.py`):** Full recursive tree walk (`Wilaya → Daïra → Commune → Bureau de poste`) + live SQLite FK verification in GitHub Actions.
 
 ---
 
-## Entity-Relationship Diagram
+## Entity-Relationship Diagram (4-Table 3NF)
 
 ```mermaid
 erDiagram
-    WILAYAS ||--o{ DAIRAS : "0,N contains"
-    DAIRAS ||--o{ COMMUNES : "0,N contains"
+    WILAYAS ||--o{ DAIRAS : "contains"
+    DAIRAS ||--o{ COMMUNES : "contains"
+    COMMUNES ||--o{ BUREAUX_POSTE : "0..N offices"
 
     WILAYAS {
         int id PK "1..69"
         varchar nom_fr
         varchar nom_ar
+        char code_postal_prefixe "01..48"
+        char indicatif_tel "021..049"
+        int wilaya_code_58 "1..58"
+        int wilaya_code_48 "1..48"
+        int annee_creation "1984|2019|2026"
+        decimal latitude
+        decimal longitude
     }
     DAIRAS {
-        int id PK "1..548"
+        int id PK "551 rows"
         varchar nom_fr
         varchar nom_ar
-        int id_wilaya FK "REFERENCES wilayas(id)"
+        varchar type "daira|circonscription"
+        int id_wilaya FK
     }
     COMMUNES {
         int id PK "1..1541"
         varchar nom_fr
         varchar nom_ar
-        int code_commune
-        decimal lat "latitude in SQL"
-        decimal long "longitude in SQL"
-        int id_daira FK "REFERENCES dairas(id)"
+        int code_commune UK "ONS 2021"
+        char code_postal "nullable (Larbaa 0561)"
+        decimal latitude
+        decimal longitude
+        int id_daira FK
+    }
+    BUREAUX_POSTE {
+        int id PK "1..3907"
+        char code_postal UK "CHAR(5)"
+        char code_postal_ancien
+        varchar nom_fr
+        varchar nom_ar
+        varchar classe "CE|HC|R1..R4|GA"
+        varchar adresse_fr
+        varchar adresse_ar
+        decimal latitude
+        decimal longitude
+        boolean is_principal
+        int id_commune FK
     }
 ```
 
-> **Note:** In SQL schemas, JSON keys `lat` and `long` are named `latitude` and `longitude` to avoid conflicts with the reserved SQL keyword `LONG`.
+---
+
+## Quick Start: Static REST API (Zero Key, Zero Server)
+
+Use directly via **jsDelivr CDN** or enable **GitHub Pages** (workflow included in `.github/workflows/deploy-pages.yml`):
+
+```javascript
+const BASE = "https://cdn.jsdelivr.net/gh/alaeddine3006/Algeria-Cities@main/api/v1";
+
+// 1. All 69 wilayas (with phone codes, postal prefixes, 58/48 lineage & counts)
+const wilayas = await fetch(`${BASE}/wilayas.json`).then(r => r.json());
+
+// 2. Full details for Bou Saâda (68) with nested dairas & communes
+const bousaada = await fetch(`${BASE}/wilayas/68.json`).then(r => r.json());
+
+// 3. All Algérie Poste offices in Batna (05)
+const batnaPost = await fetch(`${BASE}/wilayas/5/postoffices.json`).then(r => r.json());
+
+// 4. O(1) Postal Code Lookup (prefix 28 -> 28001 Bou Saâda)
+const cp28 = await fetch(`${BASE}/postal-codes/by-prefix/28.json`).then(r => r.json());
+console.log(cp28["28001"]);
+```
+
+Full OpenAPI 3.0.3 documentation: [`api/openapi.yaml`](api/openapi.yaml).
 
 ---
 
-## Dataset Overview
+## SQL Import (MySQL, PostgreSQL, SQLite)
 
-| Entity | Records | Key Fields |
-| :--- | :---: | :--- |
-| **Wilayas** | **69** | `id`, `nom_fr`, `nom_ar` |
-| **Daïras** | **548** | `id`, `nom_fr`, `nom_ar`, `id_wilaya` |
-| **Communes** | **1,541** | `id`, `nom_fr`, `nom_ar`, `code_commune`, `lat`/`latitude`, `long`/`longitude`, `id_daira` |
+```bash
+# MySQL / MariaDB (InnoDB, utf8mb4)
+mysql -u root -p --default-character-set=utf8mb4 your_db < data/sql/algeria_mysql.sql
 
-- **Coordinate bounds:** Latitude `19.5696707` → `37.0375`, Longitude `-8.12724` → `9.635`
-- **Largest wilayas (communes):** Tizi Ouzou (`67`), Sétif (`60`), Alger (`57`), Batna (`53`), Béjaïa (`52`)
-- **Smallest wilayas (communes):** El Menia (`3`), Tindouf (`2`), Bordj Badji Mokhtar (`2`), Ain Guezzam (`2`), Djanet (`2`)
-- **Key fixes applied in v2.0.0:**
-  - Reassigned 11 communes of **Touggourt** from `wilaya_code: 30` (Ouargla) to `id_wilaya: 55` (Touggourt — `5` daïras, `13` communes).
-  - Reassigned **El Hamel** (`id: 905`) and **Oulteme** (`id: 906`) to **Bousaada** daïra (`id_daira: 541`) under **Wilaya 68 — Boussaâda** (`6` daïras, `16` communes; **M'Sila 28** now has `9` daïras, `31` communes).
+# PostgreSQL
+psql -U postgres -d your_db -f data/sql/algeria_postgresql.sql
+
+# SQLite 3
+sqlite3 algeria.db < data/sql/algeria_sqlite.sql
+```
 
 ---
 
@@ -80,117 +128,48 @@ erDiagram
 
 ```text
 Algeria-Cities/
-├── .github/
-│   ├── ISSUE_TEMPLATE/
-│   │   ├── data-correction.yml      # Report typos, hierarchy, or GPS issues
-│   │   └── feature-request.md       # Request new formats or integrations
-│   ├── PULL_REQUEST_TEMPLATE.md
-│   └── workflows/
-│       └── validate-data.yml        # Automated CI validation (Python + Node)
+├── api/
+│   ├── openapi.yaml                  # OpenAPI 3.0.3 specification
+│   └── v1/                           # 889 static REST JSON endpoints (CDN / Pages ready)
+├── assets/
+│   └── algeria-69-wilayas.svg        # Standalone 69-wilaya SVG vector map
+├── docs/
+│   └── index.html                    # Interactive 69-wilaya SVG map & API explorer (GitHub Pages)
 ├── data/
-│   ├── json/
-│   │   ├── algeria_wilayas_dairas_communes.json  # Combined normalized JSON
-│   │   ├── wilayas.json             # 69 wilayas
-│   │   ├── dairas.json              # 548 daïras
-│   │   └── communes.json            # 1,541 communes
-│   ├── csv/
-│   │   ├── wilayas.csv              # UTF-8 BOM (Excel-ready for Arabic)
-│   │   ├── dairas.csv
-│   │   └── communes.csv
-│   └── sql/
-│       ├── algeria_mysql.sql        # MySQL / MariaDB (InnoDB, utf8mb4)
-│       ├── algeria_postgresql.sql   # PostgreSQL (standard SQL)
-│       └── algeria_sqlite.sql       # SQLite 3 (FK enabled)
+│   ├── json/                         # Master 3NF JSON + split wilayas/dairas/communes/bureaux_poste
+│   ├── csv/                          # UTF-8 BOM CSVs (Excel-ready for Arabic)
+│   ├── sql/                          # MySQL, PostgreSQL, SQLite 3 dumps (4 tables, 6,068 rows)
+│   ├── geojson/                      # bureaux_poste.geojson (3,894 geolocated offices)
+│   ├── carriers/                     # Yalidine, ZR Express, Maystro + 69↔58/48 bridge
+│   └── metadata/                     # wilaya_lineage, phone_code_provenance, dairas_audit, name_history
 ├── examples/
-│   ├── javascript/
-│   │   ├── cascading-select.html    # Interactive FR/AR dropdown demo
-│   │   └── usage.js                 # Node.js lookup & search example
-│   ├── python/
-│   │   └── usage.py                 # Python lookup & search example
-│   └── sql/
-│       └── sample_queries.sql       # Useful JOIN & search queries
+│   ├── javascript/                   # cascading-select.html, usage.js, ecommerce-wocart-checkout.js
+│   ├── python/                       # usage.py
+│   ├── php/                          # usage.php (Laravel / WooCommerce ready)
+│   └── sql/                          # sample_queries.sql
 ├── scripts/
-│   ├── build_exports.py             # Regenerate CSV, split JSON, and SQL files
-│   └── validate.py                  # Full integrity & parity validator
-├── CHANGELOG.md
-├── CODE_OF_CONDUCT.md
-├── CONTRIBUTING.md
-├── LICENSE
-└── README.md
+│   ├── build_exports.py              # Regenerate split JSON, CSV, GeoJSON & SQL dumps
+│   ├── build_api.py                  # Regenerate Static REST API v1 & OpenAPI spec
+│   └── validate.py                   # Recursive integrity, SQLite FK, hygiene & API validator
+├── DATA_SOURCES.md                   # Legal references & MIT / ODbL-1.0 attribution
+├── DIFF_v2.1.0.md                    # Complete v2.0 → v2.1 audit & GPS diff log
+└── CHANGELOG.md
 ```
 
 ---
 
-## Quick Start
-
-### 1. Direct JSON URL (JS / Frontend / Mobile)
+## Run Validation & Rebuild Locally
 
 ```bash
-curl -O https://raw.githubusercontent.com/alaeddine3006/Algeria-Cities/main/data/json/algeria_wilayas_dairas_communes.json
+python scripts/build_exports.py   # Rebuild split JSON, CSV, GeoJSON, and SQL dumps
+python scripts/build_api.py       # Rebuild Static REST API v1 endpoints
+python scripts/validate.py        # Run full recursive & SQLite FK test suite
+python examples/python/usage.py
+node examples/javascript/usage.js
+node examples/javascript/ecommerce-wocart-checkout.js
 ```
 
-```javascript
-const url = "https://raw.githubusercontent.com/alaeddine3006/Algeria-Cities/main/data/json/algeria_wilayas_dairas_communes.json";
-const { wilayas, dairas, communes } = await fetch(url).then(r => r.json());
+## Licensing & Attribution
 
-// Get all communes in Wilaya 68 (Boussaâda)
-const boussaadaDairas = new Set(dairas.filter(d => d.id_wilaya === 68).map(d => d.id));
-const boussaadaCommunes = communes.filter(c => boussaadaDairas.has(c.id_daira));
-console.log(boussaadaCommunes.length); // 16
-```
-
-### 2. Import into SQL
-
-**MySQL / MariaDB**
-```bash
-mysql -u root -p --default-character-set=utf8mb4 your_database < data/sql/algeria_mysql.sql
-```
-
-**PostgreSQL**
-```bash
-psql -U postgres -d your_database -f data/sql/algeria_postgresql.sql
-```
-
-**SQLite 3**
-```bash
-sqlite3 algeria.db < data/sql/algeria_sqlite.sql
-```
-
-### 3. Run Included Examples & Checks
-
-```bash
-python scripts/validate.py       # Validate schema, FKs, bounds, and export parity
-python examples/python/usage.py  # Run Python lookup example
-node examples/javascript/usage.js # Run Node.js lookup example
-```
-
-To preview the live cascading dropdown demo (`examples/javascript/cascading-select.html`), serve the repo root locally:
-
-```bash
-python -m http.server 8000
-# Open http://localhost:8000/examples/javascript/cascading-select.html
-```
-
----
-
-## Known Data Notes (Contributions Welcome!)
-
-To maintain full transparency, these minor source artifacts are documented for future community PRs:
-
-- **Legacy `code_commune` prefixes:** `130` communes (primarily inside newly created wilayas `49–69`) still carry their former wilaya prefix in `code_commune` (e.g., `Branis` has `7003`). Foreign key relations (`id_daira` → `id_wilaya`) are unaffected.
-- **Minor text artifacts:**
-  - Commune `id: 862` (`Hassiane`) has an unclosed parenthesis in `nom_ar`: `الحسيان (بني ياحي`.
-  - `22` Arabic commune names contain decorative tatweel characters (`ـ`).
-  - Commune `id: 303` (`Z'barbar (El Isseri )`) has an extra space before `)`.
-
-Want to contribute a fix? Read [CONTRIBUTING.md](CONTRIBUTING.md) and open a Pull Request — CI checks will verify it automatically!
-
----
-
-## Support & Star ⭐
-
-If this dataset saved you time building an Algerian e-commerce checkout, delivery calculator, ERP, or SaaS app, consider giving it a **Star ⭐** and following **[@alaeddine3006](https://github.com/alaeddine3006)** for updates and more open-source tools.
-
-## License
-
-Released under the [MIT License](LICENSE).
+- **Code, scripts, examples, SVG Explorer & docs:** [MIT License](LICENSE).
+- **Geographic coordinates, boundaries & postal network:** Aligned with **GeoAlgeria / data-dz.com** (`divisions-administratives`) and **OpenStreetMap** contributors (**ODbL-1.0**), alongside **JORADP**, **ONS**, **Algérie Poste**, and **ARPCE** (see [`DATA_SOURCES.md`](DATA_SOURCES.md)).
