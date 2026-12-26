@@ -46,7 +46,7 @@ def main() -> None:
     # 1. Manifest index.json
     manifest = {
         "name": "Algeria-Cities Static REST API",
-        "version": "2.1.0",
+        "version": "2.2.0",
         "updated": data["metadata"]["updated"],
         "counts": data["metadata"]["counts"],
         "base_urls": {
@@ -139,7 +139,7 @@ def main() -> None:
 
     # 5. Compact client-side search index (wilayas + communes)
     search_index = {
-        "version": "2.1.0",
+        "version": "2.2.0",
         "wilayas": [
             [w["id"], w["nom_fr"], w["nom_ar"], w["indicatif_tel"], w["code_postal_prefixe"]]
             for w in wilayas
@@ -164,7 +164,7 @@ def main() -> None:
     openapi_yaml = """openapi: 3.0.3
 info:
   title: Algeria-Cities Static REST API
-  version: 2.1.0
+  version: 2.2.0
   description: |
     Zero-cost, key-free static REST API for Algeria's 69 wilayas, 551 daïras/circonscriptions,
     1,541 communes, and 3,907 Algérie Poste offices (aligned with Law n° 26-06, Decree n° 26-112,

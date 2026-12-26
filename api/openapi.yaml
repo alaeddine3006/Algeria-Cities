@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
   title: Algeria-Cities Static REST API
-  version: 2.1.0
+  version: 2.2.0
   description: |
     Zero-cost, key-free static REST API for Algeria's 69 wilayas, 551 daïras/circonscriptions,
     1,541 communes, and 3,907 Algérie Poste offices (aligned with Law n° 26-06, Decree n° 26-112,

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recursive validator for Algeria-Cities v2.1.0:
+"""Recursive validator for Algeria-Cities v2.2.0:
 - 3NF schema & unique IDs across wilayas (69), dairas (551), communes (1,541), bureaux_poste (3,907)
 - Recursive hierarchy check: Wilaya -> Daïra/Circonscription -> Commune -> Bureau de poste
 - Official format checks: indicatif_tel (ARPCE), code_postal (Algérie Poste), code_commune (ONS)
@@ -217,7 +217,74 @@ def main() -> None:
     if not (ROOT / "docs" / "index.html").exists():
         fail("Missing docs/index.html")
 
-    print("[PASS] Algeria-Cities v2.1.0 validation succeeded!")
+
+    # GeoJSON Administrative Boundaries Suite validation (v2.2.0)
+    geojson_dir = ROOT / "data" / "geojson"
+    expected_geojson = {
+        "wilayas-69-boundaries.geojson": 69,
+        "wilayas-69-boundaries-detailed.geojson": 69,
+        "wilayas-59-69-new-2026.geojson": 11,
+        "wilayas-59-69-new-2026-detailed.geojson": 11,
+        "communes-1541-boundaries.geojson": 1541,
+        "communes-new-wilayas-59-69.geojson": 108,
+        "bureaux_poste.geojson": 3894,
+    }
+    gj_loaded = {}
+    for gname, expected_n in expected_geojson.items():
+        gpath = geojson_dir / gname
+        if not gpath.exists():
+            fail(f"Missing GeoJSON layer: data/geojson/{gname}")
+        gobj = json.loads(gpath.read_text(encoding="utf-8"))
+        if gobj.get("type") != "FeatureCollection" or not isinstance(gobj.get("features"), list):
+            fail(f"Invalid GeoJSON FeatureCollection: {gname}")
+        if len(gobj["features"]) != expected_n:
+            fail(f"GeoJSON {gname} feature count mismatch: {len(gobj['features'])} != {expected_n}")
+        gj_loaded[gname] = gobj
+
+    # Verify non-null enriched metadata on all 4 wilaya boundary GeoJSONs
+    for wgj_name in [
+        "wilayas-69-boundaries.geojson",
+        "wilayas-69-boundaries-detailed.geojson",
+        "wilayas-59-69-new-2026.geojson",
+        "wilayas-59-69-new-2026-detailed.geojson",
+    ]:
+        for ft in gj_loaded[wgj_name]["features"]:
+            pr = ft.get("properties", {})
+            for req_key in ("code", "code_str", "name_fr", "name_ar", "phone_code", "postal_code_prefix", "communes_count", "dairas_count"):
+                if pr.get(req_key) is None:
+                    fail(f"Null/missing property {req_key!r} in {wgj_name} feature {pr.get('code')}")
+
+    # Verify 100% (wilaya_code, code_commune) parity between communes.json and communes-1541-boundaries.geojson
+    repo_wc_cc = {(d_map[c["id_daira"]]["id_wilaya"], int(c["code_commune"])) for c in communes}
+    gj_wc_cc = {(int(ft["properties"]["wilaya_code"]), int(ft["properties"]["code_commune"])) for ft in gj_loaded["communes-1541-boundaries.geojson"]["features"]}
+    if repo_wc_cc != gj_wc_cc:
+        fail(f"GeoJSON communes-1541 parity mismatch vs communes.json: only_repo={len(repo_wc_cc - gj_wc_cc)}, only_gj={len(gj_wc_cc - repo_wc_cc)}")
+
+    gj_new_wc_cc = {(int(ft["properties"]["wilaya_code"]), int(ft["properties"]["code_commune"])) for ft in gj_loaded["communes-new-wilayas-59-69.geojson"]["features"]}
+    repo_new_wc_cc = {(wc, cc) for (wc, cc) in repo_wc_cc if wc >= 59}
+    if gj_new_wc_cc != repo_new_wc_cc:
+        fail("GeoJSON communes-new-wilayas-59-69 parity mismatch vs communes.json")
+
+    # Optional Shapely topological check when installed locally
+    try:
+        from shapely.geometry import shape as _shape
+        from shapely.ops import unary_union as _unary_union
+        _c_new_by_w = {}
+        for ft in gj_loaded["communes-new-wilayas-59-69.geojson"]["features"]:
+            _c_new_by_w.setdefault(int(ft["properties"]["wilaya_code"]), []).append(_shape(ft["geometry"]))
+        for ft in gj_loaded["wilayas-59-69-new-2026-detailed.geojson"]["features"]:
+            _code = int(ft["properties"]["code"])
+            _wg = _shape(ft["geometry"])
+            if not _wg.is_valid:
+                fail(f"Invalid detailed geometry for new wilaya #{_code}")
+            _u = _unary_union(_c_new_by_w[_code])
+            _iou = _wg.intersection(_u).area / _wg.union(_u).area
+            if _iou < 0.999999:
+                fail(f"Detailed new wilaya #{_code} IoU vs communes union = {_iou:.6f} < 0.999999")
+    except ImportError:
+        pass
+
+    print("[PASS] Algeria-Cities v2.2.0 validation succeeded!")
     print(f"       Recursive tree verified: {visited}")
     print("       Formats verified: Master JSON, Split JSON, CSV (UTF-8 BOM), SQLite live FK check, GeoJSON, Static REST API v1, SVG Map.")
 

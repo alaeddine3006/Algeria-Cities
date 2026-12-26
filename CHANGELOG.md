@@ -2,6 +2,21 @@
 
 All notable changes to this dataset and repository are documented here.
 
+## [2.2.0] - 2026-12-24
+
+### Added
+- **High-Resolution Administrative Boundaries GeoJSON Suite (`data/geojson/`):**
+  - `wilayas-59-69-new-2026-detailed.geojson` (**NEW**, 11 features, 5,373 vertices, 92.3 KB): High-resolution boundaries of the 11 new 2026 wilayas extracted directly from `wilayas-69-boundaries-detailed.geojson`, guaranteeing exact pixel-level alignment (`IoU = 1.000000`, `SymDiff = 0.0000%`) with `communes-new-wilayas-59-69.geojson` at high zoom.
+  - `wilayas-69-boundaries-detailed.geojson` (69 features, 53,370 vertices, 906.7 KB) & `wilayas-69-boundaries.geojson` (simplified, 7,076 vertices, 140.9 KB).
+  - `wilayas-59-69-new-2026.geojson` (simplified lightweight overlay, 11 features, 886 vertices, 18.5 KB).
+  - `communes-1541-boundaries.geojson` (1,541 features, 205,740 vertices, 3.8 MB) & `communes-new-wilayas-59-69.geojson` (108 features, 14,804 vertices, 272.6 KB).
+- **GeoJSON Boundary Validation in `scripts/validate.py`:** Automated verification of all 7 GeoJSON files (feature counts, non-null enriched wilaya metadata, 100% `code_commune` & `wilaya_code` parity with `communes.json`, and optional local Shapely topology & IoU checks).
+- **Comprehensive GeoJSON Documentation in `README.md`:** Full layer catalog, high-zoom pairing recommendations, 11 new 2026 wilayas verification matrix (including Bou Saâda `68` = 23 communes), Spatial QA audit report, and ready-to-use Leaflet.js overlay example.
+
+### Changed
+- **Enriched all 4 wilaya boundary GeoJSON files** with complete, non-null properties synchronized with `data/json/wilayas.json` (`phone_code`, `postal_code_prefix`, `annee_creation`, `wilaya_code_58`, `wilaya_code_48`, `dairas_count`, `communes_count`, and `osm_relation_id`), eliminating previous `null` values on cohorts `59–69`.
+- Updated API manifest (`api/v1/index.json`), `api/openapi.yaml`, `docs/index.html`, and metadata version tags to `2.2.0`.
+
 ## [2.1.0] - 2026-12-21
 
 ### Added

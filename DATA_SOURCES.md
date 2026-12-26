@@ -19,3 +19,9 @@ Algeria-Cities is an open-source developer repository that combines official Alg
 - **Repository Code, Scripts, Examples, SVG Explorer & Documentation:** Released under the **MIT License** (`LICENSE`).
 - **Geographic Coordinates, Boundaries & Enriched Postal Records:** Aligned with **GeoAlgeria / data-dz.com** (`divisions-administratives`, Yasser's studio) and **OpenStreetMap** contributors, published under the **Open Database License (ODbL-1.0)** (`https://opendatacommons.org/licenses/odbl/1-0/`).
   - If you redistribute or derive databases using the geographic coordinates, SVG boundaries, or post office locations, please preserve attribution to **GeoAlgeria (`data-dz.com`)**, **OpenStreetMap contributors**, and **Algeria-Cities (`alaeddine3006`)** in compliance with ODbL-1.0.
+
+## 3. GeoJSON Administrative Boundaries Provenance (v2.2.0)
+- **National & New 2026 Wilaya Boundaries (`data/geojson/wilayas-*.geojson`, `communes-*.geojson`):** Derived from **OpenStreetMap** administrative boundary relations (ODbL-1.0) and **GeoAlgeria / data-dz.com**, validated topologically with Shapely:
+  - `Unary Union(communes) == detailed wilaya boundary` (`IoU = 1.000000`, `SymDiff = 0.0000%` across all 69 wilayas).
+  - `wilayas-59-69-new-2026-detailed.geojson` provides exact vertex-for-vertex alignment with `communes-new-wilayas-59-69.geojson` at high zoom.
+  - `1,541 / 1,541` commune GPS points and `3,890 / 3,894` geolocated Algérie Poste offices verified inside their respective wilaya polygons.

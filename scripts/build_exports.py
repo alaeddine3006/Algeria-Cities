@@ -177,7 +177,7 @@ def main():
 
     # MySQL / MariaDB
     mysql_lines = [
-        "-- Algeria-Cities v2.1.0 — MySQL / MariaDB (3NF, InnoDB, utf8mb4)",
+        "-- Algeria-Cities v2.2.0 — MySQL / MariaDB (3NF, InnoDB, utf8mb4)",
         "-- 69 Wilayas | 551 Daïras/Circonscriptions | 1,541 Communes | 3,907 Bureaux de Poste",
         "SET NAMES utf8mb4;",
         "SET FOREIGN_KEY_CHECKS = 0;",
@@ -251,7 +251,7 @@ def main():
 
     # PostgreSQL
     pg_lines = [
-        "-- Algeria-Cities v2.1.0 — PostgreSQL (3NF, UTF-8)",
+        "-- Algeria-Cities v2.2.0 — PostgreSQL (3NF, UTF-8)",
         "-- 69 Wilayas | 551 Daïras/Circonscriptions | 1,541 Communes | 3,907 Bureaux de Poste",
         "BEGIN;",
         "",
@@ -321,7 +321,7 @@ def main():
 
     # SQLite 3
     sq_lines = [
-        "-- Algeria-Cities v2.1.0 — SQLite 3 (3NF, Foreign Keys Enabled)",
+        "-- Algeria-Cities v2.2.0 — SQLite 3 (3NF, Foreign Keys Enabled)",
         "PRAGMA foreign_keys = ON;",
         "BEGIN TRANSACTION;",
         "",
