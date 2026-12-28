@@ -26,10 +26,6 @@
   --shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
 }
 
-[data-theme="dark"] .map-tiles-dark {
-  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(90%);
-}
-
 * {
   box-sizing: border-box;
 }
@@ -56,6 +52,7 @@ html, body {
   z-index: 1;
 }
 
+/* Panneau latéral flottant */
 .sidebar {
   position: absolute;
   top: 14px;
@@ -128,6 +125,7 @@ html, body {
   line-height: 1.35;
 }
 
+/* Bandeau KPI */
 .kpi-strip {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -153,6 +151,7 @@ html, body {
   color: var(--muted);
 }
 
+/* Recherche floue */
 .search-box {
   position: relative;
 }
@@ -198,6 +197,7 @@ html, body {
   border-color: var(--accent);
 }
 
+/* Contrôles de couches */
 .layer-controls {
   display: flex;
   flex-direction: column;
@@ -232,6 +232,7 @@ html, body {
   color: var(--muted);
 }
 
+/* Liste des résultats */
 .results-list {
   list-style: none;
   margin: 0;
@@ -326,6 +327,7 @@ html, body {
   color: var(--muted);
 }
 
+/* Panneau Inspecteur flottant (coin opposé) */
 .inspector {
   position: absolute;
   top: 14px;
@@ -443,6 +445,7 @@ html, body {
   color: var(--amber);
 }
 
+/* Légende & bouton retour */
 .map-footer-controls {
   position: absolute;
   bottom: 18px;
@@ -503,6 +506,7 @@ html, body {
   box-shadow: var(--shadow);
 }
 
+/* Popups Algérie Poste */
 .post-popup .post-cp {
   display: inline-block;
   background: #facc15;
@@ -515,6 +519,7 @@ html, body {
 .post-popup .post-name { font-weight: 600; }
 .post-popup .post-meta { font-size: 0.75rem; color: #64748b; margin-top: 3px; }
 
+/* Responsive mobile */
 @media (max-width: 820px) {
   .sidebar {
     top: auto;
@@ -536,3 +541,5 @@ html, body {
     flex-wrap: wrap;
   }
 }
+
+[data-theme="dark"] .map-tiles-dark { filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(90%); }

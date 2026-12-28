@@ -1,0 +1,32 @@
+{
+  "name": "Algeria-Cities Static REST API",
+  "version": "2.3.1",
+  "generated_at": "2026-12-28T00:17:44Z",
+  "counts": {
+    "wilayas": 69,
+    "dairas": 551,
+    "communes": 1541,
+    "post_offices": 3907,
+    "total": 6068
+  },
+  "endpoints": {
+    "meta": "meta.json",
+    "search_index": "search-index.json",
+    "postal_codes_index": "postal-codes/index.json",
+    "wilayas_lineage": "wilayas/lineage.json"
+  },
+  "payload_bytes": {
+    "search_index": {
+      "raw": 1090159,
+      "gzip": 284972
+    },
+    "postal_codes_index": {
+      "raw": 632025,
+      "gzip": 145678
+    },
+    "wilayas_lineage": {
+      "raw": 11649,
+      "gzip": 2370
+    }
+  }
+}

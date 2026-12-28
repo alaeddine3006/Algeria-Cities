@@ -1,18 +1,20 @@
 /**
  * Algeria-Cities — Explorateur Cartographique GeoJSON & Recherche Floue
- * Hotfix GitHub Pages :
- *  - Remplacement des tuiles Carto (API KEY REQUIRED) par OpenStreetMap
- *  - Résolution des chemins /Algeria-Cities/... en priorité puis relatifs
+ * Chargement paresseux 2 niveaux :
+ *   Niveau 1 : data/geojson/wilayas-69.geojson (69 wilayas, léger)
+ *   Niveau 2 : data/geojson/communes/w{code}.geojson (chargé au clic + mis en cache)
+ * + Couche Algérie Poste (Leaflet.markercluster)
+ * + Choroplèthe (communes / bureaux de poste) & surbrillance des 11 nouvelles wilayas (59–69)
  */
 
 import { AlgeriaFuzzySearch } from "./fuzzy-search.js";
 
 const CONFIG = {
+  // Chemins relatifs standards depuis docs/index.html dans le dépôt Algeria-Cities
   searchIndexUrls: [
     "/Algeria-Cities/api/v1/search-index.json",
     "../api/v1/search-index.json",
     "./api/v1/search-index.json",
-    "/Algeria-Cities/examples/sample-search-index.json",
     "../examples/sample-search-index.json",
     "./examples/sample-search-index.json",
   ],
@@ -23,9 +25,10 @@ const CONFIG = {
   ],
   wilayasGeoJsonUrls: [
     "/Algeria-Cities/data/geojson/wilayas-69.geojson",
+    "/Algeria-Cities/data/geojson/wilayas-69-boundaries.geojson",
     "../data/geojson/wilayas-69.geojson",
+    "../data/geojson/wilayas-69-boundaries.geojson",
     "./data/geojson/wilayas-69.geojson",
-    "/Algeria-Cities/examples/sample-wilayas-69.geojson",
     "../examples/sample-wilayas-69.geojson",
     "./examples/sample-wilayas-69.geojson",
   ],
@@ -42,28 +45,40 @@ const CONFIG = {
 const I18N = {
   fr: {
     searchPlaceholder: "Rechercher wilaya, daïra, commune, code postal (ex: Batna, 05000, بريكة)...",
+    all: "Tout",
+    w: "Wilayas",
+    d: "Daïras",
+    c: "Communes",
+    p: "Poste",
     modeAdmin: "Découpage 69 Wilayas (59–69 mises en avant)",
     modeChoroCommunes: "Choroplèthe — Nombre de communes",
     modeChoroPost: "Choroplèthe — Bureaux Algérie Poste",
+    backNational: "Vue nationale (69 wilayas)",
     newWilayaBadge: "Nouvelle wilaya (Loi 26-06)",
     historicalBadge: "Wilaya historique",
     noResults: "Aucun résultat trouvé. Essayez un code postal, un nom FR ou AR.",
     loadingCommunes: "Chargement des limites communales...",
-    communesUnavailable: "GeoJSON détaillé des communes non présent pour cette wilaya.",
-    demoBanner: "Mode aperçu (données d'exemple). Vérifiez api/v1/search-index.json et data/geojson/wilayas-69.geojson sur GitHub.",
+    communesUnavailable: "GeoJSON détaillé des communes non présent pour cette wilaya (lancez scripts/split_geojson.py).",
+    demoBanner: "Mode aperçu (données d'exemple). Exécutez scripts/build_search_index.py pour brancher le dataset complet.",
     copied: "Copié !",
   },
   ar: {
     searchPlaceholder: "ابحث عن ولاية، دائرة، بلدية أو رمز بريدي (مثال: باتنة، 05000، بريكة)...",
+    all: "الكل",
+    w: "الولايات",
+    d: "الدوائر",
+    c: "البلديات",
+    p: "البريد",
     modeAdmin: "التقسيم الإداري 69 ولاية (إبراز 59–69)",
     modeChoroCommunes: "خريطة الكثافة — عدد البلديات",
     modeChoroPost: "خريطة الكثافة — مكاتب بريد الجزائر",
+    backNational: "العودة للخريطة الوطنية",
     newWilayaBadge: "ولاية جديدة (قانون 26-06)",
     historicalBadge: "ولاية تاريخية",
     noResults: "لا توجد نتائج مطابقة. جرّب رمزاً بريدياً أو اسماً بالعربية أو الفرنسية.",
     loadingCommunes: "جاري تحميل حدود البلديات...",
-    communesUnavailable: "ملف حدود البلديات غير متوفر لهذه الولاية حالياً.",
-    demoBanner: "وضع المعاينة (بيانات تجريبية). تأكد من رفع api/v1/search-index.json و data/geojson/wilayas-69.geojson.",
+    communesUnavailable: "ملف حدود البلديات غير متوفر لهذه الولاية حالياً (شغّل scripts/split_geojson.py).",
+    demoBanner: "وضع المعاينة (بيانات تجريبية). شغّل scripts/build_search_index.py لربط قاعدة البيانات الكاملة.",
     copied: "تم النسخ!",
   },
 };
@@ -71,7 +86,7 @@ const I18N = {
 const state = {
   lang: "fr",
   theme: "light",
-  layerMode: "admin",
+  layerMode: "admin", // admin | choro_communes | choro_post
   showPostOffices: false,
   activeTypeFilter: "all",
   selectedWilaya: null,
@@ -93,11 +108,12 @@ let communesLayer = null;
 let postClusterLayer = null;
 let highlightMarker = null;
 
+// --- Helpers Fetch avec fallback ---
 async function fetchFirstAvailable(urls) {
   for (let i = 0; i < urls.length; i++) {
     const url = urls[i];
     try {
-      const res = await fetch(url, { cache: "no-cache" });
+      const res = await fetch(url);
       if (res.ok) {
         const data = await res.json();
         return { data, url, isFallback: url.includes("sample-") };
@@ -109,6 +125,7 @@ async function fetchFirstAvailable(urls) {
   return null;
 }
 
+// --- Couleurs & Styles GeoJSON ---
 function getChoroColor(val, mode) {
   if (mode === "choro_communes") {
     return val > 50 ? "#065f46"
@@ -117,6 +134,7 @@ function getChoroColor(val, mode) {
       : val > 10 ? "#6ee7b7"
       : "#d1fae5";
   }
+  // choro_post
   return val > 120 ? "#1e3a8a"
     : val > 80 ? "#1d4ed8"
     : val > 40 ? "#3b82f6"
@@ -163,6 +181,7 @@ function styleWilayaFeature(feature) {
   };
 }
 
+// --- Initialisation Carte Leaflet ---
 function initMap() {
   map = L.map("map", {
     center: CONFIG.algeriaCenter,
@@ -204,6 +223,7 @@ function initMap() {
   });
 }
 
+// --- Chargement des données ---
 async function loadDatasets() {
   const [searchRes, lineageRes, wilayasGeoRes] = await Promise.all([
     fetchFirstAvailable(CONFIG.searchIndexUrls),
@@ -214,9 +234,10 @@ async function loadDatasets() {
   if (searchRes) {
     if (searchRes.isFallback) state.usingFallback = true;
     const payload = searchRes.data;
-    const items = Array.isArray(payload) ? payload : (payload.items || []);
+    const items = payload.items || [];
     state.searchEngine.setItems(items);
 
+    // Statistiques par wilaya + liste Algérie Poste
     state.itemsByWilaya.clear();
     state.allPostItems = [];
     for (const it of items) {
@@ -251,7 +272,7 @@ async function loadDatasets() {
     renderWilayasLayer(wilayasGeoRes.data);
   }
 
-  if (state.usingFallback || !searchRes) {
+  if (state.usingFallback) {
     const banner = document.getElementById("demo-banner");
     if (banner) {
       banner.hidden = false;
@@ -274,6 +295,7 @@ function updateKpiStrip(counts) {
   setTxt("kpi-posts", counts.post_offices ?? 3907);
 }
 
+// --- Rendu Niveau 1 : 69 Wilayas ---
 function renderWilayasLayer(geojson) {
   if (wilayasLayer) map.removeLayer(wilayasLayer);
 
@@ -282,13 +304,19 @@ function renderWilayasLayer(geojson) {
     onEachFeature: (feature, layer) => {
       const p = feature.properties || {};
       const code = String(p.code || "").padStart(2, "0");
-      const label = state.lang === "ar" && p.nom_ar ? `${code} — ${p.nom_ar}` : `${code} — ${p.nom_fr}`;
+      const wFr = p.nom_fr || p.name_fr || `Wilaya ${code}`; const wAr = p.nom_ar || p.name_ar || ""; const label = state.lang === "ar" && wAr ? `${code} — ${wAr}` : `${code} — ${wFr}`;
       layer.bindTooltip(label, { sticky: true, direction: "top" });
 
       layer.on({
-        mouseover: (e) => e.target.setStyle({ weight: 2.6, fillOpacity: 0.55 }),
-        mouseout: (e) => wilayasLayer.resetStyle(e.target),
-        click: () => selectWilaya(code, layer.getBounds()),
+        mouseover: (e) => {
+          e.target.setStyle({ weight: 2.6, fillOpacity: 0.55 });
+        },
+        mouseout: (e) => {
+          wilayasLayer.resetStyle(e.target);
+        },
+        click: () => {
+          selectWilaya(code, layer.getBounds());
+        },
       });
     },
   }).addTo(map);
@@ -299,6 +327,7 @@ function renderWilayasLayer(geojson) {
   }
 }
 
+// --- Rendu Niveau 2 : Lazy-Loading Communes d'une Wilaya ---
 async function selectWilaya(code, bounds = null) {
   const padded = String(code).padStart(2, "0");
   state.selectedWilaya = padded;
@@ -325,6 +354,7 @@ async function selectWilaya(code, bounds = null) {
     map.flyTo(wItem.ll, 9, { duration: 0.7 });
   }
 
+  // Lazy-load geojson/communes/wXX.geojson avec cache mémoire
   let communeGeo = state.communeGeoCache.get(padded);
   if (!communeGeo) {
     const urls = CONFIG.communesGeoJsonBaseUrls.map((base) => `${base}/w${padded}.geojson`);
@@ -343,7 +373,12 @@ async function selectWilaya(code, bounds = null) {
   const statusEl = document.getElementById("inspector-status");
   if (communeGeo) {
     communesLayer = L.geoJSON(communeGeo, {
-      style: { color: "#0f766e", weight: 1.4, fillColor: "#14b8a6", fillOpacity: 0.14 },
+      style: {
+        color: "#0f766e",
+        weight: 1.4,
+        fillColor: "#14b8a6",
+        fillOpacity: 0.14,
+      },
       onEachFeature: (feat, layer) => {
         const cp = feat.properties || {};
         const title = state.lang === "ar" && cp.nom_ar ? cp.nom_ar : (cp.nom_fr || cp.code_commune);
@@ -377,8 +412,14 @@ async function selectWilaya(code, bounds = null) {
 
 function resetNationalView() {
   state.selectedWilaya = null;
-  if (communesLayer) { map.removeLayer(communesLayer); communesLayer = null; }
-  if (highlightMarker) { map.removeLayer(highlightMarker); highlightMarker = null; }
+  if (communesLayer) {
+    map.removeLayer(communesLayer);
+    communesLayer = null;
+  }
+  if (highlightMarker) {
+    map.removeLayer(highlightMarker);
+    highlightMarker = null;
+  }
   if (wilayasLayer) {
     wilayasLayer.setStyle(styleWilayaFeature);
     const bounds = wilayasLayer.getBounds();
@@ -391,11 +432,11 @@ function resetNationalView() {
   if (state.showPostOffices) renderPostOfficesLayer();
 }
 
+// --- Couche Algérie Poste (Clustering) ---
 function renderPostOfficesLayer() {
   postClusterLayer.clearLayers();
   if (!state.showPostOffices) {
     if (map.hasLayer(postClusterLayer)) map.removeLayer(postClusterLayer);
-    updatePostLayerHint();
     return;
   }
 
@@ -422,23 +463,32 @@ function renderPostOfficesLayer() {
     return marker;
   });
 
-  if (typeof postClusterLayer.addLayers === "function") postClusterLayer.addLayers(markers);
-  else markers.forEach((m) => postClusterLayer.addLayer(m));
+  if (typeof postClusterLayer.addLayers === "function") {
+    postClusterLayer.addLayers(markers);
+  } else {
+    markers.forEach((m) => postClusterLayer.addLayer(m));
+  }
 
-  if (!map.hasLayer(postClusterLayer)) postClusterLayer.addTo(map);
+  if (!map.hasLayer(postClusterLayer)) {
+    postClusterLayer.addTo(map);
+  }
   updatePostLayerHint();
 }
 
 function updatePostLayerHint() {
   const hint = document.getElementById("post-layer-hint");
   if (!hint) return;
-  if (!state.showPostOffices) { hint.textContent = ""; return; }
+  if (!state.showPostOffices) {
+    hint.textContent = "";
+    return;
+  }
   const count = state.selectedWilaya
     ? state.allPostItems.filter((p) => p.w === state.selectedWilaya).length
     : state.allPostItems.length;
   hint.textContent = `${count.toLocaleString("fr-FR")} bureaux géolocalisés affichés`;
 }
 
+// --- Panneau Inspecteur ---
 function showInspector(info) {
   const el = document.getElementById("inspector");
   el.hidden = false;
@@ -468,7 +518,9 @@ function showInspector(info) {
 
   const endpointPath = info.type === "w"
     ? `data/geojson/communes/w${info.code}.geojson`
-    : info.cp ? `api/v1/postal-codes/index.json#${info.cp}` : `api/v1/search-index.json`;
+    : info.cp
+      ? `api/v1/postal-codes/index.json#${info.cp}`
+      : `api/v1/search-index.json`;
 
   el.innerHTML = `
     <div class="inspector-header">
@@ -488,7 +540,10 @@ function showInspector(info) {
     <p id="inspector-status" class="inspector-status">${info.statusMsg || ""}</p>
   `;
 
-  el.querySelector("#close-inspector")?.addEventListener("click", () => { el.hidden = true; });
+  el.querySelector("#close-inspector")?.addEventListener("click", () => {
+    el.hidden = true;
+  });
+
   el.querySelector(".copy-btn")?.addEventListener("click", (e) => {
     const val = e.currentTarget.getAttribute("data-copy");
     navigator.clipboard?.writeText(val);
@@ -497,6 +552,7 @@ function showInspector(info) {
   });
 }
 
+// --- Légende dynamique ---
 function renderLegend() {
   const el = document.getElementById("map-legend");
   if (!el) return;
@@ -509,22 +565,34 @@ function renderLegend() {
     el.innerHTML = `
       <div class="legend-title">Communes / Wilaya</div>
       <div class="legend-scale">
-        <span>0–10</span><i style="background:#d1fae5"></i><i style="background:#6ee7b7"></i><i style="background:#10b981"></i><i style="background:#047857"></i><i style="background:#065f46"></i><span>50+</span>
+        <span>0–10</span><i style="background:#d1fae5"></i>
+        <i style="background:#6ee7b7"></i>
+        <i style="background:#10b981"></i>
+        <i style="background:#047857"></i>
+        <i style="background:#065f46"></i><span>50+</span>
       </div>
     `;
   } else {
     el.innerHTML = `
       <div class="legend-title">Bureaux Algérie Poste</div>
       <div class="legend-scale">
-        <span>0–15</span><i style="background:#dbeafe"></i><i style="background:#93c5fd"></i><i style="background:#3b82f6"></i><i style="background:#1d4ed8"></i><i style="background:#1e3a8a"></i><span>120+</span>
+        <span>0–15</span><i style="background:#dbeafe"></i>
+        <i style="background:#93c5fd"></i>
+        <i style="background:#3b82f6"></i>
+        <i style="background:#1d4ed8"></i>
+        <i style="background:#1e3a8a"></i><span>120+</span>
       </div>
     `;
   }
 }
 
+// --- Recherche Floue UI ---
 function renderSearchResults(query) {
   const listEl = document.getElementById("search-results");
-  const results = state.searchEngine.search(query, { type: state.activeTypeFilter, limit: 18 });
+  const results = state.searchEngine.search(query, {
+    type: state.activeTypeFilter,
+    limit: 18,
+  });
   state.searchResults = results;
   state.activeSearchIndex = -1;
 
@@ -534,6 +602,7 @@ function renderSearchResults(query) {
   }
 
   const typeLabel = { w: "W", d: "D", c: "C", p: "CP" };
+
   listEl.innerHTML = results.map((item, idx) => `
     <li class="result-item" data-idx="${idx}" tabindex="0">
       <span class="type-pill type-${item.t}">${item.t === "w" ? item.w : typeLabel[item.t]}</span>
@@ -561,20 +630,29 @@ function renderSearchResults(query) {
 
 function onSelectSearchResult(item) {
   if (!item) return;
-  if (highlightMarker) { map.removeLayer(highlightMarker); highlightMarker = null; }
+
+  if (highlightMarker) {
+    map.removeLayer(highlightMarker);
+    highlightMarker = null;
+  }
 
   if (item.t === "w") {
     let matchedBounds = null;
     if (wilayasLayer) {
       wilayasLayer.eachLayer((layer) => {
-        if (String(layer.feature?.properties?.code).padStart(2, "0") === item.w) matchedBounds = layer.getBounds();
+        if (String(layer.feature?.properties?.code).padStart(2, "0") === item.w) {
+          matchedBounds = layer.getBounds();
+        }
       });
     }
     selectWilaya(item.w, matchedBounds);
     return;
   }
 
-  if (item.w && state.selectedWilaya !== item.w) selectWilaya(item.w);
+  // Pour daïra, commune ou bureau de poste : charger la wilaya parente + placer marqueur précis
+  if (item.w && state.selectedWilaya !== item.w) {
+    selectWilaya(item.w);
+  }
 
   if (Array.isArray(item.ll) && item.ll.length === 2) {
     highlightMarker = L.marker(item.ll)
@@ -596,15 +674,19 @@ function onSelectSearchResult(item) {
   });
 }
 
+// --- Événements UI ---
 function bindUiEvents() {
   const searchInput = document.getElementById("search-input");
   let debounceTimer;
 
   searchInput.addEventListener("input", (e) => {
     clearTimeout(debounceTimer);
-    debounceTimer = setTimeout(() => renderSearchResults(e.target.value), 55);
+    debounceTimer = setTimeout(() => {
+      renderSearchResults(e.target.value);
+    }, 55);
   });
 
+  // Navigation clavier (flèches + Entrée)
   searchInput.addEventListener("keydown", (e) => {
     const items = document.querySelectorAll("#search-results .result-item");
     if (!items.length) return;
@@ -669,6 +751,7 @@ function updateActiveResultVisual(items) {
   });
 }
 
+// --- Démarrage ---
 window.addEventListener("DOMContentLoaded", () => {
   initMap();
   bindUiEvents();

@@ -1,0 +1,839 @@
+{
+  "precision": 4,
+  "wilayas_layer": {
+    "path": "wilayas-69.geojson",
+    "features": 69,
+    "raw_bytes": 134351,
+    "gzip_bytes": 43252
+  },
+  "communes_layers": {
+    "01": {
+      "path": "communes/w01.geojson",
+      "features": 16,
+      "bbox": [
+        -5.6683,
+        23.9949,
+        2.0013,
+        28.9809
+      ],
+      "raw_bytes": 21551,
+      "gzip_bytes": 6049
+    },
+    "02": {
+      "path": "communes/w02.geojson",
+      "features": 35,
+      "bbox": [
+        0.6908,
+        35.8512,
+        1.7203,
+        36.5556
+      ],
+      "raw_bytes": 111945,
+      "gzip_bytes": 29848
+    },
+    "03": {
+      "path": "communes/w03.geojson",
+      "features": 12,
+      "bbox": [
+        1.8064,
+        32.804,
+        4.4798,
+        34.6304
+      ],
+      "raw_bytes": 32757,
+      "gzip_bytes": 8976
+    },
+    "04": {
+      "path": "communes/w04.geojson",
+      "features": 29,
+      "bbox": [
+        6.1541,
+        35.4225,
+        7.8682,
+        36.1987
+      ],
+      "raw_bytes": 72339,
+      "gzip_bytes": 19364
+    },
+    "05": {
+      "path": "communes/w05.geojson",
+      "features": 53,
+      "bbox": [
+        5.3844,
+        34.7536,
+        6.7928,
+        35.9519
+      ],
+      "raw_bytes": 144572,
+      "gzip_bytes": 39828
+    },
+    "06": {
+      "path": "communes/w06.geojson",
+      "features": 52,
+      "bbox": [
+        4.3502,
+        36.2176,
+        5.4826,
+        36.8959
+      ],
+      "raw_bytes": 103042,
+      "gzip_bytes": 27062
+    },
+    "07": {
+      "path": "communes/w07.geojson",
+      "features": 22,
+      "bbox": [
+        4.9252,
+        34.283,
+        6.7725,
+        35.0977
+      ],
+      "raw_bytes": 43567,
+      "gzip_bytes": 11385
+    },
+    "08": {
+      "path": "communes/w08.geojson",
+      "features": 11,
+      "bbox": [
+        -3.7907,
+        30.3557,
+        0.3839,
+        32.4163
+      ],
+      "raw_bytes": 38086,
+      "gzip_bytes": 10384
+    },
+    "09": {
+      "path": "communes/w09.geojson",
+      "features": 25,
+      "bbox": [
+        2.4765,
+        36.3297,
+        3.307,
+        36.6726
+      ],
+      "raw_bytes": 62712,
+      "gzip_bytes": 15570
+    },
+    "10": {
+      "path": "communes/w10.geojson",
+      "features": 45,
+      "bbox": [
+        3.2933,
+        35.8503,
+        4.3951,
+        36.613
+      ],
+      "raw_bytes": 109767,
+      "gzip_bytes": 29077
+    },
+    "11": {
+      "path": "communes/w11.geojson",
+      "features": 5,
+      "bbox": [
+        1.4167,
+        20.4442,
+        10.2706,
+        27.4124
+      ],
+      "raw_bytes": 46728,
+      "gzip_bytes": 14024
+    },
+    "12": {
+      "path": "communes/w12.geojson",
+      "features": 24,
+      "bbox": [
+        7.2275,
+        34.4623,
+        8.4765,
+        36.0032
+      ],
+      "raw_bytes": 73865,
+      "gzip_bytes": 20493
+    },
+    "13": {
+      "path": "communes/w13.geojson",
+      "features": 49,
+      "bbox": [
+        -2.2185,
+        34.4931,
+        -0.7634,
+        35.238
+      ],
+      "raw_bytes": 123280,
+      "gzip_bytes": 31540
+    },
+    "14": {
+      "path": "communes/w14.geojson",
+      "features": 36,
+      "bbox": [
+        0.4868,
+        34.0724,
+        2.3728,
+        35.7114
+      ],
+      "raw_bytes": 109175,
+      "gzip_bytes": 29530
+    },
+    "15": {
+      "path": "communes/w15.geojson",
+      "features": 67,
+      "bbox": [
+        3.7154,
+        36.4526,
+        4.653,
+        36.9107
+      ],
+      "raw_bytes": 140135,
+      "gzip_bytes": 35710
+    },
+    "16": {
+      "path": "communes/w16.geojson",
+      "features": 57,
+      "bbox": [
+        2.8,
+        36.5795,
+        3.3827,
+        36.8208
+      ],
+      "raw_bytes": 68973,
+      "gzip_bytes": 15117
+    },
+    "17": {
+      "path": "communes/w17.geojson",
+      "features": 18,
+      "bbox": [
+        2.3589,
+        33.9946,
+        3.9202,
+        35.1997
+      ],
+      "raw_bytes": 32952,
+      "gzip_bytes": 8560
+    },
+    "18": {
+      "path": "communes/w18.geojson",
+      "features": 28,
+      "bbox": [
+        5.4198,
+        36.5189,
+        6.5103,
+        36.9397
+      ],
+      "raw_bytes": 67328,
+      "gzip_bytes": 16880
+    },
+    "19": {
+      "path": "communes/w19.geojson",
+      "features": 60,
+      "bbox": [
+        4.7286,
+        35.6151,
+        6.0262,
+        36.5962
+      ],
+      "raw_bytes": 137542,
+      "gzip_bytes": 37013
+    },
+    "20": {
+      "path": "communes/w20.geojson",
+      "features": 16,
+      "bbox": [
+        -0.3485,
+        34.3197,
+        0.9334,
+        35.1671
+      ],
+      "raw_bytes": 51010,
+      "gzip_bytes": 12663
+    },
+    "21": {
+      "path": "communes/w21.geojson",
+      "features": 38,
+      "bbox": [
+        6.2393,
+        36.4195,
+        7.4051,
+        37.0898
+      ],
+      "raw_bytes": 105449,
+      "gzip_bytes": 27120
+    },
+    "22": {
+      "path": "communes/w22.geojson",
+      "features": 52,
+      "bbox": [
+        -1.1253,
+        33.9085,
+        0.0408,
+        35.4567
+      ],
+      "raw_bytes": 122104,
+      "gzip_bytes": 31871
+    },
+    "23": {
+      "path": "communes/w23.geojson",
+      "features": 12,
+      "bbox": [
+        7.2848,
+        36.6029,
+        7.8301,
+        37.0849
+      ],
+      "raw_bytes": 32569,
+      "gzip_bytes": 8271
+    },
+    "24": {
+      "path": "communes/w24.geojson",
+      "features": 34,
+      "bbox": [
+        6.9395,
+        36.0244,
+        7.9595,
+        36.6736
+      ],
+      "raw_bytes": 75782,
+      "gzip_bytes": 19674
+    },
+    "25": {
+      "path": "communes/w25.geojson",
+      "features": 12,
+      "bbox": [
+        6.3096,
+        36.0927,
+        7.0493,
+        36.6243
+      ],
+      "raw_bytes": 38528,
+      "gzip_bytes": 9766
+    },
+    "26": {
+      "path": "communes/w26.geojson",
+      "features": 43,
+      "bbox": [
+        2.4883,
+        35.9083,
+        3.5905,
+        36.5045
+      ],
+      "raw_bytes": 120307,
+      "gzip_bytes": 31023
+    },
+    "27": {
+      "path": "communes/w27.geojson",
+      "features": 32,
+      "bbox": [
+        -0.1157,
+        35.6717,
+        0.7408,
+        36.334
+      ],
+      "raw_bytes": 65337,
+      "gzip_bytes": 16097
+    },
+    "28": {
+      "path": "communes/w28.geojson",
+      "features": 24,
+      "bbox": [
+        3.3695,
+        35.2701,
+        5.3378,
+        36.0426
+      ],
+      "raw_bytes": 64101,
+      "gzip_bytes": 16536
+    },
+    "29": {
+      "path": "communes/w29.geojson",
+      "features": 47,
+      "bbox": [
+        -0.5221,
+        35.0114,
+        0.9021,
+        35.7846
+      ],
+      "raw_bytes": 105825,
+      "gzip_bytes": 26727
+    },
+    "30": {
+      "path": "communes/w30.geojson",
+      "features": 8,
+      "bbox": [
+        2.9967,
+        28.4984,
+        9.4738,
+        32.6149
+      ],
+      "raw_bytes": 11604,
+      "gzip_bytes": 3414
+    },
+    "31": {
+      "path": "communes/w31.geojson",
+      "features": 26,
+      "bbox": [
+        -1.138,
+        35.3335,
+        -0.1137,
+        35.9092
+      ],
+      "raw_bytes": 56446,
+      "gzip_bytes": 13921
+    },
+    "32": {
+      "path": "communes/w32.geojson",
+      "features": 15,
+      "bbox": [
+        -0.0714,
+        31.6572,
+        2.3603,
+        34.4483
+      ],
+      "raw_bytes": 40840,
+      "gzip_bytes": 10980
+    },
+    "33": {
+      "path": "communes/w33.geojson",
+      "features": 4,
+      "bbox": [
+        5.6384,
+        25.1471,
+        10.0358,
+        30.559
+      ],
+      "raw_bytes": 26579,
+      "gzip_bytes": 7599
+    },
+    "34": {
+      "path": "communes/w34.geojson",
+      "features": 34,
+      "bbox": [
+        4.0697,
+        35.7611,
+        5.1972,
+        36.4307
+      ],
+      "raw_bytes": 95605,
+      "gzip_bytes": 24886
+    },
+    "35": {
+      "path": "communes/w35.geojson",
+      "features": 32,
+      "bbox": [
+        3.2189,
+        36.5481,
+        4.0388,
+        36.9236
+      ],
+      "raw_bytes": 64823,
+      "gzip_bytes": 15851
+    },
+    "36": {
+      "path": "communes/w36.geojson",
+      "features": 24,
+      "bbox": [
+        7.6584,
+        36.3912,
+        8.6811,
+        36.952
+      ],
+      "raw_bytes": 56465,
+      "gzip_bytes": 14457
+    },
+    "37": {
+      "path": "communes/w37.geojson",
+      "features": 2,
+      "bbox": [
+        -8.6689,
+        25.5135,
+        -2.9802,
+        29.6079
+      ],
+      "raw_bytes": 10903,
+      "gzip_bytes": 3541
+    },
+    "38": {
+      "path": "communes/w38.geojson",
+      "features": 22,
+      "bbox": [
+        1.2571,
+        35.5363,
+        2.3144,
+        36.0355
+      ],
+      "raw_bytes": 57603,
+      "gzip_bytes": 15241
+    },
+    "39": {
+      "path": "communes/w39.geojson",
+      "features": 22,
+      "bbox": [
+        5.9561,
+        32.0014,
+        9.0711,
+        34.4277
+      ],
+      "raw_bytes": 18492,
+      "gzip_bytes": 4839
+    },
+    "40": {
+      "path": "communes/w40.geojson",
+      "features": 21,
+      "bbox": [
+        6.4973,
+        34.1543,
+        7.5491,
+        35.6729
+      ],
+      "raw_bytes": 79633,
+      "gzip_bytes": 21352
+    },
+    "41": {
+      "path": "communes/w41.geojson",
+      "features": 26,
+      "bbox": [
+        7.2816,
+        35.8055,
+        8.4097,
+        36.4701
+      ],
+      "raw_bytes": 62671,
+      "gzip_bytes": 16116
+    },
+    "42": {
+      "path": "communes/w42.geojson",
+      "features": 28,
+      "bbox": [
+        1.6422,
+        36.3559,
+        2.8328,
+        36.6985
+      ],
+      "raw_bytes": 61661,
+      "gzip_bytes": 15208
+    },
+    "43": {
+      "path": "communes/w43.geojson",
+      "features": 32,
+      "bbox": [
+        5.7361,
+        35.8762,
+        6.5456,
+        36.6242
+      ],
+      "raw_bytes": 69669,
+      "gzip_bytes": 17684
+    },
+    "44": {
+      "path": "communes/w44.geojson",
+      "features": 36,
+      "bbox": [
+        1.5264,
+        35.8607,
+        2.6261,
+        36.4568
+      ],
+      "raw_bytes": 121415,
+      "gzip_bytes": 31622
+    },
+    "45": {
+      "path": "communes/w45.geojson",
+      "features": 12,
+      "bbox": [
+        -1.7325,
+        32.1455,
+        0.1696,
+        34.3259
+      ],
+      "raw_bytes": 31180,
+      "gzip_bytes": 8316
+    },
+    "46": {
+      "path": "communes/w46.geojson",
+      "features": 28,
+      "bbox": [
+        -1.5889,
+        35.09,
+        -0.5823,
+        35.6401
+      ],
+      "raw_bytes": 78149,
+      "gzip_bytes": 18920
+    },
+    "47": {
+      "path": "communes/w47.geojson",
+      "features": 10,
+      "bbox": [
+        2.2399,
+        31.5311,
+        5.0256,
+        33.071
+      ],
+      "raw_bytes": 22278,
+      "gzip_bytes": 5729
+    },
+    "48": {
+      "path": "communes/w48.geojson",
+      "features": 38,
+      "bbox": [
+        0.2273,
+        35.4447,
+        1.428,
+        36.2278
+      ],
+      "raw_bytes": 112987,
+      "gzip_bytes": 30362
+    },
+    "49": {
+      "path": "communes/w49.geojson",
+      "features": 10,
+      "bbox": [
+        -0.9204,
+        28.3819,
+        2.0915,
+        31.6596
+      ],
+      "raw_bytes": 8349,
+      "gzip_bytes": 2350
+    },
+    "50": {
+      "path": "communes/w50.geojson",
+      "features": 2,
+      "bbox": [
+        -4.8333,
+        20.0284,
+        2.4987,
+        25.2426
+      ],
+      "raw_bytes": 8151,
+      "gzip_bytes": 2758
+    },
+    "51": {
+      "path": "communes/w51.geojson",
+      "features": 6,
+      "bbox": [
+        4.1311,
+        33.3552,
+        5.3689,
+        34.8625
+      ],
+      "raw_bytes": 22612,
+      "gzip_bytes": 6375
+    },
+    "52": {
+      "path": "communes/w52.geojson",
+      "features": 10,
+      "bbox": [
+        -5.5,
+        27.3006,
+        0.3839,
+        30.8801
+      ],
+      "raw_bytes": 17632,
+      "gzip_bytes": 4904
+    },
+    "53": {
+      "path": "communes/w53.geojson",
+      "features": 3,
+      "bbox": [
+        0.933,
+        24.6367,
+        5.777,
+        29.7597
+      ],
+      "raw_bytes": 16515,
+      "gzip_bytes": 5182
+    },
+    "54": {
+      "path": "communes/w54.geojson",
+      "features": 2,
+      "bbox": [
+        1.7763,
+        18.9682,
+        7.7944,
+        21.9039
+      ],
+      "raw_bytes": 15377,
+      "gzip_bytes": 5141
+    },
+    "55": {
+      "path": "communes/w55.geojson",
+      "features": 13,
+      "bbox": [
+        4.79,
+        32.0034,
+        7.2357,
+        33.9605
+      ],
+      "raw_bytes": 14767,
+      "gzip_bytes": 4163
+    },
+    "56": {
+      "path": "communes/w56.geojson",
+      "features": 2,
+      "bbox": [
+        6.5829,
+        22.4964,
+        11.9973,
+        25.6482
+      ],
+      "raw_bytes": 10587,
+      "gzip_bytes": 3455
+    },
+    "57": {
+      "path": "communes/w57.geojson",
+      "features": 8,
+      "bbox": [
+        5.1827,
+        33.4047,
+        6.1468,
+        34.5111
+      ],
+      "raw_bytes": 7589,
+      "gzip_bytes": 2237
+    },
+    "58": {
+      "path": "communes/w58.geojson",
+      "features": 3,
+      "bbox": [
+        1.903,
+        28.8978,
+        4.4064,
+        32.2616
+      ],
+      "raw_bytes": 10913,
+      "gzip_bytes": 3036
+    },
+    "59": {
+      "path": "communes/w59.geojson",
+      "features": 12,
+      "bbox": [
+        1.3353,
+        33.6484,
+        2.4942,
+        34.6952
+      ],
+      "raw_bytes": 22319,
+      "gzip_bytes": 5964
+    },
+    "60": {
+      "path": "communes/w60.geojson",
+      "features": 8,
+      "bbox": [
+        4.741,
+        35.0025,
+        5.855,
+        35.6312
+      ],
+      "raw_bytes": 28408,
+      "gzip_bytes": 7437
+    },
+    "61": {
+      "path": "communes/w61.geojson",
+      "features": 5,
+      "bbox": [
+        5.4586,
+        34.8058,
+        5.9661,
+        35.2856
+      ],
+      "raw_bytes": 12669,
+      "gzip_bytes": 3465
+    },
+    "62": {
+      "path": "communes/w62.geojson",
+      "features": 4,
+      "bbox": [
+        7.2302,
+        34.2438,
+        8.301,
+        35.3423
+      ],
+      "raw_bytes": 11622,
+      "gzip_bytes": 3605
+    },
+    "63": {
+      "path": "communes/w63.geojson",
+      "features": 4,
+      "bbox": [
+        -1.783,
+        34.0967,
+        -0.845,
+        34.7237
+      ],
+      "raw_bytes": 9572,
+      "gzip_bytes": 2667
+    },
+    "64": {
+      "path": "communes/w64.geojson",
+      "features": 6,
+      "bbox": [
+        1.734,
+        34.7741,
+        2.6709,
+        35.6078
+      ],
+      "raw_bytes": 10569,
+      "gzip_bytes": 3032
+    },
+    "65": {
+      "path": "communes/w65.geojson",
+      "features": 10,
+      "bbox": [
+        2.0127,
+        35.0364,
+        3.6938,
+        35.8324
+      ],
+      "raw_bytes": 17764,
+      "gzip_bytes": 4857
+    },
+    "66": {
+      "path": "communes/w66.geojson",
+      "features": 8,
+      "bbox": [
+        3.1249,
+        32.8531,
+        5.0788,
+        34.6435
+      ],
+      "raw_bytes": 16578,
+      "gzip_bytes": 4814
+    },
+    "67": {
+      "path": "communes/w67.geojson",
+      "features": 21,
+      "bbox": [
+        2.139,
+        35.4456,
+        3.6291,
+        36.0985
+      ],
+      "raw_bytes": 70033,
+      "gzip_bytes": 17924
+    },
+    "68": {
+      "path": "communes/w68.geojson",
+      "features": 23,
+      "bbox": [
+        3.4606,
+        34.2167,
+        5.0283,
+        35.6024
+      ],
+      "raw_bytes": 46499,
+      "gzip_bytes": 11848
+    },
+    "69": {
+      "path": "communes/w69.geojson",
+      "features": 7,
+      "bbox": [
+        -0.4159,
+        30.7017,
+        2.0564,
+        33.6707
+      ],
+      "raw_bytes": 26516,
+      "gzip_bytes": 7084
+    }
+  }
+}
