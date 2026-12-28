@@ -9,31 +9,18 @@
 
 import { AlgeriaFuzzySearch } from "./fuzzy-search.js";
 
+const REPO_ROOT = new URL("../../", import.meta.url);
+const repoUrl = (rel) => new URL(rel, REPO_ROOT).href;
+
 const CONFIG = {
-  // Depuis docs/index.html, le dossier parent est la racine du dépôt (ou /Algeria-Cities/ sur GitHub Pages)
-  searchIndexUrls: [
-    "../api/v1/search-index.json",
-    "/Algeria-Cities/api/v1/search-index.json",
-    "../examples/sample-search-index.json",
-  ],
-  lineageUrls: [
-    "../api/v1/wilayas/lineage.json",
-    "/Algeria-Cities/api/v1/wilayas/lineage.json",
-  ],
+  searchIndexUrls: [repoUrl("api/v1/search-index.json")],
+  lineageUrls: [repoUrl("api/v1/wilayas/lineage.json")],
   wilayasGeoJsonUrls: [
-    "../data/geojson/wilayas-69.geojson",
-    "/Algeria-Cities/data/geojson/wilayas-69.geojson",
-    "../data/geojson/wilayas-69-boundaries.geojson",
-    "../examples/sample-wilayas-69.geojson",
+    repoUrl("data/geojson/wilayas-69.geojson"),
+    repoUrl("data/geojson/wilayas-69-boundaries.geojson"),
   ],
-  communesGeoJsonBaseUrls: [
-    "../data/geojson/communes",
-    "/Algeria-Cities/data/geojson/communes",
-  ],
-  manifestUrls: [
-    "../data/geojson/manifest.json",
-    "/Algeria-Cities/data/geojson/manifest.json",
-  ],
+  communesGeoJsonBaseUrls: [repoUrl("data/geojson/communes")],
+  manifestUrls: [repoUrl("data/geojson/manifest.json")],
   algeriaCenter: [28.0339, 1.6596],
   algeriaZoom: 5,
   postZoomThreshold: 8,
@@ -193,12 +180,13 @@ function initMap() {
 
   tileLayers = {
     light: L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; CARTO',
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       maxZoom: 19,
     }),
     dark: L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; CARTO',
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
       maxZoom: 19,
+      className: "map-tiles-dark",
     }),
   };
 
