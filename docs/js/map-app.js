@@ -10,32 +10,29 @@
 import { AlgeriaFuzzySearch } from "./fuzzy-search.js";
 
 const CONFIG = {
-  // Chemins relatifs standards depuis docs/index.html dans le dépôt Algeria-Cities
+  // Depuis docs/index.html, le dossier parent est la racine du dépôt (ou /Algeria-Cities/ sur GitHub Pages)
   searchIndexUrls: [
-    "/Algeria-Cities/api/v1/search-index.json",
     "../api/v1/search-index.json",
-    "./api/v1/search-index.json",
+    "/Algeria-Cities/api/v1/search-index.json",
     "../examples/sample-search-index.json",
-    "./examples/sample-search-index.json",
   ],
   lineageUrls: [
-    "/Algeria-Cities/api/v1/wilayas/lineage.json",
     "../api/v1/wilayas/lineage.json",
-    "./api/v1/wilayas/lineage.json",
+    "/Algeria-Cities/api/v1/wilayas/lineage.json",
   ],
   wilayasGeoJsonUrls: [
-    "/Algeria-Cities/data/geojson/wilayas-69.geojson",
-    "/Algeria-Cities/data/geojson/wilayas-69-boundaries.geojson",
     "../data/geojson/wilayas-69.geojson",
+    "/Algeria-Cities/data/geojson/wilayas-69.geojson",
     "../data/geojson/wilayas-69-boundaries.geojson",
-    "./data/geojson/wilayas-69.geojson",
     "../examples/sample-wilayas-69.geojson",
-    "./examples/sample-wilayas-69.geojson",
   ],
   communesGeoJsonBaseUrls: [
-    "/Algeria-Cities/data/geojson/communes",
     "../data/geojson/communes",
-    "./data/geojson/communes",
+    "/Algeria-Cities/data/geojson/communes",
+  ],
+  manifestUrls: [
+    "../data/geojson/manifest.json",
+    "/Algeria-Cities/data/geojson/manifest.json",
   ],
   algeriaCenter: [28.0339, 1.6596],
   algeriaZoom: 5,
@@ -97,6 +94,7 @@ const state = {
   itemsByWilaya: new Map(),
   allPostItems: [],
   communeGeoCache: new Map(),
+  availableCommuneLayers: null,
   searchEngine: new AlgeriaFuzzySearch([]),
 };
 
@@ -193,16 +191,14 @@ function initMap() {
 
   L.control.zoom({ position: "bottomright" }).addTo(map);
 
-  const osmAttr = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
   tileLayers = {
     light: L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      attribution: osmAttr,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; CARTO',
       maxZoom: 19,
     }),
     dark: L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      attribution: osmAttr,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a> &copy; CARTO',
       maxZoom: 19,
-      className: "map-tiles-dark",
     }),
   };
 
@@ -225,11 +221,16 @@ function initMap() {
 
 // --- Chargement des données ---
 async function loadDatasets() {
-  const [searchRes, lineageRes, wilayasGeoRes] = await Promise.all([
+  const [searchRes, lineageRes, wilayasGeoRes, manifestRes] = await Promise.all([
     fetchFirstAvailable(CONFIG.searchIndexUrls),
     fetchFirstAvailable(CONFIG.lineageUrls),
     fetchFirstAvailable(CONFIG.wilayasGeoJsonUrls),
+    fetchFirstAvailable(CONFIG.manifestUrls),
   ]);
+
+  if (manifestRes?.data?.communes_layers) {
+    state.availableCommuneLayers = new Set(Object.keys(manifestRes.data.communes_layers));
+  }
 
   if (searchRes) {
     if (searchRes.isFallback) state.usingFallback = true;
@@ -304,7 +305,7 @@ function renderWilayasLayer(geojson) {
     onEachFeature: (feature, layer) => {
       const p = feature.properties || {};
       const code = String(p.code || "").padStart(2, "0");
-      const wFr = p.nom_fr || p.name_fr || `Wilaya ${code}`; const wAr = p.nom_ar || p.name_ar || ""; const label = state.lang === "ar" && wAr ? `${code} — ${wAr}` : `${code} — ${wFr}`;
+      const label = state.lang === "ar" && p.nom_ar ? `${code} — ${p.nom_ar}` : `${code} — ${p.nom_fr}`;
       layer.bindTooltip(label, { sticky: true, direction: "top" });
 
       layer.on({
@@ -354,14 +355,21 @@ async function selectWilaya(code, bounds = null) {
     map.flyTo(wItem.ll, 9, { duration: 0.7 });
   }
 
-  // Lazy-load geojson/communes/wXX.geojson avec cache mémoire
+  // Lazy-load geojson/communes/wXX.geojson avec cache mémoire et vérification manifest
   let communeGeo = state.communeGeoCache.get(padded);
-  if (!communeGeo) {
-    const urls = CONFIG.communesGeoJsonBaseUrls.map((base) => `${base}/w${padded}.geojson`);
-    const res = await fetchFirstAvailable(urls);
-    if (res?.data) {
-      communeGeo = res.data;
-      state.communeGeoCache.set(padded, communeGeo);
+  const canFetchCommunes =
+    state.availableCommuneLayers === null || state.availableCommuneLayers.has(padded);
+
+  if (!communeGeo && canFetchCommunes) {
+    const primaryBase = CONFIG.communesGeoJsonBaseUrls[0];
+    try {
+      const res = await fetch(`${primaryBase}/w${padded}.geojson`, { cache: "no-cache" });
+      if (res.ok) {
+        communeGeo = await res.json();
+        state.communeGeoCache.set(padded, communeGeo);
+      }
+    } catch (_) {
+      // Ignorer proprement sans boucle 404
     }
   }
 
@@ -402,7 +410,7 @@ async function selectWilaya(code, bounds = null) {
     }
     if (statusEl) statusEl.textContent = "";
   } else if (statusEl) {
-    statusEl.textContent = I18N[state.lang].communesUnavailable;
+    statusEl.textContent = canFetchCommunes ? I18N[state.lang].communesUnavailable : "";
   }
 
   if (state.showPostOffices) {
@@ -537,7 +545,7 @@ function showInspector(info) {
       <code>${endpointPath}</code>
       <button class="copy-btn" data-copy="${endpointPath}">Copier</button>
     </div>
-    <p id="inspector-status" class="inspector-status">${info.statusMsg || ""}</p>
+    ${info.type !== "p" ? `<p id="inspector-status" class="inspector-status">${info.statusMsg || ""}</p>` : `<p id="inspector-status" class="inspector-status" hidden></p>`}
   `;
 
   el.querySelector("#close-inspector")?.addEventListener("click", () => {
@@ -649,8 +657,8 @@ function onSelectSearchResult(item) {
     return;
   }
 
-  // Pour daïra, commune ou bureau de poste : charger la wilaya parente + placer marqueur précis
-  if (item.w && state.selectedWilaya !== item.w) {
+  // Pour daïra ou commune : charger la wilaya parente ; pour un bureau de poste (p), éviter les requêtes communes inutiles
+  if (item.t !== "p" && item.w && state.selectedWilaya !== item.w) {
     selectWilaya(item.w);
   }
 
