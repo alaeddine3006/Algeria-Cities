@@ -1,0 +1,27 @@
+﻿wilaya_code,wilaya_fr,commune_id,commune_fr,commune_ar,old_code_postal,old_office_fr,old_classe,old_dist_km,new_code_postal,new_office_fr,new_classe,new_dist_km,justification
+01,Adrar,1,Timekten,تيمقتن,01041,AIN BELBAL,R4,97.3,01043,TIMOKTENE,R3,3.0,Bureau chef-lieu APC Timokten (R3) au lieu du village distant Ain Belbal (97.3 km)
+01,Adrar,12,Tamantit,تامنطيط,01021,BOUFADI,R4,5.05,01029,TAMENTIT,R4,0.88,Bureau chef-lieu APC Tamentit (0.88 km) au lieu de Boufadi (5.05 km)
+02,Chlef,38,Bouzeghaia,بوزغاية,02019,HEUMIS AIN BEIDA,R3,3.37,02021,BOUZGHAIA,R2,0.26,"Bureau chef-lieu Bouzeghaia (R2, 0.26 km) au lieu de Heumis Ain Beida (R3, 3.37 km)"
+05,Batna,109,Fesdis,فسديس,05077,MOUSSA GUETTAFI,R4,6.26,05078,HAMOU DAMBRI,R4,2.57,"Bureau chef-lieu Commune Fesdis (Hamou Dambri, 2.57 km) au lieu de Cite Freres Benchadi (6.26 km)"
+05,Batna,124,Ouyoun El Assafir,عيون العصافير,05069,SIDI MANCAR,R4,7.33,05076,AIN ASSAFFEUR,R4,0.12,Bureau chef-lieu Ain Assaffeur (0.12 km) au lieu de Sidi Mancar (7.33 km)
+07,Biskra,207,Meziraa,المزيرعة,07043,BEGHILA,R4,12.28,07067,M ZIRAA,R4,0.23,Bureau chef-lieu Meziraa (0.23 km) au lieu de Beghila (12.28 km)
+10,Bouira,280,Ouled Rached,أولاد راشد,10076,OUED EL KHMIS,R4,6.57,10081,BOUIRA OULED RACHED,R4,0.41,Bureau chef-lieu Ouled Rached (0.41 km) au lieu de Oued El Khmis (6.57 km)
+10,Bouira,296,Taghzout,تاغزوت,10055,CHABET BRAHEM,R4,2.24,10089,BOUIRA TAGHZOUT,R4,0.07,Bureau chef-lieu Taghzout (0.07 km) au lieu de Chabet Brahem (2.24 km)
+12,Tébessa,310,El-Houidjbet,الحويجبات,12038,BOUCHEBKA,R4,18.09,12041,EL HOUIDJEBET,R4,0.03,Bureau chef-lieu El Houidjbet (0.03 km) au lieu de Bouchebka (18.09 km)
+12,Tébessa,313,Bir Dheheb,بئر الذهب,12031,AIN FADHA,R4,11.56,12036,BIR DHEB,R4,0.08,Bureau chef-lieu Bir Dheb (0.08 km) au lieu de Ain Fadha (11.56 km)
+12,Tébessa,324,Stah Guentis,سطح قنطيس,12032,AIN GHRAB,R4,15.34,12047,GUENTIS,R4,0.4,Bureau chef-lieu Guentis (0.40 km) au lieu de Ain Ghrab (15.34 km)
+14,Tiaret,381,Sebaine,السبعين,14030,SI HAOUES,R4,6.6,14043,AIN SEBAIN,R4,0.16,Bureau chef-lieu Ain Sebain (0.17 km) au lieu de Si Haoues (6.60 km)
+19,Sétif,596,Hamam Soukhna,حمام السخنة,19059,OUM LADJOUL,R4,9.25,19066,HAMMAM SOKHNA,R3,1.05,"Bureau chef-lieu Hammam Sokhna (R3, 1.05 km) au lieu de Oum Ladjoul (R4, 9.25 km)"
+19,Sétif,620,Ouled Addouane,أولاد عدوان,19053,KHERBA,R4,4.44,19058,OULED ADOUANE,R4,0.16,Bureau chef-lieu Ouled Addouane (0.16 km) au lieu de Kherba (4.44 km)
+22,Sidi Bel Abbès,705,Hassi Dahou,حاسي دحو,22042,BOUAICHE,R4,7.04,22049,HASSI DAHO,R4,0.16,Bureau chef-lieu Hassi Dahou (0.17 km) au lieu de Bouaiche (7.04 km)
+22,Sidi Bel Abbès,713,Amarnas,العمارنة,22074,TOUAITA,R4,4.86,22094,AMARNAS DJELLIKH MOHAMED,R3,0.07,"Bureau chef-lieu Amarnas (R3, 0.07 km) au lieu de Touaita (R4, 4.86 km)"
+24,Guelma,774,Oued Ferragha,وادي فراغة,24038,BOUKAMOUZA,R4,4.44,24047,OUED FRAGHA,R4,0.05,Bureau chef-lieu Oued Ferragha (0.05 km) au lieu de Boukamouza (4.44 km)
+29,Mascara,971,Ain Ferah,عين فراح,29032,AIN BOURAS,R4,6.8,29033,AIN FARAH,R4,0.17,Bureau chef-lieu Ain Farah (0.18 km) au lieu de Ain Bouras (6.80 km)
+31,Oran,1006,Tafraoui,طفراوي,31077,KEHAILIA,R4,3.36,31084,TAFARAOUI,R4,0.85,Bureau chef-lieu Tafraoui (0.85 km) au lieu de Kehailia (3.36 km)
+69,El Abiodh Sidi Cheikh,1017,El Mehara,المحرة,32024,DEGHIMA,R4,13.91,32026,EL MHARA,R4,0.1,Bureau chef-lieu El Mehara (0.10 km) au lieu de Deghima (13.91 km)
+34,Bordj Bou Arreridj,1038,Tefreg,تفرق,34053,OULED ZAID,R4,3.03,34061,TEFFREG,R4,0.9,Bureau chef-lieu Tefreg (0.90 km) au lieu de Ouled Zaid (3.03 km)
+35,Boumerdès,1082,Ouled Hedadj,أولاد هداج,35045,HAOUCH EL MOKHFI,R4,1.62,35052,OULED HADADJ,R3,1.16,"Bureau chef-lieu Ouled Hedadj (R3, 1.16 km) au lieu de Haouch El Mokhfi (R4, 1.62 km)"
+41,Souk Ahras,1186,Machroha,المشروحة,41010,AIN SEYNOUR,R3,5.33,41017,MECHROHA,R3,0.11,Bureau chef-lieu Mechroha (0.11 km) au lieu de Ain Seynour (5.32 km)
+45,Naâma,1307,Kasdir,القصدير,45007,ABDELMOULA,R4,39.66,45024,EL KESDIR,R4,0.23,Bureau chef-lieu Centre Ville El Kesdir (0.23 km) au lieu de Abdelmoula (39.66 km)
+51,Ouled Djellal,1404,Ras El Miaad,رأس الميعاد,51062,HASSI SMARA,R4,62.66,51072,RAS EL MIAAD,R4,0.64,Bureau chef-lieu Ras El Miaad (0.64 km) au lieu de Hassi Smara (62.66 km)
+55,Touggourt,1427,Nezla,النزلة,55004,AIN SAHRA,R3,2.13,55010,TOUGGOURT NEZLA,R2,0.49,"Bureau chef-lieu Touggourt Nezla (R2, 0.49 km) au lieu de Ain Sahra (R3, 2.13 km)"

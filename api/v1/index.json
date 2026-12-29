@@ -1,7 +1,7 @@
 {
   "name": "Algeria-Cities Static REST API",
   "version": "2.2.0",
-  "updated": "2026-12-24",
+  "updated": "2026-12-21",
   "counts": {
     "wilayas": 69,
     "dairas": 551,
@@ -22,14 +22,5 @@
     "daira_detail": "/dairas/{id}.json",
     "postal_codes_by_prefix": "/postal-codes/by-prefix/{prefix_01_58}.json",
     "search_index": "/search-index.json"
-  },
-  "geojson_layers": {
-    "wilayas_69_simplified": "/data/geojson/wilayas-69-boundaries.geojson",
-    "wilayas_69_detailed": "/data/geojson/wilayas-69-boundaries-detailed.geojson",
-    "wilayas_59_69_simplified": "/data/geojson/wilayas-59-69-new-2026.geojson",
-    "wilayas_59_69_detailed": "/data/geojson/wilayas-59-69-new-2026-detailed.geojson",
-    "communes_1541_detailed": "/data/geojson/communes-1541-boundaries.geojson",
-    "communes_59_69_detailed": "/data/geojson/communes-new-wilayas-59-69.geojson",
-    "bureaux_poste": "/data/geojson/bureaux_poste.geojson"
   }
 }

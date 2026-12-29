@@ -4720,7 +4720,7 @@
       "nom_fr": "Timekten",
       "nom_ar": "تيمقتن",
       "code_commune": 113,
-      "code_postal": "01041",
+      "code_postal": "01043",
       "lat": 27.021666,
       "long": 1.015,
       "id_daira": 2
@@ -4830,7 +4830,7 @@
       "nom_fr": "Tamantit",
       "nom_ar": "تامنطيط",
       "code_commune": 114,
-      "code_postal": "01021",
+      "code_postal": "01029",
       "lat": 27.7605,
       "long": -0.266699,
       "id_daira": 3
@@ -5090,7 +5090,7 @@
       "nom_fr": "Bouzeghaia",
       "nom_ar": "بوزغاية",
       "code_commune": 231,
-      "code_postal": "02019",
+      "code_postal": "02021",
       "lat": 36.338998,
       "long": 1.238061,
       "id_daira": 19
@@ -5800,7 +5800,7 @@
       "nom_fr": "Fesdis",
       "nom_ar": "فسديس",
       "code_commune": 523,
-      "code_postal": "05077",
+      "code_postal": "05078",
       "lat": 35.62,
       "long": 6.27476,
       "id_daira": 41
@@ -5950,7 +5950,7 @@
       "nom_fr": "Ouyoun El Assafir",
       "nom_ar": "عيون العصافير",
       "code_commune": 512,
-      "code_postal": "05069",
+      "code_postal": "05076",
       "lat": 35.555601,
       "long": 6.308339,
       "id_daira": 52
@@ -6780,7 +6780,7 @@
       "nom_fr": "Meziraa",
       "nom_ar": "المزيرعة",
       "code_commune": 728,
-      "code_postal": "07043",
+      "code_postal": "07067",
       "lat": 34.72167,
       "long": 6.29278,
       "id_daira": 81
@@ -7510,7 +7510,7 @@
       "nom_fr": "Ouled Rached",
       "nom_ar": "أولاد راشد",
       "code_commune": 1040,
-      "code_postal": "10076",
+      "code_postal": "10081",
       "lat": 36.21525,
       "long": 4.1106,
       "id_daira": 100
@@ -7670,7 +7670,7 @@
       "nom_fr": "Taghzout",
       "nom_ar": "تاغزوت",
       "code_commune": 1009,
-      "code_postal": "10055",
+      "code_postal": "10089",
       "lat": 36.407633,
       "long": 3.958772,
       "id_daira": 105
@@ -7810,7 +7810,7 @@
       "nom_fr": "El-Houidjbet",
       "nom_ar": "الحويجبات",
       "code_commune": 1206,
-      "code_postal": "12038",
+      "code_postal": "12041",
       "lat": 35.293317,
       "long": 8.278941,
       "id_daira": 118
@@ -7840,7 +7840,7 @@
       "nom_fr": "Bir Dheheb",
       "nom_ar": "بئر الذهب",
       "code_commune": 1214,
-      "code_postal": "12031",
+      "code_postal": "12036",
       "lat": 35.524577,
       "long": 7.939505,
       "id_daira": 120
@@ -7950,7 +7950,7 @@
       "nom_fr": "Stah Guentis",
       "nom_ar": "سطح قنطيس",
       "code_commune": 1204,
-      "code_postal": "12032",
+      "code_postal": "12047",
       "lat": 34.9984,
       "long": 7.30829,
       "id_daira": 119
@@ -8520,7 +8520,7 @@
       "nom_fr": "Sebaine",
       "nom_ar": "السبعين",
       "code_commune": 1425,
-      "code_postal": "14030",
+      "code_postal": "14043",
       "lat": 35.455391,
       "long": 1.604338,
       "id_daira": 145
@@ -10670,7 +10670,7 @@
       "nom_fr": "Hamam Soukhna",
       "nom_ar": "حمام السخنة",
       "code_commune": 1932,
-      "code_postal": "19059",
+      "code_postal": "19066",
       "lat": 35.976944,
       "long": 5.808889,
       "id_daira": 220
@@ -10910,7 +10910,7 @@
       "nom_fr": "Ouled Addouane",
       "nom_ar": "أولاد عدوان",
       "code_commune": 1924,
-      "code_postal": "19053",
+      "code_postal": "19058",
       "lat": 36.337588,
       "long": 5.437476,
       "id_daira": 206
@@ -11760,7 +11760,7 @@
       "nom_fr": "Hassi Dahou",
       "nom_ar": "حاسي دحو",
       "code_commune": 2252,
-      "code_postal": "22042",
+      "code_postal": "22049",
       "lat": 35.071944,
       "long": -0.5456,
       "id_daira": 256
@@ -11840,7 +11840,7 @@
       "nom_fr": "Amarnas",
       "nom_ar": "العمارنة",
       "code_commune": 2212,
-      "code_postal": "22074",
+      "code_postal": "22094",
       "lat": 35.135556,
       "long": -0.62278,
       "id_daira": 254
@@ -12450,7 +12450,7 @@
       "nom_fr": "Oued Ferragha",
       "nom_ar": "وادي فراغة",
       "code_commune": 2406,
-      "code_postal": "24038",
+      "code_postal": "24047",
       "lat": 36.555833,
       "long": 7.713055,
       "id_daira": 266
@@ -14420,7 +14420,7 @@
       "nom_fr": "Ain Ferah",
       "nom_ar": "عين فراح",
       "code_commune": 2911,
-      "code_postal": "29032",
+      "code_postal": "29033",
       "lat": 35.381111,
       "long": 0.785376,
       "id_daira": 324
@@ -14770,7 +14770,7 @@
       "nom_fr": "Tafraoui",
       "nom_ar": "طفراوي",
       "code_commune": 3112,
-      "code_postal": "31077",
+      "code_postal": "31084",
       "lat": 35.483333,
       "long": -0.516667,
       "id_daira": 343
@@ -14880,7 +14880,7 @@
       "nom_fr": "El Mehara",
       "nom_ar": "المحرة",
       "code_commune": 3219,
-      "code_postal": "32024",
+      "code_postal": "32026",
       "lat": 33.311667,
       "long": 0.364444,
       "id_daira": 346
@@ -15090,7 +15090,7 @@
       "nom_fr": "Tefreg",
       "nom_ar": "تفرق",
       "code_commune": 3424,
-      "code_postal": "34053",
+      "code_postal": "34061",
       "lat": 36.300938,
       "long": 4.720578,
       "id_daira": 356
@@ -15530,7 +15530,7 @@
       "nom_fr": "Ouled Hedadj",
       "nom_ar": "أولاد هداج",
       "code_commune": 3533,
-      "code_postal": "35045",
+      "code_postal": "35052",
       "lat": 36.713054,
       "long": 3.35,
       "id_daira": 363
@@ -16570,7 +16570,7 @@
       "nom_fr": "Machroha",
       "nom_ar": "المشروحة",
       "code_commune": 4104,
-      "code_postal": "41010",
+      "code_postal": "41017",
       "lat": 36.356512,
       "long": 7.838748,
       "id_daira": 407
@@ -17780,7 +17780,7 @@
       "nom_fr": "Kasdir",
       "nom_ar": "القصدير",
       "code_commune": 4511,
-      "code_postal": "45007",
+      "code_postal": "45024",
       "lat": 33.709722,
       "long": -1.358333,
       "id_daira": 454
@@ -18750,7 +18750,7 @@
       "nom_fr": "Ras El Miaad",
       "nom_ar": "رأس الميعاد",
       "code_commune": 5102,
-      "code_postal": "51062",
+      "code_postal": "51072",
       "lat": 34.185603,
       "long": 4.4514,
       "id_daira": 493
@@ -18980,7 +18980,7 @@
       "nom_fr": "Nezla",
       "nom_ar": "النزلة",
       "code_commune": 5504,
-      "code_postal": "55004",
+      "code_postal": "55010",
       "lat": 33.096019,
       "long": 6.063053,
       "id_daira": 507
@@ -20362,7 +20362,7 @@
       "adresse_ar": null,
       "lat": 27.715371,
       "long": -0.272683,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 12
     },
     {
@@ -20474,7 +20474,7 @@
       "adresse_ar": null,
       "lat": 27.768306,
       "long": -0.26843,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 12
     },
     {
@@ -20530,7 +20530,7 @@
       "adresse_ar": null,
       "lat": 27.886185,
       "long": 1.167559,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 1
     },
     {
@@ -20544,7 +20544,7 @@
       "adresse_ar": null,
       "lat": 27.035478,
       "long": 1.040961,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 1
     },
     {
@@ -21118,7 +21118,7 @@
       "adresse_ar": null,
       "lat": 36.309149,
       "long": 1.244378,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 38
     },
     {
@@ -21146,7 +21146,7 @@
       "adresse_ar": null,
       "lat": 36.336942,
       "long": 1.239515,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 38
     },
     {
@@ -24912,7 +24912,7 @@
       "adresse_ar": "سيدي معنصر",
       "lat": 35.520812,
       "long": 6.37713,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 124
     },
     {
@@ -25010,7 +25010,7 @@
       "adresse_ar": null,
       "lat": 35.555365,
       "long": 6.309585,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 124
     },
     {
@@ -25024,7 +25024,7 @@
       "adresse_ar": null,
       "lat": 35.595523,
       "long": 6.212442,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 109
     },
     {
@@ -25038,7 +25038,7 @@
       "adresse_ar": null,
       "lat": 35.617468,
       "long": 6.24649,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 109
     },
     {
@@ -28538,7 +28538,7 @@
       "adresse_ar": null,
       "lat": 34.738717,
       "long": 6.425498,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 207
     },
     {
@@ -28748,7 +28748,7 @@
       "adresse_ar": null,
       "lat": 34.719628,
       "long": 6.292988,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 207
     },
     {
@@ -31534,7 +31534,7 @@
       "adresse_ar": null,
       "lat": 36.408403,
       "long": 3.933753,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 296
     },
     {
@@ -31786,7 +31786,7 @@
       "adresse_ar": null,
       "lat": 36.166244,
       "long": 4.069647,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 280
     },
     {
@@ -31842,7 +31842,7 @@
       "adresse_ar": null,
       "lat": 36.211993,
       "long": 4.10851,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 280
     },
     {
@@ -31926,7 +31926,7 @@
       "adresse_ar": null,
       "lat": 36.4082,
       "long": 3.959138,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 296
     },
     {
@@ -33004,7 +33004,7 @@
       "adresse_ar": null,
       "lat": 35.555486,
       "long": 7.817484,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 313
     },
     {
@@ -33018,7 +33018,7 @@
       "adresse_ar": null,
       "lat": 35.107682,
       "long": 7.411149,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 324
     },
     {
@@ -33074,7 +33074,7 @@
       "adresse_ar": null,
       "lat": 35.52533,
       "long": 7.939403,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 313
     },
     {
@@ -33102,7 +33102,7 @@
       "adresse_ar": null,
       "lat": 35.17507,
       "long": 8.415714,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 310
     },
     {
@@ -33144,7 +33144,7 @@
       "adresse_ar": null,
       "lat": 35.293025,
       "long": 8.278803,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 310
     },
     {
@@ -33228,7 +33228,7 @@
       "adresse_ar": null,
       "lat": 34.996713,
       "long": 7.304387,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 324
     },
     {
@@ -35510,7 +35510,7 @@
       "adresse_ar": null,
       "lat": 35.398061,
       "long": 1.62338,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 381
     },
     {
@@ -35664,7 +35664,7 @@
       "adresse_ar": null,
       "lat": 35.456467,
       "long": 1.603095,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 381
     },
     {
@@ -44260,7 +44260,7 @@
       "adresse_ar": null,
       "lat": 36.343631,
       "long": 5.486501,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 620
     },
     {
@@ -44330,7 +44330,7 @@
       "adresse_ar": null,
       "lat": 36.336277,
       "long": 5.436745,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 620
     },
     {
@@ -44344,7 +44344,7 @@
       "adresse_ar": "ام-العجول",
       "lat": 35.932748,
       "long": 5.895938,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 596
     },
     {
@@ -44442,7 +44442,7 @@
       "adresse_ar": null,
       "lat": 35.975523,
       "long": 5.820423,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 596
     },
     {
@@ -48124,7 +48124,7 @@
       "adresse_ar": "بوعيش",
       "lat": 35.134213,
       "long": -0.559677,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 705
     },
     {
@@ -48222,7 +48222,7 @@
       "adresse_ar": null,
       "lat": 35.072715,
       "long": -0.544054,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 705
     },
     {
@@ -48572,7 +48572,7 @@
       "adresse_ar": "طويطة",
       "lat": 35.092528,
       "long": -0.632016,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 713
     },
     {
@@ -48824,7 +48824,7 @@
       "adresse_ar": null,
       "lat": 35.135736,
       "long": -0.623509,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 713
     },
     {
@@ -50252,7 +50252,7 @@
       "adresse_ar": null,
       "lat": 36.58212,
       "long": 7.750412,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 774
     },
     {
@@ -50378,7 +50378,7 @@
       "adresse_ar": null,
       "lat": 36.556002,
       "long": 7.712505,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 774
     },
     {
@@ -55642,7 +55642,7 @@
       "adresse_ar": null,
       "lat": 35.441682,
       "long": 0.774782,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 971
     },
     {
@@ -55656,7 +55656,7 @@
       "adresse_ar": null,
       "lat": 35.381389,
       "long": 0.783485,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 971
     },
     {
@@ -58176,7 +58176,7 @@
       "adresse_ar": null,
       "lat": 35.50515,
       "long": -0.491037,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 1006
     },
     {
@@ -58260,7 +58260,7 @@
       "adresse_ar": null,
       "lat": 35.487907,
       "long": -0.524164,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 1006
     },
     {
@@ -59142,7 +59142,7 @@
       "adresse_ar": null,
       "lat": 33.187672,
       "long": 0.344847,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 1017
     },
     {
@@ -59170,7 +59170,7 @@
       "adresse_ar": null,
       "lat": 33.310783,
       "long": 0.364113,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 1017
     },
     {
@@ -60402,7 +60402,7 @@
       "adresse_ar": "اولاد- زايد",
       "lat": 36.288011,
       "long": 4.690855,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 1038
     },
     {
@@ -60514,7 +60514,7 @@
       "adresse_ar": null,
       "lat": 36.3061,
       "long": 4.712903,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 1038
     },
     {
@@ -61382,7 +61382,7 @@
       "adresse_ar": null,
       "lat": 36.717335,
       "long": 3.367352,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 1082
     },
     {
@@ -61466,7 +61466,7 @@
       "adresse_ar": null,
       "lat": 36.714047,
       "long": 3.337078,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 1082
     },
     {
@@ -65526,7 +65526,7 @@
       "adresse_ar": null,
       "lat": 36.316572,
       "long": 7.87155,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 1186
     },
     {
@@ -65624,7 +65624,7 @@
       "adresse_ar": null,
       "lat": 36.35727,
       "long": 7.839592,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 1186
     },
     {
@@ -69418,7 +69418,7 @@
       "adresse_ar": null,
       "lat": 33.885549,
       "long": -0.984931,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 1307
     },
     {
@@ -69656,7 +69656,7 @@
       "adresse_ar": null,
       "lat": 33.708521,
       "long": -1.356263,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 1307
     },
     {
@@ -73282,7 +73282,7 @@
       "adresse_ar": null,
       "lat": 34.432675,
       "long": 5.064515,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 1404
     },
     {
@@ -73352,7 +73352,7 @@
       "adresse_ar": null,
       "lat": 34.187574,
       "long": 4.444831,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 1404
     },
     {
@@ -73898,7 +73898,7 @@
       "adresse_ar": null,
       "lat": 33.080671,
       "long": 6.049294,
-      "is_principal": true,
+      "is_principal": false,
       "id_commune": 1427
     },
     {
@@ -73954,7 +73954,7 @@
       "adresse_ar": null,
       "lat": 33.0939,
       "long": 6.067608,
-      "is_principal": false,
+      "is_principal": true,
       "id_commune": 1427
     },
     {

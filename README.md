@@ -1,6 +1,6 @@
-# Algeria-Cities v2.2.0 (Wilayas, Daïras, Communes, Bureaux de Poste, GeoJSON Boundaries & Static REST API) 🇩🇿
+# Algeria-Cities v2.3.0 (Wilayas, Daïras, Communes, Bureaux de Poste, GeoJSON Boundaries & Static REST API) 🇩🇿
 
-[![Version](https://img.shields.io/badge/Version-2.2.0-059669?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/Version-2.3.0-059669?style=flat-square)](CHANGELOG.md)
 [![Wilayas](https://img.shields.io/badge/Wilayas-69-006233?style=flat-square)](#dataset-overview)
 [![Daïras](https://img.shields.io/badge/Da%C3%AFras%20%2F%20Circ.-551-006233?style=flat-square)](#dataset-overview)
 [![Communes](https://img.shields.io/badge/Communes-1541-006233?style=flat-square)](#dataset-overview)
@@ -17,7 +17,7 @@ A **normalized (3NF), relational, bilingual (French & Arabic)** open-source data
 
 ---
 
-## What's New in v2.2.0
+## What's New in v2.3.0
 
 - **Complete GeoJSON Administrative Boundaries Suite (`data/geojson/` — 6 new polygon layers + post offices):**
   - Added full national boundaries for all **69 wilayas** (both lightweight simplified and high-resolution detailed) and all **1,541 communes**.
@@ -223,7 +223,7 @@ sqlite3 algeria.db < data/sql/algeria_sqlite.sql
 ```text
 Algeria-Cities/
 ├── api/
-│   ├── openapi.yaml                                # OpenAPI 3.0.3 specification (v2.2.0)
+│   ├── openapi.yaml                                # OpenAPI 3.0.3 specification (v2.3.0)
 │   └── v1/                                         # 889 static REST JSON endpoints (CDN / Pages ready)
 ├── assets/
 │   └── algeria-69-wilayas.svg                      # Standalone 69-wilaya SVG vector map
