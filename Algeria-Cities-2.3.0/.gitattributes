@@ -1,0 +1,26 @@
+# Enforce consistent LF line endings across Windows/macOS/Linux
+* text=auto eol=lf
+
+*.py text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.php text eol=lf
+*.json text eol=lf
+*.geojson text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.sql text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.svg text eol=lf
+*.csv text eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.zip binary

@@ -1,27 +1,45 @@
-name: Validate Dataset & API
+name: Validate Data & Release Quality Gate
 
 on:
   push:
-    branches: ["main"]
+    branches: [main]
   pull_request:
-    branches: ["main"]
+    branches: [main]
+
+permissions:
+  contents: read
 
 jobs:
   validate:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run recursive dataset & API validation
-        run: python scripts/validate.py
-      - name: Run Python usage example
-        run: python examples/python/usage.py
-      - uses: actions/setup-node@v4
+
+      - name: Run full repository quality gate
+        run: python scripts/run_all_checks.py
+
+      - name: Set up Node 20 for JS adapter check
+        if: hashFiles('adapters/js/*.mjs') != ''
+        uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Run Node.js & E-commerce carrier examples
+
+      - name: Check JS adapter syntax
+        if: hashFiles('adapters/js/*.mjs') != ''
         run: |
-          node examples/javascript/usage.js
-          node examples/javascript/ecommerce-wocart-checkout.js
+          for f in adapters/js/*.mjs; do
+            node --check "$f"
+          done
+
+      - name: Check PHP adapter syntax (if PHP files exist)
+        if: hashFiles('adapters/php/*.php') != ''
+        run: |
+          for f in adapters/php/*.php; do
+            php -l "$f"
+          done

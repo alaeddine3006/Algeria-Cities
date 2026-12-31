@@ -1,12 +1,15 @@
 ---
-name: Feature / Format Request
-about: Suggest a new export format (e.g., GeoJSON, Prisma seed, Laravel migration) or example
-title: "[Feature] "
-labels: ["enhancement"]
+name: Feature Request
+about: Suggest a new export format, API endpoint, carrier adapter, or documentation improvement.
+title: "[FEAT] "
+labels: enhancement
 ---
 
-### What would you like to add?
-Describe the format, framework integration, or example clearly.
+## Problem or Use Case
+Describe the workflow or integration problem this feature solves.
 
-### Why would it help developers?
-Briefly explain the use case (e.g., Laravel Seeder, NestJS/Prisma, Flutter dropdown).
+## Proposed Solution
+Describe the schema, endpoint, script, or adapter behavior you have in mind.
+
+## Compatibility Impact
+Confirm whether existing primary keys (`id`) or `api/v1/` endpoints remain backward-compatible.

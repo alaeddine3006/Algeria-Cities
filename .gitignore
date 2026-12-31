@@ -1,27 +1,41 @@
-# OS files
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Node / PHP / Composer
+node_modules/
+vendor/
+composer.lock
+package-lock.json
+
+# OS & Editors
 .DS_Store
 Thumbs.db
 desktop.ini
-
-# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# Python
-__pycache__/
-*.py[cod]
-.venv/
-venv/
+# Local archives, release build output & temp artifacts
+dist/
+build/
+*.zip
+*.tar.gz
+*.sha256
+SHA256SUMS.txt
+*.bak
+*.tmp
+*.log
+.env
+.env.*
 
-# Node.js
-node_modules/
-npm-debug.log*
-
-# Local databases & temp exports
+# SQLite local working copies (tracked dumps live in data/sql/)
 *.db
 *.sqlite
 *.sqlite3
-*.log
-*.tmp

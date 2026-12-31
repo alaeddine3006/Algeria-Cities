@@ -4,14 +4,14 @@ This repository aims to be an open, accurate, and welcoming resource for all dev
 
 ## Expected Behavior
 
-- Be respectful, constructive, and patient in issues and pull requests.
-- Focus feedback on data accuracy, schema quality, and developer usability.
-- Back administrative changes (wilaya/daïra/commune reassignments, official spellings) with clear references when possible.
+* Be respectful, constructive, and patient in issues and pull requests.
+* Focus feedback on data accuracy, schema quality, legal traceability, and developer usability.
+* Back administrative changes (wilaya/daïra/commune reassignments, official spellings, postal codes) with verifiable official references (JORADP, ONS, Algérie Poste, ARPCE) whenever possible.
 
 ## Unacceptable Behavior
 
-- Harassment, insults, discrimination, or personal attacks.
-- Spam, self-promotion unrelated to the dataset, or malicious pull requests.
+* Harassment, insults, discrimination, or personal attacks.
+* Spam, self-promotion unrelated to the dataset, or malicious pull requests.
 
 ## Enforcement
 

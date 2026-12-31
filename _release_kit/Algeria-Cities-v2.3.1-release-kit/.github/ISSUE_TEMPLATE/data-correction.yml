@@ -1,0 +1,47 @@
+name: Data Correction (JORADP / GPS / Postal)
+description: Report an incorrect name, attachment, GPS point, or postal code with an official reference.
+title: "[DATA] "
+labels: ["data-correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please verify against official JORADP decrees (`91-306`, `18-302`, `18-303`, `21-198`, `26-112`, `26-06`, `26-206`, `26-253`), ONS 2021, or Algérie Poste before submitting.
+        Note: Electoral (`26-282`) and judicial (`26-370`, `26-371`) decrees are outside this repository's scope.
+  - type: dropdown
+    id: entity_type
+    attributes:
+      label: Entity type
+      options:
+        - Wilaya (1..69)
+        - Daïra / Circonscription (551 records, IDs up to #552)
+        - Commune (1..1541)
+        - Bureau de poste (3907 records)
+        - GeoJSON boundary
+        - Carrier bridge / Lineage (69 <-> 58 <-> 48)
+    validations:
+      required: true
+  - type: input
+    id: entity_id
+    attributes:
+      label: Entity ID / Code
+      description: Exact `id` (and `code_commune` or `code_postal` if applicable)
+      placeholder: "e.g. commune id=109, code_postal=05078"
+    validations:
+      required: true
+  - type: textarea
+    id: current_vs_expected
+    attributes:
+      label: Current vs. Expected value
+      placeholder: |
+        Current: ...
+        Expected: ...
+    validations:
+      required: true
+  - type: textarea
+    id: reference
+    attributes:
+      label: Official reference / Source link
+      description: JORADP issue/decree number, ONS register, Algérie Poste / BaridiMap, or OSM relation URL.
+    validations:
+      required: true
