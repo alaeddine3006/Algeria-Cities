@@ -1,4 +1,4 @@
-# Algeria-Cities v2.3.1
+# Algeria Cities — 69 Wilayas, 548 Dairas, 1,541 Communes & 3,907 Post Offices (API, SQL, JSON, CSV, GeoJSON) Algeria-Cities v2.3.1
 
 **Bilingual (FR / AR) 3NF Relational Database, Topologically Verified GeoJSON Boundaries, Static REST API v1 & E-Commerce Carrier Bridge for Algeria's Administrative Divisions.**
 
